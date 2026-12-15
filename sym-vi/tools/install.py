@@ -2,7 +2,7 @@
 - refuses to run while the launcher or the game is running (pgrep);
 - copies release/songyuanming_vi.pack + .png into data/ (existing files backed up as *.bak-<stamp>);
 - adds a moddata entry (owned, inactive: the playset picker activates it) if missing;
-- adds/updates the "Song-Yuan-Ming" playset in Launcher/playsets.json (backup first).
+- adds/updates the "1004-1449" playset in Launcher/playsets.json (backup first).
 usage: python3 -I tools/install.py"""
 import json, os, shutil, subprocess, sys, time
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -10,7 +10,7 @@ GAME = '/mnt/data/SteamLibrary/steamapps/common/Total War THREE KINGDOMS/data'
 L = '/mnt/data/SteamLibrary/steamapps/compatdata/779340/pfx/drive_c/users/steamuser/AppData/Roaming/The Creative Assembly/Launcher'
 PACK = 'songyuanming_vi.pack'
 STAMP = time.strftime('%Y%m%d') + '-sym'
-PLAYSET = {'name': 'Song-Yuan-Ming', 'mods': [
+PLAYSET = {'name': '1004-1449', 'mods': [
     'vi_fonts_fix.pack', PACK, 'nhoquyen_viethoa.pack', '!yuanmo_sym_core.pack', 'yuanmo_sym_assets.pack',
     '@bars_camera.pack', '@bars_dust.pack', 'levie_improveduiperformance.pack', 'nq_immediate_music.pack']}
 
