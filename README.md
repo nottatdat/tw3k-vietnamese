@@ -18,7 +18,7 @@ A Vietnamese speaker has not fully proofread them yet. Feedback and corrections 
 | Thiệu Tống 1127 (绍宋, 华夏 V2.5) | [3852255551](https://steamcommunity.com/sharedfiles/filedetails/?id=3852255551) | [3856348527](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348527) |
 | Nguyên mạt 1360 (元末, 华夏 V2.5) | [3852248656](https://steamcommunity.com/sharedfiles/filedetails/?id=3852248656) | [3856348622](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348622) |
 | 190 Expanded | [2875547086](https://steamcommunity.com/sharedfiles/filedetails/?id=2875547086) | [3856348696](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348696) |
-| Song-Yuan-Ming (宋元明风云) | [3848719508](https://steamcommunity.com/sharedfiles/filedetails/?id=3848719508) | [3856578410](https://steamcommunity.com/sharedfiles/filedetails/?id=3856578410) |
+| 1004–1449: Song-Yuan-Ming (宋元明风云) | [3848719508](https://steamcommunity.com/sharedfiles/filedetails/?id=3848719508) | [3856578410](https://steamcommunity.com/sharedfiles/filedetails/?id=3856578410) |
 
 Every pack bundles Creative Assembly's UI fonts with the missing Vietnamese letters added, so it needs no separate
 font pack. Use it with the game language set to English and with [NQ: Việt Hóa](https://steamcommunity.com/sharedfiles/filedetails/?id=2443361017)
