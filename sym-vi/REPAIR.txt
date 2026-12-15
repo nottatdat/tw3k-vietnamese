@@ -1,0 +1,10 @@
+Fix rejected lines of a Total War: Three Kingdoms mod translation (Chinese -> Vietnamese).
+
+1. Read sym-vi/RULES.md and vi-review/STYLE_PLAIN.md and follow them exactly.
+2. Read sym-vi/chunks/CHUNK.json: a JSON list of {id, ctx, zh, prev, problem, tm?}.
+   `prev` is an earlier translation that was rejected for `problem`. Re-translate zh completely and faithfully:
+   every clause, every number, every parenthetical note, and exactly the same markup ([[...]], {{...}}, %s/%d/%n, \n) as zh — no more, no less.
+   Arabic numerals in zh must appear as the same Arabic numerals in your output (do not spell them out). Keep `prev` wording where it was fine.
+3. Write sym-vi/out/CHUNK.json: a JSON object {"<id>": "<vietnamese>"}, one entry per input id. Never output Chinese characters. Write the whole file in one go with the Write tool.
+4. Check: run python3 -c 'import json,re,collections as C;N=re.compile(r"\d+");T=re.compile(r"\[\[[^\]]*\]\]|\{\{[^}]*\}\}|\\n|\n|%[sd1-9%]");i=json.load(open("sym-vi/chunks/CHUNK.json"));o=json.load(open("sym-vi/out/CHUNK.json"));print(len(i),len(o),[e["id"] for e in i if str(e["id"]) not in o or C.Counter(N.findall(e["zh"]))-C.Counter(N.findall(o[str(e["id"])])) or sorted(T.findall(e["zh"]))!=sorted(T.findall(o[str(e["id"])])) or re.search("[㐀-鿿]",o[str(e["id"])])])' — it must print equal counts and []. Fix and rewrite if not.
+Reply with just "done <n> entries".

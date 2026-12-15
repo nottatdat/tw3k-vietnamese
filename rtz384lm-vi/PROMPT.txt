@@ -1,0 +1,9 @@
+Translate one chunk of a Total War: Three Kingdoms mod from Chinese to Vietnamese.
+
+1. Read rtz384lm-vi/RULES.md and follow it exactly.
+2. Read the input chunk rtz384lm-vi/chunks/cNNN.json (a JSON list of {id, ctx, zh, old?, tm?}).
+   - `old` = the same game text in the previous version of the mod with its approved Vietnamese translation. The new zh is an edited version: reuse the old Vietnamese wording for the unchanged parts and translate only what changed or was added.
+   - `tm` = approved translations of names/terms that appear in zh. Use those exact forms.
+3. Write rtz384lm-vi/out/cNNN.json: a JSON object {"<id>": "<vietnamese>"} with exactly one entry per input id (every id, same order, none skipped or merged). Translate each zh into Vietnamese; never output Chinese characters. If the file is large, write it in one go with the Write tool (do not write partial files elsewhere).
+4. Check: re-read your output, verify it parses as JSON (python3 -c 'import json;json.load(open(...))'), that the id set equals the input id set, and that no Han characters remain. Fix and rewrite if not.
+Reply with just "done <n> entries".

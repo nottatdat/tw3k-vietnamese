@@ -1,0 +1,90 @@
+{
+"quân phủ": null,
+"khởi sự": null,
+"tỉnh khố": null,
+"chính giáo": null,
+"tuyển luyện": null,
+"quan doanh": null,
+"đại binh": null,
+"vô nhân": null,
+"nhất môn": null,
+"tông thân": null,
+"tướng hiệu": {
+"a": "R",
+"to": "tướng tá"
+},
+"sinh mệnh": null,
+"sinh lực": {
+"a": "M",
+"to": "sinh mệnh (chỉ số máu, như game gốc) / sinh lực (nghĩa thường)",
+"win": true
+},
+"chuyên thuộc": {
+"win": true
+},
+"danh tướng chuyên thuộc": {
+"win": true
+},
+"chính doanh": {
+"win": true
+},
+"tông chủ": {
+"win": true
+},
+"binh tuyến": {
+"win": true
+},
+"bản bộ": {
+"win": true
+},
+"y quan": {
+"win": true
+},
+"định sách": {
+"win": true
+},
+"kết toán": {
+"a": "R",
+"to": "kết toán / tính",
+"win": true
+},
+"thất hùng khai cục": {
+"win": true
+},
+"bộ chúng": {
+"win": true
+},
+"bản tộc": {
+"win": true
+},
+"khai cục": {
+"win": true
+},
+"chuyển chiến": {
+"win": true
+},
+"phản chính": {
+"win": true
+},
+"quân quốc": {
+"win": true
+},
+"hỏa súng": {
+"a": "R",
+"to": "súng hỏa mai / súng",
+"win": true
+},
+"tinh luyện": {
+"win": true
+},
+"lập uy": {
+"win": true
+},
+"bản quốc": {
+"win": true
+},
+"bản gia": {
+"win": true
+},
+"hộ giáp": null
+}

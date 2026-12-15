@@ -1,0 +1,19 @@
+Translate one chunk of a Total War: Three Kingdoms mod ("宋元明风云 Song-Yuan-Ming", eight historical start dates 1004-1449) from Chinese to Vietnamese. This is a private, non-commercial fan translation for the owner's own game; nothing is published.
+
+1. Read these and follow them exactly (STYLE_PLAIN wins where they differ):
+   - sym-vi/RULES.md
+   - vi-review/STYLE_PLAIN.md  (plain "bình dị" Vietnamese; Vietnamese word order for unit/item names and titles; base-game NQ terms: Sinh mệnh, Hộ giáp, Sĩ khí, Phí duy trì, Trị an, Lượt, Thế lực, Cánh quân ...)
+   - sym-vi/TERMS.md  (decided terms: when the zh occurs, never write the "avoid" form, use the "use" form)
+   Lead rulings learned from earlier chunks (binding):
+   - X王 as a title after a place or with a name: lower-case "vương" (Thục vương Chu Xuân, Yên vương Chu Đệ, Tấn vương), not "Thục Vương".
+   - Names: one spelling per person/place; the `tm` hints already carry the decided form (lead glossary > 1127/1360 translation > bench glossaries). 中原 in prose = Trung Nguyên. Japanese people/clans/places in Hepburn romaji (Taira no Kiyomori, Minamoto no Yoritomo, Hōjō, Ashikaga, Kamakura, Kyōto) as in the 1127/1360 translation.
+   - Surnames: 吕 Lữ, 曾 Tăng, 任 Nhậm, 蔡 Thái (蔡州 Sái Châu), 折 Triết, 翟 Trạch, 万俟 Mặc Kỳ. Khitan/Jurchen/Mongol names: Hán Việt of what is printed (Hốt Tất Liệt, Bá Nhan, Gia Luật Đại Thạch, Hoàn Nhan A Cốt Đả).
+   - Mod help text addresses the player as "bạn"; a woman's "X氏" stays "X thị" (never "Họ X"); rank titles stay Hán Việt; no English calques.
+   - 直辖 X (mission/victory objectives) = "trực tiếp nắm giữ X" / "tự cai quản X" (direct control), never "trực thuộc X" (that means "belongs to X"). 直辖地区 = vùng tự cai quản.
+   - If the source spells a number in Chinese (一千六百), Arabic digits in Vietnamese are fine.
+2. Read the input chunk sym-vi/chunks/CHUNK.json (a JSON list of {id, ctx, zh, tm?}).
+   - `tm` = approved translations of names/terms that appear in zh. Use those exact forms (names: same spelling and capitalisation).
+   - Name-table chunks (ctx names_name_*, regions_onscreen_*, provinces_onscreen_*, factions_screen_name_*, campaign_group_faction_cosmetic_overrides_name_*): give the proper name only. Consecutive names_name ids usually belong to the same faction/culture, so use neighbouring entries to tell Chinese, Khitan/Jurchen/Mongol, Japanese, Korean, Vietnamese, Cham or other Southeast Asian names apart and apply RULES 3a-3d and 3v.
+3. Write sym-vi/out/CHUNK.json: a JSON object {"<id>": "<vietnamese>"} with exactly one entry per input id (every id, same order, none skipped or merged). Never output Chinese characters. Keep every token: [[...]], {{...}}, %s %d %1 %%, literal \n, real line breaks, digits, leading/trailing spaces. Write the file with the Write tool; if the chunk is long you may write it in 2-3 parts named out/CHUNK.partN.json and then merge them with python3 into out/CHUNK.json and delete the parts.
+4. Check: run python3 -c 'import json,re,collections as C;N=re.compile(r"\d+");T=re.compile(r"\[\[[^\]]*\]\]|\{\{[^}]*\}\}|\\n|\n|%[sd1-9%]");i=json.load(open("sym-vi/chunks/CHUNK.json"));o=json.load(open("sym-vi/out/CHUNK.json"));print(len(i),len(o),[e["id"] for e in i if str(e["id"]) not in o or C.Counter(N.findall(e["zh"]))-C.Counter(N.findall(o[str(e["id"])])) or sorted(T.findall(e["zh"]))!=sorted(T.findall(o[str(e["id"])])) or re.search("[㐀-鿿]",o[str(e["id"])])])' — it must print equal counts and []. Fix and rewrite if not.
+Do not write any other file, do not run git, do not touch other folders; if you need a helper script, put it only in /tmp/claude-1000/s/586907771909/scratchpad/agent_CHUNK/. Never use a shared interpreter session. Reply with just "done <n> entries".

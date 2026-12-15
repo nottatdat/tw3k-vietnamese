@@ -1,0 +1,5319 @@
+{
+"sử thực": {
+"a": "R",
+"to": "đúng lịch sử / sự thật lịch sử",
+"zh": [
+"史实"
+],
+"n": 623
+},
+"sử sự": {
+"a": "R",
+"to": "sự kiện lịch sử",
+"zh": [
+"史事"
+],
+"n": 98
+},
+"trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng",
+"zh": [
+"重骑"
+],
+"n": 399
+},
+"bộ chúng": {
+"a": "R",
+"to": "người trong bộ tộc",
+"zh": [
+"部众"
+],
+"n": 338,
+"win": true
+},
+"trọng giáp bộ binh": {
+"a": "R",
+"to": "bộ binh giáp nặng",
+"zh": [
+"重甲步兵"
+],
+"n": 288
+},
+"chuyên thuộc": {
+"a": "R",
+"to": "dành riêng / riêng",
+"zh": [
+"专属"
+],
+"n": 274,
+"win": true
+},
+"chỉnh quân": {
+"a": "R",
+"to": "chỉnh đốn quân",
+"zh": [
+"整军"
+],
+"n": 264
+},
+"cường nỗ": {
+"a": "R",
+"to": "nỏ mạnh",
+"zh": [
+"强弩"
+],
+"n": 251
+},
+"cường nỏ": {
+"a": "R",
+"to": "nỏ mạnh",
+"zh": [
+"强弩"
+],
+"n": 165
+},
+"nỗ thủ": {
+"a": "R",
+"to": "nỏ thủ",
+"zh": [
+"弩手"
+],
+"n": 133
+},
+"quy phụ": {
+"a": "R",
+"to": "theo về / quy thuận",
+"zh": [
+"归附"
+],
+"n": 215
+},
+"bản tộc": {
+"a": "R",
+"to": "của tộc mình",
+"zh": [
+"本族"
+],
+"n": 173,
+"win": true
+},
+"chính doanh": {
+"a": "R",
+"to": "doanh chính quy",
+"zh": [
+"正营"
+],
+"n": 162,
+"win": true
+},
+"chính binh": {
+"a": "R",
+"to": "quân chính quy",
+"zh": [
+"正兵"
+],
+"n": 66
+},
+"đao thuẫn": {
+"a": "R",
+"to": "đao khiên",
+"zh": [
+"刀盾"
+],
+"n": 144
+},
+"đao thuẫn thủ": {
+"a": "R",
+"to": "lính đao khiên",
+"zh": [
+"刀盾手"
+],
+"n": 25
+},
+"thủy sư": {
+"a": "R",
+"to": "thủy quân",
+"zh": [
+"水师"
+],
+"n": 130
+},
+"lập uy": {
+"a": "R",
+"to": "gây uy thế",
+"zh": [
+"立威"
+],
+"n": 129,
+"win": true
+},
+"trọng bộ": {
+"a": "R",
+"to": "bộ binh nặng",
+"zh": [
+"重步"
+],
+"n": 126
+},
+"khai cục": {
+"a": "R",
+"to": "đầu ván / lúc bắt đầu",
+"zh": [
+"开局"
+],
+"n": 126,
+"win": true
+},
+"túc vệ": {
+"a": "R",
+"to": "thị vệ",
+"zh": [
+"宿卫",
+"宿衛"
+],
+"n": 120
+},
+"yêu đao": {
+"a": "R",
+"to": "đao bên hông",
+"zh": [
+"腰刀"
+],
+"n": 97
+},
+"đặc chủng": {
+"a": "R",
+"to": "đặc biệt",
+"zh": [
+"特种"
+],
+"n": 93,
+"note": "đặc chủng = modern military jargon"
+},
+"chỉnh biên": {
+"a": "R",
+"to": "sắp xếp lại quân đội",
+"zh": [
+"整编"
+],
+"n": 92
+},
+"kinh lược ngoại vực": {
+"a": "R",
+"to": "mở mang ngoài cõi",
+"zh": [
+"经略外域"
+],
+"n": 92
+},
+"ngoại phiên": {
+"a": "R",
+"to": "nước chư hầu",
+"zh": [
+"外藩"
+],
+"n": 84
+},
+"bộ kỵ": {
+"a": "R",
+"to": "bộ binh và kỵ binh",
+"zh": [
+"步骑"
+],
+"n": 83
+},
+"tông chủ": {
+"a": "R",
+"to": "thượng quốc",
+"zh": [
+"宗主"
+],
+"n": 80,
+"note": "tông chủ in vi = clan/sect head",
+"win": true
+},
+"hoàn thủ đao": {
+"a": "R",
+"to": "đao chuôi vòng",
+"zh": [
+"环首刀"
+],
+"n": 80
+},
+"chức nghiệp": {
+"a": "R",
+"to": "nghề",
+"zh": [
+"职业"
+],
+"n": 80
+},
+"phá phòng": {
+"a": "R",
+"to": "phá phòng ngự",
+"zh": [
+"破防"
+],
+"n": 77
+},
+"quân trưởng": {
+"a": "R",
+"to": "thủ lĩnh",
+"zh": [
+"君长"
+],
+"n": 74
+},
+"thương lộ": {
+"a": "R",
+"to": "đường buôn",
+"zh": [
+"商路"
+],
+"n": 74
+},
+"kim thích": {
+"a": "M",
+"to": "Chú giải ngày nay",
+"zh": [
+"今释"
+],
+"n": 73
+},
+"chu sư": {
+"a": "R",
+"to": "thủy quân",
+"zh": [
+"舟师"
+],
+"n": 72
+},
+"thường quy": {
+"a": "R",
+"to": "thông thường",
+"zh": [
+"常规"
+],
+"n": 70
+},
+"tinh luyện": {
+"a": "R",
+"to": "thiện chiến",
+"zh": [
+"精练"
+],
+"n": 67,
+"note": "tinh luyện = refining metal",
+"win": true
+},
+"địa khu trị an": {
+"a": "R",
+"to": "trị an khu vực",
+"zh": [
+"地区治安"
+],
+"n": 64
+},
+"binh tịch": {
+"a": "R",
+"to": "sổ lính",
+"zh": [
+"兵籍"
+],
+"n": 62
+},
+"mã đao": {
+"a": "R",
+"to": "đao kỵ binh",
+"zh": [
+"马刀"
+],
+"n": 62
+},
+"kỵ thủ": {
+"a": "R",
+"to": "kỵ sĩ",
+"zh": [
+"骑手",
+"射手"
+],
+"n": 62
+},
+"đạo phỉ": {
+"a": "R",
+"to": "cướp / giặc cướp",
+"zh": [
+"盗匪"
+],
+"n": 61
+},
+"chỉnh bị": {
+"a": "R",
+"to": "chuẩn bị",
+"zh": [
+"整备"
+],
+"n": 60
+},
+"chế thức": {
+"a": "R",
+"to": "tiêu chuẩn",
+"zh": [
+"制式"
+],
+"n": 60
+},
+"thành phòng": {
+"a": "R",
+"to": "phòng thủ thành",
+"zh": [
+"城防"
+],
+"n": 56
+},
+"vương sư": {
+"a": "R",
+"to": "quân nhà vua",
+"zh": [
+"王师"
+],
+"n": 55
+},
+"chuyển chiến": {
+"a": "R",
+"to": "chinh chiến khắp",
+"zh": [
+"转战"
+],
+"n": 55,
+"win": true
+},
+"lộ tuyến": {
+"a": "R",
+"to": "đường lối",
+"zh": [
+"路线"
+],
+"n": 54
+},
+"binh tuyến": {
+"a": "R",
+"to": "các đơn vị",
+"zh": [
+"兵线"
+],
+"n": 54,
+"win": true
+},
+"thương lữ": {
+"a": "R",
+"to": "khách buôn",
+"zh": [
+"商旅"
+],
+"n": 53
+},
+"đại tính": {
+"a": "R",
+"to": "đại tộc / họ lớn",
+"zh": [
+"大姓"
+],
+"n": 51,
+"note": "tính is not used for surname"
+},
+"quan thự": {
+"a": "R",
+"to": "nha môn",
+"zh": [
+"官署"
+],
+"n": 49
+},
+"chu tốt": {
+"a": "R",
+"to": "lính thuyền",
+"zh": [
+"舟卒"
+],
+"n": 45
+},
+"trường binh": {
+"a": "R",
+"to": "binh khí dài",
+"zh": [
+"长兵"
+],
+"n": 45
+},
+"chính sóc": {
+"a": "R",
+"to": "chính thống",
+"zh": [
+"正朔"
+],
+"n": 45
+},
+"suy định": {
+"a": "R",
+"to": "phỏng đoán",
+"zh": [
+"推定"
+],
+"n": 45
+},
+"chiêu phủ": {
+"a": "R",
+"to": "vỗ về / chiêu an",
+"zh": [
+"招抚"
+],
+"n": 44
+},
+"cảng thị": {
+"a": "R",
+"to": "thương cảng",
+"zh": [
+"港市"
+],
+"n": 44
+},
+"đại phủ": {
+"a": "R",
+"to": "rìu lớn",
+"zh": [
+"大斧"
+],
+"n": 42
+},
+"cụ trang": {
+"a": "R",
+"to": "kỵ binh ngựa giáp",
+"zh": [
+"具装"
+],
+"n": 41
+},
+"trọng binh": {
+"a": "R",
+"to": "nhiều quân",
+"zh": [
+"重兵"
+],
+"n": 40
+},
+"công phường": {
+"a": "R",
+"to": "xưởng",
+"zh": [
+"工坊"
+],
+"n": 39
+},
+"giác cung": {
+"a": "R",
+"to": "cung sừng",
+"zh": [
+"角弓"
+],
+"n": 39
+},
+"quân chúng": {
+"a": "M",
+"to": "quân lính / binh sĩ",
+"zh": [
+"军众"
+],
+"n": 38,
+"note": "quân chúng = the masses in vi"
+},
+"trung khu": {
+"a": "R",
+"to": "đầu não",
+"zh": [
+"中枢"
+],
+"n": 38
+},
+"bộ soái": {
+"a": "R",
+"to": "thủ lĩnh bộ lạc",
+"zh": [
+"部帅"
+],
+"n": 37
+},
+"kiêu tướng": {
+"a": "R",
+"to": "mãnh tướng",
+"zh": [
+"骁将"
+],
+"n": 37
+},
+"thiêm quân": {
+"a": "R",
+"to": "quân bắt lính",
+"zh": [
+"签军"
+],
+"n": 37
+},
+"trọng giáp cung kỵ": {
+"a": "R",
+"to": "cung kỵ giáp nặng",
+"zh": [
+"重甲弓骑"
+],
+"n": 36
+},
+"biên luyện": {
+"a": "R",
+"to": "luyện binh",
+"zh": [
+"编练"
+],
+"n": 34
+},
+"mãnh công": {
+"a": "R",
+"to": "đòn đánh mạnh",
+"zh": [
+"猛攻"
+],
+"n": 34
+},
+"phản chế": {
+"a": "R",
+"to": "đối phó",
+"zh": [
+"反制"
+],
+"n": 33
+},
+"phương lược": {
+"a": "R",
+"to": "kế sách",
+"zh": [
+"方略"
+],
+"n": 32
+},
+"trọng giáp trường thương": {
+"a": "R",
+"to": "trường thương giáp nặng",
+"zh": [
+"重甲长枪"
+],
+"n": 32
+},
+"trọng khải": {
+"a": "R",
+"to": "giáp nặng",
+"zh": [
+"重铠"
+],
+"n": 31
+},
+"sơn nhạc": {
+"a": "R",
+"to": "vùng núi",
+"zh": [
+"山岳"
+],
+"n": 31
+},
+"cận chiến bộ binh": {
+"a": "M",
+"to": "bộ binh cận chiến",
+"zh": [
+"近战步兵"
+],
+"n": 31,
+"note": "word order"
+},
+"đoàn luyện": {
+"a": "R",
+"to": "dân quân",
+"zh": [
+"团练"
+],
+"n": 31
+},
+"bộ trận": {
+"a": "R",
+"to": "trận bộ binh",
+"zh": [
+"步阵"
+],
+"n": 30
+},
+"nghênh chiến": {
+"a": "R",
+"to": "đón đánh",
+"zh": [
+"迎战"
+],
+"n": 30
+},
+"nghĩa sư": {
+"a": "R",
+"to": "nghĩa quân",
+"zh": [
+"义师"
+],
+"n": 30
+},
+"bôn tập": {
+"a": "R",
+"to": "tập kích đường xa",
+"zh": [
+"奔袭"
+],
+"n": 30
+},
+"chuyên tinh": {
+"a": "R",
+"to": "chuyên về",
+"zh": [
+"专精"
+],
+"n": 30
+},
+"ngoại phóng": {
+"a": "R",
+"to": "phái ra ngoài",
+"zh": [
+"外放"
+],
+"n": 30
+},
+"định đô": {
+"a": "R",
+"to": "đóng đô",
+"zh": [
+"定都"
+],
+"n": 29
+},
+"hãn tốt": {
+"a": "R",
+"to": "lính hung hãn",
+"zh": [
+"悍卒"
+],
+"n": 29
+},
+"á văn hóa": {
+"a": "M",
+"to": "tiểu văn hóa",
+"zh": [
+"亚文化"
+],
+"n": 29,
+"note": "á văn hóa = subculture"
+},
+"vương bài": {
+"a": "R",
+"to": "át chủ bài",
+"zh": [
+"王牌"
+],
+"n": 29,
+"note": "vương bài = king's tablet"
+},
+"mậu dịch": {
+"a": "R",
+"to": "thương mại",
+"zh": [],
+"n": 29
+},
+"quân tư": {
+"a": "R",
+"to": "quân nhu",
+"zh": [
+"军资"
+],
+"n": 28
+},
+"trọng cung kỵ": {
+"a": "R",
+"to": "cung kỵ nặng",
+"zh": [
+"重弓骑"
+],
+"n": 28
+},
+"thủ thần": {
+"a": "R",
+"to": "quan trấn thủ",
+"zh": [
+"守臣"
+],
+"n": 28
+},
+"thống ngự": {
+"a": "R",
+"to": "thống lĩnh",
+"zh": [
+"统御"
+],
+"n": 28
+},
+"thú tốt": {
+"a": "R",
+"to": "lính thú",
+"zh": [
+"戍卒",
+"守卒"
+],
+"n": 28
+},
+"mã trường": {
+"a": "R",
+"to": "bãi ngựa",
+"zh": [
+"马场"
+],
+"n": 27
+},
+"điều phòng": {
+"a": "R",
+"to": "đổi quân phòng thủ",
+"zh": [
+"调防"
+],
+"n": 27
+},
+"hợp cung": {
+"a": "M",
+"to": "cung phức hợp",
+"zh": [
+"合弓"
+],
+"n": 27,
+"note": "hợp cung = confer testimony"
+},
+"lương đạo": {
+"a": "R",
+"to": "đường tiếp lương",
+"zh": [
+"粮道"
+],
+"n": 26
+},
+"tán trận": {
+"a": "R",
+"to": "đội hình tản",
+"zh": [
+"散阵"
+],
+"n": 25
+},
+"chỉnh huấn": {
+"a": "R",
+"to": "huấn luyện lại / chấn chỉnh quân",
+"zh": [
+"整训"
+],
+"n": 25
+},
+"bản quốc": {
+"a": "R",
+"to": "nước mình / nước ta",
+"zh": [
+"本国"
+],
+"n": 24,
+"win": true
+},
+"hành nhân": {
+"a": "M",
+"to": "sứ giả",
+"zh": [
+"行人"
+],
+"n": 24,
+"note": "hành nhân = envoy here, not passer-by"
+},
+"quy tâm": {
+"a": "R",
+"to": "một lòng theo về / quy thuận",
+"zh": [
+"归心"
+],
+"n": 24
+},
+"thương đạo": {
+"a": "R",
+"to": "đường buôn",
+"zh": [
+"商道"
+],
+"n": 24
+},
+"chiêu tập": {
+"a": "R",
+"to": "chiêu mộ / tập hợp",
+"zh": [
+"招集"
+],
+"n": 24
+},
+"trấn thú": {
+"a": "R",
+"to": "đồn trú",
+"zh": [
+"镇戍"
+],
+"n": 24
+},
+"hãn tướng": {
+"a": "R",
+"to": "dũng tướng",
+"zh": [
+"悍将"
+],
+"n": 24
+},
+"đao bài thủ": {
+"a": "R",
+"to": "lính đao khiên",
+"zh": [
+"刀牌手"
+],
+"n": 24
+},
+"danh tướng chuyên thuộc": {
+"a": "R",
+"to": "dành riêng cho danh tướng",
+"zh": [
+"名将专属"
+],
+"n": 24,
+"win": true
+},
+"mã chính": {
+"a": "R",
+"to": "trại ngựa",
+"zh": [
+"马政"
+],
+"n": 23
+},
+"trưng phát": {
+"a": "R",
+"to": "huy động / trưng dụng",
+"zh": [
+"征发"
+],
+"n": 23
+},
+"chính kỵ": {
+"a": "R",
+"to": "kỵ binh chủ lực",
+"zh": [
+"正骑"
+],
+"n": 23
+},
+"thu biên": {
+"a": "R",
+"to": "thu nhận / thu nạp",
+"zh": [
+"收编"
+],
+"n": 23
+},
+"vận hà": {
+"a": "R",
+"to": "kênh đào / sông đào",
+"zh": [
+"运河"
+],
+"n": 23
+},
+"thông sứ": {
+"a": "R",
+"to": "sai sứ qua lại",
+"zh": [
+"通使"
+],
+"n": 22
+},
+"bản bộ": {
+"a": "R",
+"to": "nòng cốt",
+"zh": [
+"本部"
+],
+"n": 22,
+"win": true
+},
+"phản chính": {
+"a": "R",
+"to": "quay về chính thống",
+"zh": [
+"反正"
+],
+"n": 22,
+"win": true
+},
+"binh uy": {
+"a": "R",
+"to": "uy thế quân đội",
+"zh": [
+"兵威"
+],
+"n": 22
+},
+"đỉnh giai": {
+"a": "R",
+"to": "cấp cao nhất / bậc cao nhất",
+"zh": [
+"顶阶"
+],
+"n": 22
+},
+"biên địa": {
+"a": "R",
+"to": "vùng biên",
+"zh": [
+"边地"
+],
+"n": 21
+},
+"phủ khố": {
+"a": "R",
+"to": "kho nhà nước",
+"zh": [
+"府库"
+],
+"n": 21
+},
+"túc tướng": {
+"a": "R",
+"to": "lão tướng",
+"zh": [
+"宿将"
+],
+"n": 21
+},
+"thanh viện": {
+"a": "R",
+"to": "tiếp ứng / hỗ trợ lẫn nhau",
+"zh": [
+"声援"
+],
+"n": 21
+},
+"thần chủ": {
+"a": "R",
+"to": "bài vị",
+"zh": [
+"神主"
+],
+"n": 21
+},
+"chuyên khắc": {
+"a": "R",
+"to": "chuyên khắc chế",
+"zh": [
+"专克"
+],
+"n": 21
+},
+"liên châu": {
+"a": "R",
+"to": "liên hoàn",
+"zh": [
+"连珠"
+],
+"n": 21
+},
+"binh bài": {
+"a": "R",
+"to": "lệnh bài",
+"zh": [
+"兵牌"
+],
+"n": 21
+},
+"mộ hóa": {
+"a": "R",
+"to": "ngưỡng mộ văn hóa",
+"zh": [
+"慕化"
+],
+"n": 21
+},
+"hỏa súng": {
+"a": "R",
+"to": "súng hỏa mai / súng",
+"zh": [
+"火铳"
+],
+"n": 21,
+"win": true
+},
+"thổ khấu": {
+"a": "R",
+"to": "thổ phỉ",
+"zh": [
+"土寇"
+],
+"n": 21
+},
+"tụ lạc": {
+"a": "R",
+"to": "làng bản / thôn xóm",
+"zh": [
+"聚落"
+],
+"n": 20
+},
+"kiếm tốt": {
+"a": "R",
+"to": "lính kiếm",
+"zh": [
+"剑卒"
+],
+"n": 20
+},
+"kiếm kỵ": {
+"a": "R",
+"to": "kỵ binh kiếm",
+"zh": [
+"剑骑"
+],
+"n": 20
+},
+"sĩ tốt": {
+"a": "R",
+"to": "quân lính",
+"zh": [
+"士卒"
+],
+"n": 20
+},
+"trữ quân": {
+"a": "R",
+"to": "thái tử / người kế vị",
+"zh": [
+"储君"
+],
+"n": 20
+},
+"đại chính": {
+"a": "R",
+"to": "chính sách lớn",
+"zh": [
+"大政"
+],
+"n": 20
+},
+"viễn trình": {
+"a": "M",
+"to": "tầm xa / bắn xa",
+"zh": [
+"远程"
+],
+"n": 20,
+"note": "viễn trình = distance travelled; means ranged unit"
+},
+"binh trì": {
+"a": "R",
+"to": "kho quân",
+"zh": [
+"兵池"
+],
+"n": 20
+},
+"hỏa lực chi viện": {
+"a": "R",
+"to": "bắn yểm trợ",
+"zh": [
+"火力支援"
+],
+"n": 20
+},
+"hỗ thị": {
+"a": "R",
+"to": "chợ biên giới / giao thương biên giới",
+"zh": [
+"互市"
+],
+"n": 19
+},
+"an trí": {
+"a": "R",
+"to": "cho định cư",
+"zh": [
+"安置"
+],
+"n": 19
+},
+"khai sáng": {
+"a": "R",
+"to": "sáng lập",
+"zh": [
+"开创"
+],
+"n": 19
+},
+"chỉnh hợp": {
+"a": "R",
+"to": "hợp nhất / sáp nhập",
+"zh": [
+"整合"
+],
+"n": 19
+},
+"trưng điều": {
+"a": "R",
+"to": "điều động / trưng tập",
+"zh": [
+"征调"
+],
+"n": 19
+},
+"vương tượng": {
+"a": "R",
+"to": "voi của vua",
+"zh": [
+"王象"
+],
+"n": 19
+},
+"đại sách": {
+"a": "R",
+"to": "kế lớn / quốc sách",
+"zh": [
+"大策"
+],
+"n": 19
+},
+"cự lực": {
+"a": "R",
+"to": "sức mạnh phi thường",
+"zh": [
+"巨力"
+],
+"n": 19
+},
+"cấm lữ": {
+"a": "R",
+"to": "cấm quân",
+"zh": [
+"禁旅"
+],
+"n": 19
+},
+"phái hệ": {
+"a": "M",
+"to": "thế lực",
+"zh": [
+"派系"
+],
+"n": 19,
+"note": "base game term for faction"
+},
+"các thần": {
+"a": "R",
+"to": "đại thần nội các",
+"zh": [
+"阁臣"
+],
+"n": 19
+},
+"chúng chí": {
+"a": "R",
+"to": "đồng lòng / ý chí chung",
+"zh": [
+"众志"
+],
+"n": 19
+},
+"hợp quân": {
+"a": "R",
+"to": "gộp quân",
+"zh": [
+"合军"
+],
+"n": 19
+},
+"y quan": {
+"a": "R",
+"to": "mũ áo",
+"zh": [
+"衣冠"
+],
+"n": 18,
+"win": true
+},
+"diêm trường": {
+"a": "R",
+"to": "ruộng muối / bãi muối",
+"zh": [
+"盐场"
+],
+"n": 18
+},
+"du xạ": {
+"a": "R",
+"to": "bắn quấy rối",
+"zh": [
+"游射"
+],
+"n": 18
+},
+"hương trị": {
+"a": "R",
+"to": "quản lý làng xã",
+"zh": [
+"乡治"
+],
+"n": 18
+},
+"quan gia": {
+"a": "M",
+"to": "nhà nước / quan phủ",
+"zh": [
+"官家"
+],
+"n": 18,
+"note": "quan gia = emperor in Song usage; here means officialdom"
+},
+"quân quốc": {
+"a": "R",
+"to": "việc quân việc nước",
+"zh": [
+"军国"
+],
+"n": 18,
+"win": true
+},
+"trường phủ": {
+"a": "R",
+"to": "rìu dài",
+"zh": [
+"长斧"
+],
+"n": 18
+},
+"đại khu": {
+"a": "R",
+"to": "vùng",
+"zh": [
+"大区"
+],
+"n": 18
+},
+"uy chấn": {
+"a": "R",
+"to": "lẫy lừng",
+"zh": [
+"威震",
+"威振"
+],
+"n": 18
+},
+"công tự": {
+"a": "M",
+"to": "trật tự công cộng",
+"zh": [
+"公序"
+],
+"n": 17,
+"note": "công tự = meaningless calque of 公序"
+},
+"bộ quân": {
+"a": "R",
+"to": "bộ binh",
+"zh": [
+"步军"
+],
+"n": 17
+},
+"tông phiên": {
+"a": "R",
+"to": "quan hệ tông chủ - chư hầu",
+"zh": [
+"宗藩"
+],
+"n": 17
+},
+"hiệp thương": {
+"a": "R",
+"to": "thương lượng",
+"zh": [
+"协商"
+],
+"n": 17,
+"note": "hiệp thương = modern political jargon"
+},
+"trọng nỗ": {
+"a": "R",
+"to": "nỏ nặng",
+"zh": [
+"重弩"
+],
+"n": 17
+},
+"cường cung": {
+"a": "R",
+"to": "cung mạnh",
+"zh": [
+"强弓"
+],
+"n": 17
+},
+"xa thuyền": {
+"a": "R",
+"to": "thuyền guồng",
+"zh": [
+"车船"
+],
+"n": 17
+},
+"cốt đóa": {
+"a": "R",
+"to": "chùy",
+"zh": [
+"骨朵"
+],
+"n": 17
+},
+"ám kim": {
+"a": "R",
+"to": "vàng sẫm",
+"zh": [
+"暗金"
+],
+"n": 17
+},
+"hàng lộ": {
+"a": "R",
+"to": "tuyến đường biển",
+"zh": [
+"航路"
+],
+"n": 17
+},
+"bộ doanh": {
+"a": "R",
+"to": "doanh bộ binh",
+"zh": [
+"步营"
+],
+"n": 17
+},
+"tiễn lâu": {
+"a": "R",
+"to": "tháp tên / chòi bắn",
+"zh": [
+"箭楼"
+],
+"n": 16
+},
+"sơn trạch": {
+"a": "R",
+"to": "núi rừng đầm nước",
+"zh": [
+"山泽"
+],
+"n": 16
+},
+"quan phòng": {
+"a": "R",
+"to": "cửa ải",
+"zh": [
+"关防"
+],
+"n": 16
+},
+"định sách": {
+"a": "R",
+"to": "quyết định việc lập vua",
+"zh": [
+"定策"
+],
+"n": 16,
+"win": true
+},
+"tướng hiệu": {
+"a": "R",
+"to": "tướng tá",
+"zh": [
+"将校"
+],
+"n": 16
+},
+"thống trù": {
+"a": "R",
+"to": "điều phối chung",
+"zh": [
+"统筹"
+],
+"n": 16
+},
+"mãnh hỏa": {
+"a": "R",
+"to": "lửa dữ",
+"zh": [
+"猛火"
+],
+"n": 16
+},
+"độc tiễn": {
+"a": "R",
+"to": "tên độc",
+"zh": [
+"毒箭"
+],
+"n": 16
+},
+"trọng vệ": {
+"a": "R",
+"to": "vệ binh giáp nặng",
+"zh": [
+"重卫"
+],
+"n": 16
+},
+"hải lợi": {
+"a": "R",
+"to": "lợi từ biển",
+"zh": [
+"海利"
+],
+"n": 16
+},
+"bị chiến": {
+"a": "R",
+"to": "chuẩn bị chiến",
+"zh": [
+"备战"
+],
+"n": 16
+},
+"giáp phiến": {
+"a": "R",
+"to": "mảnh giáp",
+"zh": [
+"甲片"
+],
+"n": 15
+},
+"qua binh": {
+"a": "R",
+"to": "lính cầm qua",
+"zh": [
+"戈兵"
+],
+"n": 15
+},
+"nhuệ tốt": {
+"a": "R",
+"to": "lính tinh nhuệ",
+"zh": [
+"锐卒"
+],
+"n": 15
+},
+"tướng lại": {
+"a": "R",
+"to": "tướng và quan lại",
+"zh": [
+"将吏"
+],
+"n": 15
+},
+"gián sứ": {
+"a": "R",
+"to": "người dò thám",
+"zh": [
+"间使"
+],
+"n": 15
+},
+"phú dịch": {
+"a": "R",
+"to": "thuế và dao dịch",
+"zh": [
+"赋役"
+],
+"n": 15
+},
+"bản gia": {
+"a": "R",
+"to": "nhà ta",
+"zh": [
+"本家"
+],
+"n": 15,
+"win": true
+},
+"lương vận": {
+"a": "R",
+"to": "vận chuyển lương",
+"zh": [
+"粮运"
+],
+"n": 15
+},
+"sĩ đoàn": {
+"a": "R",
+"to": "đoàn võ sĩ",
+"zh": [
+"士团"
+],
+"n": 15
+},
+"thiêm phát": {
+"a": "R",
+"to": "trưng tập",
+"zh": [
+"签发"
+],
+"n": 15
+},
+"thổ quân": {
+"a": "R",
+"to": "quân địa phương",
+"zh": [
+"土军"
+],
+"n": 15
+},
+"minh văn": {
+"a": "R",
+"to": "chữ khắc",
+"zh": [
+"铭文"
+],
+"n": 14
+},
+"sách sĩ": {
+"a": "R",
+"to": "mưu sĩ / thuyết khách",
+"zh": [
+"策士"
+],
+"n": 14
+},
+"hương ấp": {
+"a": "R",
+"to": "làng xóm",
+"zh": [
+"乡邑"
+],
+"n": 14
+},
+"mục địa": {
+"a": "R",
+"to": "bãi chăn thả",
+"zh": [
+"牧地"
+],
+"n": 14
+},
+"phục vị": {
+"a": "R",
+"to": "lên ngôi lại",
+"zh": [
+"复位"
+],
+"n": 14
+},
+"quân quan": {
+"a": "R",
+"to": "sĩ quan",
+"zh": [
+"军官"
+],
+"n": 14
+},
+"kiện nhi": {
+"a": "R",
+"to": "dũng sĩ / trai tráng",
+"zh": [
+"健儿"
+],
+"n": 14
+},
+"tạp loại": {
+"a": "R",
+"to": "các tộc lẫn tạp",
+"zh": [
+"杂类"
+],
+"n": 14
+},
+"hải khấu": {
+"a": "R",
+"to": "giặc biển",
+"zh": [
+"海寇"
+],
+"n": 14
+},
+"tàn bộ": {
+"a": "R",
+"to": "tàn dư",
+"zh": [
+"残部"
+],
+"n": 14
+},
+"triều cương": {
+"a": "R",
+"to": "kỷ cương triều đình",
+"zh": [
+"朝纲"
+],
+"n": 14
+},
+"đột kích trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng xung kích",
+"zh": [
+"突击重骑"
+],
+"n": 14
+},
+"trường mâu thủ": {
+"a": "R",
+"to": "lính giáo dài",
+"zh": [
+"长矛手"
+],
+"n": 14
+},
+"trường phủ thủ": {
+"a": "R",
+"to": "lính rìu dài",
+"zh": [
+"长斧手"
+],
+"n": 14
+},
+"tổng cương": {
+"a": "R",
+"to": "cương lĩnh chung",
+"zh": [
+"总纲"
+],
+"n": 14
+},
+"trọng đao bộ binh": {
+"a": "R",
+"to": "bộ binh đao nặng",
+"zh": [
+"重刀步兵"
+],
+"n": 14
+},
+"mãnh an trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng Mãnh an",
+"zh": [
+"猛安重骑"
+],
+"n": 14
+},
+"ô chùy trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng ô chùy",
+"zh": [
+"乌锤重骑"
+],
+"n": 14
+},
+"quải tử mã trọng": {
+"a": "R",
+"to": "kỵ binh nặng quải tử mã",
+"zh": [
+"拐子马重"
+],
+"n": 14
+},
+"mã trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng",
+"zh": [
+"马重骑"
+],
+"n": 14
+},
+"thiết giáp cường nỗ": {
+"a": "R",
+"to": "nỏ mạnh giáp sắt",
+"zh": [
+"铁甲强弩"
+],
+"n": 14
+},
+"giáp trụ tinh lương": {
+"a": "R",
+"to": "giáp tốt",
+"zh": [
+"甲胄精良"
+],
+"n": 14
+},
+"diêm đinh": {
+"a": "R",
+"to": "dân làm muối",
+"zh": [
+"盐丁"
+],
+"n": 14
+},
+"trung giáp": {
+"a": "R",
+"to": "giáp vừa",
+"zh": [
+"中甲"
+],
+"n": 14
+},
+"suy quan": {
+"a": "M",
+"to": "Thôi quan",
+"zh": [
+"推官"
+],
+"n": 14,
+"note": "推官 reads thôi, not suy"
+},
+"sủng cơ": {
+"a": "R",
+"to": "thiếp yêu",
+"zh": [
+"宠姬"
+],
+"n": 13
+},
+"ấp tụ": {
+"a": "R",
+"to": "làng xóm",
+"zh": [
+"邑聚"
+],
+"n": 13
+},
+"bộ cung": {
+"a": "R",
+"to": "cung bộ binh",
+"zh": [
+"步弓"
+],
+"n": 13
+},
+"bộ vệ": {
+"a": "R",
+"to": "vệ binh bộ",
+"zh": [
+"步卫"
+],
+"n": 13
+},
+"mục kỵ": {
+"a": "R",
+"to": "kỵ binh chăn ngựa",
+"zh": [
+"牧骑"
+],
+"n": 13
+},
+"kỵ bộ": {
+"a": "R",
+"to": "kỵ binh và bộ binh",
+"zh": [
+"骑步"
+],
+"n": 13
+},
+"gián nhân": {
+"a": "R",
+"to": "người do thám",
+"zh": [
+"间人"
+],
+"n": 13
+},
+"đối xạ": {
+"a": "R",
+"to": "bắn nhau",
+"zh": [
+"对射"
+],
+"n": 13
+},
+"nghĩa đinh": {
+"a": "R",
+"to": "dân binh",
+"zh": [
+"义丁"
+],
+"n": 13
+},
+"dân tráng": {
+"a": "R",
+"to": "trai tráng",
+"zh": [
+"民壮"
+],
+"n": 13
+},
+"khởi dụng": {
+"a": "R",
+"to": "bổ nhiệm lại / dùng lại",
+"zh": [
+"起用"
+],
+"n": 13
+},
+"phục tước": {
+"a": "R",
+"to": "được khôi phục tước vị",
+"zh": [
+"复爵"
+],
+"n": 13
+},
+"sơn tốt": {
+"a": "R",
+"to": "lính núi",
+"zh": [
+"山卒"
+],
+"n": 12
+},
+"cừ soái": {
+"a": "R",
+"to": "thủ lĩnh",
+"zh": [
+"渠帅"
+],
+"n": 12
+},
+"phân chưởng": {
+"a": "R",
+"to": "phụ trách / cai quản",
+"zh": [
+"分掌"
+],
+"n": 12
+},
+"tướng lược": {
+"a": "R",
+"to": "tài cầm quân",
+"zh": [
+"将略"
+],
+"n": 12
+},
+"niên gian": {
+"a": "R",
+"to": "những năm",
+"zh": [
+"年间"
+],
+"n": 12
+},
+"thiết khải": {
+"a": "R",
+"to": "giáp sắt",
+"zh": [
+"铁铠"
+],
+"n": 12
+},
+"trọng tiễn": {
+"a": "R",
+"to": "tên nặng",
+"zh": [
+"重箭"
+],
+"n": 12
+},
+"thủ chiến": {
+"a": "R",
+"to": "phòng thủ",
+"zh": [
+"守战"
+],
+"n": 12
+},
+"trực hạt": {
+"a": "R",
+"to": "trực thuộc",
+"zh": [
+"直辖"
+],
+"n": 12
+},
+"cầm tướng": {
+"a": "R",
+"to": "bắt tướng",
+"zh": [
+"擒将"
+],
+"n": 12
+},
+"bạo lệ": {
+"a": "R",
+"to": "bạo ngược",
+"zh": [
+"暴戾"
+],
+"n": 12
+},
+"thông cống": {
+"a": "R",
+"to": "triều cống",
+"zh": [
+"通贡"
+],
+"n": 12
+},
+"tiên nhân": {
+"a": "R",
+"to": "tổ tiên",
+"zh": [
+"先人",
+"仙人"
+],
+"n": 12,
+"note": "先人; 仙人 would be thần tiên"
+},
+"tôn lễ": {
+"a": "R",
+"to": "lễ tôn kính",
+"zh": [
+"尊礼"
+],
+"n": 11
+},
+"quốc thị": {
+"a": "R",
+"to": "đường lối quốc gia",
+"zh": [
+"国是"
+],
+"n": 11
+},
+"quần đạo": {
+"a": "R",
+"to": "bọn cướp",
+"zh": [
+"群盗"
+],
+"n": 11
+},
+"lão tốt": {
+"a": "R",
+"to": "lính già",
+"zh": [
+"老卒"
+],
+"n": 11
+},
+"hợp biên": {
+"a": "R",
+"to": "gộp chung",
+"zh": [
+"合编"
+],
+"n": 11
+},
+"hợp luyện": {
+"a": "R",
+"to": "luyện chung",
+"zh": [
+"合练"
+],
+"n": 11
+},
+"bộ nỏ": {
+"a": "R",
+"to": "nỏ bộ binh",
+"zh": [
+"步弩"
+],
+"n": 11
+},
+"bộ xạ": {
+"a": "R",
+"to": "cung thủ bộ",
+"zh": [
+"步射"
+],
+"n": 11
+},
+"cự mã": {
+"a": "R",
+"to": "chông chắn ngựa",
+"zh": [
+"拒马"
+],
+"n": 11
+},
+"thương hồ": {
+"a": "M",
+"to": "thương nhân người Hồ",
+"zh": [
+"商胡"
+],
+"n": 11,
+"note": "商胡 = merchants of the Hu, not a thương hồ boat trader"
+},
+"hào soái": {
+"a": "R",
+"to": "thủ lĩnh",
+"zh": [
+"豪帅"
+],
+"n": 11
+},
+"giáp trượng": {
+"a": "R",
+"to": "giáp và binh khí",
+"zh": [
+"甲仗"
+],
+"n": 11
+},
+"di soái": {
+"a": "R",
+"to": "thủ lĩnh người Di",
+"zh": [
+"夷帅"
+],
+"n": 11
+},
+"lưu ngụ": {
+"a": "R",
+"to": "ngụ cư",
+"zh": [
+"流寓"
+],
+"n": 11
+},
+"khí giáp": {
+"a": "R",
+"to": "trang bị",
+"zh": [
+"器甲"
+],
+"n": 11
+},
+"xung kỵ": {
+"a": "R",
+"to": "kỵ binh xung kích",
+"zh": [
+"冲骑"
+],
+"n": 11
+},
+"nha binh trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng",
+"zh": [
+"牙兵重骑"
+],
+"n": 11,
+"note": "nha binh = thân binh"
+},
+"hộ thương": {
+"a": "R",
+"to": "hộ tống thương đội",
+"zh": [
+"护商"
+],
+"n": 11
+},
+"đống lương": {
+"a": "R",
+"to": "rường cột",
+"zh": [
+"栋梁"
+],
+"n": 11
+},
+"khu tướng": {
+"a": "R",
+"to": "Khu mật sứ",
+"zh": [
+"枢相"
+],
+"n": 11,
+"note": "枢相 = Khu mật"
+},
+"hương xã": {
+"a": "R",
+"to": "hội làng",
+"zh": [
+"乡社"
+],
+"n": 11
+},
+"đại hào": {
+"a": "R",
+"to": "hào trưởng",
+"zh": [
+"大豪"
+],
+"n": 11
+},
+"cổ chế": {
+"a": "R",
+"to": "lề lối xưa",
+"zh": [
+"古制"
+],
+"n": 11
+},
+"dịch lộ": {
+"a": "R",
+"to": "đường trạm",
+"zh": [
+"驿路"
+],
+"n": 11
+},
+"phản xung": {
+"a": "R",
+"to": "phản công",
+"zh": [
+"反冲"
+],
+"n": 11
+},
+"trọng nỏ": {
+"a": "R",
+"to": "nỏ nặng",
+"zh": [
+"重弩"
+],
+"n": 11
+},
+"lâu thuyền thủy sư": {
+"a": "R",
+"to": "thủy quân lâu thuyền",
+"zh": [
+"楼船水师"
+],
+"n": 11
+},
+"thủ súng": {
+"a": "R",
+"to": "súng cầm tay",
+"zh": [
+"手铳"
+],
+"n": 11
+},
+"nguyên thần": {
+"a": "M",
+"to": "bề tôi nhà Nguyên",
+"zh": [
+"元臣"
+],
+"n": 11,
+"note": "元臣 = Yuan minister"
+},
+"tổng lãm chính vụ": {
+"a": "R",
+"to": "nắm mọi việc chính sự",
+"zh": [
+"总揽政务"
+],
+"n": 11
+},
+"sớ tiến": {
+"a": "R",
+"to": "dâng sớ tiến cử",
+"zh": [
+"疏荐"
+],
+"n": 11
+},
+"binh tinh": {
+"a": "R",
+"to": "quân tinh",
+"zh": [
+"兵精"
+],
+"n": 11
+},
+"lưu tán": {
+"a": "R",
+"to": "lưu lạc",
+"zh": [
+"流散"
+],
+"n": 11
+},
+"tuyển phong": {
+"a": "R",
+"to": "tiên phong tinh nhuệ",
+"zh": [
+"选锋"
+],
+"n": 10
+},
+"tụ ấp": {
+"a": "R",
+"to": "làng xóm",
+"zh": [
+"聚邑"
+],
+"n": 10
+},
+"vương trướng": {
+"a": "R",
+"to": "lều vua",
+"zh": [
+"王帐"
+],
+"n": 10
+},
+"cố quốc": {
+"a": "R",
+"to": "nước cũ",
+"zh": [
+"故国"
+],
+"n": 10
+},
+"trọng binh khí": {
+"a": "R",
+"to": "binh khí nặng",
+"zh": [
+"重兵器"
+],
+"n": 10
+},
+"ấp lạc": {
+"a": "R",
+"to": "làng ấp",
+"zh": [
+"邑落"
+],
+"n": 10
+},
+"lại trị": {
+"a": "R",
+"to": "việc quản quan lại",
+"zh": [
+"吏治"
+],
+"n": 10
+},
+"vương kinh": {
+"a": "R",
+"to": "kinh đô",
+"zh": [
+"王京"
+],
+"n": 10
+},
+"tấn thất": {
+"a": "R",
+"to": "nhà Tấn",
+"zh": [
+"晋室"
+],
+"n": 10
+},
+"súc sản": {
+"a": "R",
+"to": "gia súc / sản phẩm chăn nuôi",
+"zh": [
+"畜产"
+],
+"n": 10
+},
+"chủ trì phủ nghị": {
+"a": "R",
+"to": "chủ trì bàn việc phủ",
+"zh": [
+"主持府议"
+],
+"n": 10
+},
+"thống lý chính vụ": {
+"a": "R",
+"to": "coi việc chính sự",
+"zh": [
+"统理政务"
+],
+"n": 10
+},
+"thống quản văn thư": {
+"a": "R",
+"to": "quản văn thư",
+"zh": [
+"统管文书"
+],
+"n": 10
+},
+"xử lý ngoại sự": {
+"a": "R",
+"to": "lo việc ngoại giao",
+"zh": [
+"处理外事"
+],
+"n": 10
+},
+"lợi khí": {
+"a": "R",
+"to": "vũ khí sắc bén",
+"zh": [
+"利器"
+],
+"n": 10
+},
+"trầm nghị": {
+"a": "R",
+"to": "điềm tĩnh kiên cường",
+"zh": [
+"沉毅"
+],
+"n": 10
+},
+"phát động chính biến": {
+"a": "R",
+"to": "làm chính biến",
+"zh": [
+"发动政变"
+],
+"n": 10
+},
+"hậu nhân": {
+"a": "R",
+"to": "con cháu",
+"zh": [
+"后人"
+],
+"n": 10
+},
+"chính văn": {
+"a": "R",
+"to": "nội dung chính",
+"zh": [
+"正文"
+],
+"n": 10
+},
+"chiêu bài": {
+"a": "M",
+"to": "nét đặc trưng",
+"zh": [
+"招牌"
+],
+"n": 10,
+"note": "chiêu bài = pretext/signboard"
+},
+"kỵ giáp": {
+"a": "R",
+"to": "giáp kỵ binh",
+"zh": [
+"骑甲"
+],
+"n": 10
+},
+"bạt hỗ": {
+"a": "R",
+"to": "ngang ngược",
+"zh": [
+"跋扈"
+],
+"n": 10
+},
+"thương tường": {
+"a": "R",
+"to": "tường thương",
+"zh": [
+"枪墙"
+],
+"n": 10
+},
+"khán phá": {
+"a": "R",
+"to": "nhìn thấu",
+"zh": [
+"看破"
+],
+"n": 10
+},
+"hỏa đồng thủ": {
+"a": "R",
+"to": "lính ống lửa",
+"zh": [
+"火筒手"
+],
+"n": 10
+},
+"khẩn phục": {
+"a": "R",
+"to": "khai khẩn lại",
+"zh": [
+"垦复"
+],
+"n": 10
+},
+"khách quân": {
+"a": "R",
+"to": "quân thuê",
+"zh": [
+"客军"
+],
+"n": 10
+},
+"chiến thủ": {
+"a": "R",
+"to": "đánh và giữ",
+"zh": [
+"战守"
+],
+"n": 10
+},
+"duy cơ văn khố": {
+"a": "M",
+"to": "Wikisource",
+"zh": [
+"维基文库"
+],
+"n": 10,
+"note": "Wikisource name"
+},
+"quan liêu": {
+"a": "R",
+"to": "bộ máy quan lại",
+"zh": [
+"官僚"
+],
+"n": 10,
+"note": "quan liêu = bureaucratic in vi"
+},
+"kháng xung kích": {
+"a": "R",
+"to": "chống hất văng",
+"zh": [
+"抗冲击"
+],
+"n": 9
+},
+"kết toán": {
+"a": "R",
+"to": "kết toán / tính",
+"zh": [
+"结算"
+],
+"n": 9,
+"win": true
+},
+"thú quân": {
+"a": "R",
+"to": "quân giữ thành / quân đồn trú",
+"zh": [
+"守军"
+],
+"n": 9
+},
+"quân lại": {
+"a": "R",
+"to": "quan nhỏ trong quân",
+"zh": [
+"军吏"
+],
+"n": 9
+},
+"quyền thuật": {
+"a": "M",
+"to": "thủ đoạn",
+"zh": [
+"权术"
+],
+"n": 9,
+"note": "quyền thuật = martial arts in vi"
+},
+"trướng hạ": {
+"a": "R",
+"to": "dưới trướng",
+"zh": [
+"帐下"
+],
+"n": 9
+},
+"mã mục": {
+"a": "R",
+"to": "bãi ngựa",
+"zh": [
+"马牧"
+],
+"n": 9
+},
+"quốc dụng": {
+"a": "R",
+"to": "ngân khố",
+"zh": [
+"国用"
+],
+"n": 9
+},
+"truyền hành hiệu lệnh": {
+"a": "R",
+"to": "truyền đạt mệnh lệnh",
+"zh": [
+"传行号令"
+],
+"n": 9
+},
+"thống suất tướng sĩ": {
+"a": "R",
+"to": "chỉ huy tướng sĩ",
+"zh": [
+"统率将士"
+],
+"n": 9
+},
+"phân chưởng quân bị": {
+"a": "R",
+"to": "coi việc quân bị",
+"zh": [
+"分掌军备"
+],
+"n": 9
+},
+"phong lưu": {
+"a": "R",
+"to": "phong nhã",
+"zh": [
+"风流"
+],
+"n": 9,
+"note": "phong lưu = well-off/playboy"
+},
+"cơ yếu": {
+"a": "R",
+"to": "cơ mật",
+"zh": [
+"机要"
+],
+"n": 9
+},
+"dã chiến quân": {
+"a": "R",
+"to": "quân dã chiến",
+"zh": [
+"野战军"
+],
+"n": 9
+},
+"trát giáp": {
+"a": "R",
+"to": "giáp lá",
+"zh": [
+"札甲"
+],
+"n": 9
+},
+"cường lân": {
+"a": "R",
+"to": "láng giềng mạnh",
+"zh": [
+"强邻"
+],
+"n": 9
+},
+"phòng vụ": {
+"a": "R",
+"to": "phòng thủ",
+"zh": [
+"防务"
+],
+"n": 9
+},
+"sơn văn": {
+"a": "M",
+"to": "chữ Sơn",
+"zh": [
+"山文"
+],
+"n": 9,
+"note": "山文甲 = giáp chữ Sơn"
+},
+"cổ đạo": {
+"a": "R",
+"to": "đường xưa",
+"zh": [
+"古道"
+],
+"n": 9
+},
+"sơn bảo": {
+"a": "R",
+"to": "đồn núi",
+"zh": [
+"山堡"
+],
+"n": 9
+},
+"phao thạch xa": {
+"a": "R",
+"to": "máy bắn đá",
+"zh": [
+"抛石车"
+],
+"n": 9
+},
+"hỏa súng thủ": {
+"a": "R",
+"to": "lính súng",
+"zh": [
+"火铳手"
+],
+"n": 9
+},
+"bại địch": {
+"a": "R",
+"to": "đánh bại địch",
+"zh": [
+"败敌"
+],
+"n": 9
+},
+"thưởng xung phong": {
+"a": "M",
+"to": "sức xung phong",
+"zh": [],
+"n": 9,
+"note": "thưởng = reward, not bonus"
+},
+"việt thủ": {
+"a": "R",
+"to": "lính rìu",
+"zh": [
+"钺手"
+],
+"n": 8,
+"note": "Việt = rìu, dễ nhầm Việt tộc"
+},
+"đại thể": {
+"a": "R",
+"to": "nhìn chung / đại khái",
+"zh": [
+"大体"
+],
+"n": 8
+},
+"quan thị": {
+"a": "R",
+"to": "chợ biên ải / chợ cửa ải",
+"zh": [
+"关市"
+],
+"n": 8
+},
+"biên hộ": {
+"a": "R",
+"to": "ghi sổ hộ",
+"zh": [
+"编户"
+],
+"n": 8
+},
+"cựu chế": {
+"a": "R",
+"to": "lệ cũ / chế độ cũ",
+"zh": [
+"旧制"
+],
+"n": 8
+},
+"nông canh": {
+"a": "R",
+"to": "làm ruộng / canh tác",
+"zh": [
+"农耕"
+],
+"n": 8
+},
+"binh viên": {
+"a": "R",
+"to": "quân số / quân lính",
+"zh": [
+"兵员"
+],
+"n": 8
+},
+"hiệu mệnh": {
+"a": "R",
+"to": "tận tụy / dốc sức",
+"zh": [
+"效命"
+],
+"n": 8
+},
+"trọng giáp trường kích": {
+"a": "R",
+"to": "giáp nặng kích dài",
+"zh": [
+"重甲长戟"
+],
+"n": 8
+},
+"đoản mâu": {
+"a": "R",
+"to": "giáo ngắn",
+"zh": [
+"短矛"
+],
+"n": 8
+},
+"xa sĩ": {
+"a": "R",
+"to": "lính xe",
+"zh": [
+"车士"
+],
+"n": 8
+},
+"liệt trận": {
+"a": "R",
+"to": "bày trận",
+"zh": [
+"列阵"
+],
+"n": 8
+},
+"vật sản": {
+"a": "R",
+"to": "sản vật",
+"zh": [
+"物产"
+],
+"n": 8
+},
+"cử dụng": {
+"a": "R",
+"to": "cất nhắc",
+"zh": [
+"举用"
+],
+"n": 8
+},
+"công kỳ": {
+"a": "R",
+"to": "thời gian thi công",
+"zh": [
+"工期"
+],
+"n": 8
+},
+"tinh tráng": {
+"a": "R",
+"to": "trai khỏe / người khỏe mạnh",
+"zh": [
+"精壮"
+],
+"n": 8
+},
+"chinh binh": {
+"a": "R",
+"to": "tuyển quân",
+"zh": [
+"征兵"
+],
+"n": 8
+},
+"cảng khẩu": {
+"a": "R",
+"to": "cảng",
+"zh": [
+"港口"
+],
+"n": 8
+},
+"lễ pháp": {
+"a": "R",
+"to": "lễ nghi / phép tắc",
+"zh": [
+"礼法"
+],
+"n": 8
+},
+"binh bị": {
+"a": "R",
+"to": "binh lực / quân bị",
+"zh": [
+"兵备"
+],
+"n": 8
+},
+"thất hùng khai cục": {
+"a": "R",
+"to": "Thất hùng lúc khởi đầu",
+"zh": [
+"七雄开局"
+],
+"n": 8,
+"win": true
+},
+"binh ngạch": {
+"a": "R",
+"to": "số quân tối đa",
+"zh": [
+"兵额"
+],
+"n": 8
+},
+"thông hiếu": {
+"a": "R",
+"to": "kết giao / giao hảo",
+"zh": [
+"通好"
+],
+"n": 8
+},
+"vong mệnh": {
+"a": "R",
+"to": "kẻ liều mạng / kẻ trốn tội",
+"zh": [
+"亡命"
+],
+"n": 8
+},
+"kiều hộ": {
+"a": "R",
+"to": "hộ di cư / dân tị nạn",
+"zh": [
+"侨户"
+],
+"n": 8
+},
+"trì trọng": {
+"a": "R",
+"to": "thận trọng / vững vàng",
+"zh": [
+"持重"
+],
+"n": 8
+},
+"môn đệ": {
+"a": "M",
+"to": "gia thế / danh môn",
+"zh": [
+"门第"
+],
+"n": 8,
+"note": "môn đệ = đồ đệ, 门第 = địa vị gia tộc"
+},
+"thống quân": {
+"a": "R",
+"to": "cầm quân",
+"zh": [
+"统军"
+],
+"n": 8
+},
+"trưởng quan": {
+"a": "R",
+"to": "quan đứng đầu",
+"zh": [
+"长官"
+],
+"n": 8
+},
+"trọng nỗ thủ": {
+"a": "R",
+"to": "xạ thủ nỏ nặng",
+"zh": [
+"重弩手"
+],
+"n": 8
+},
+"đài các": {
+"a": "M",
+"to": "văn thư triều đình",
+"zh": [
+"台阁"
+],
+"n": 8,
+"note": "đài các = sang trọng trong tiếng Việt; 台阁 = cơ quan thượng thư"
+},
+"thanh lưu": {
+"a": "R",
+"to": "sĩ phu thanh liêm",
+"zh": [
+"清流"
+],
+"n": 8
+},
+"tập tước": {
+"a": "R",
+"to": "kế thừa tước vị",
+"zh": [
+"袭爵"
+],
+"n": 8
+},
+"chính cục": {
+"a": "R",
+"to": "cục diện chính trị / tình hình chính trị",
+"zh": [
+"政局"
+],
+"n": 8
+},
+"dị chí": {
+"a": "R",
+"to": "lòng dạ khác / ý phản",
+"zh": [
+"异志"
+],
+"n": 8
+},
+"thủy đạo": {
+"a": "R",
+"to": "đường thủy",
+"zh": [
+"水道"
+],
+"n": 8
+},
+"trọng thương kỵ": {
+"a": "R",
+"to": "kỵ binh thương nặng",
+"zh": [
+"重枪骑"
+],
+"n": 8
+},
+"mã đội": {
+"a": "R",
+"to": "đội kỵ",
+"zh": [
+"马队"
+],
+"n": 8
+},
+"phiên bộ": {
+"a": "R",
+"to": "bộ tộc biên cương",
+"zh": [
+"蕃部"
+],
+"n": 8
+},
+"quân bần phú": {
+"a": "R",
+"to": "cân bằng giàu nghèo",
+"zh": [
+"均贫富"
+],
+"n": 8
+},
+"cải chế": {
+"a": "R",
+"to": "cải cách chế độ",
+"zh": [
+"改制"
+],
+"n": 8
+},
+"vương hệ": {
+"a": "R",
+"to": "dòng họ vua",
+"zh": [
+"王系"
+],
+"n": 8
+},
+"thuẫn tường trận": {
+"a": "R",
+"to": "trận tường khiên",
+"zh": [
+"盾墙阵"
+],
+"n": 8
+},
+"hỏa đạn": {
+"a": "R",
+"to": "đạn lửa",
+"zh": [
+"火弹"
+],
+"n": 8
+},
+"thuẫn thương thủ": {
+"a": "R",
+"to": "lính khiên giáo",
+"zh": [
+"盾枪手"
+],
+"n": 8
+},
+"sách điểm": {
+"a": "R",
+"to": "điểm sách lược",
+"zh": [
+"策点"
+],
+"n": 8
+},
+"phiên thuộc": {
+"a": "R",
+"to": "nước phụ thuộc",
+"zh": [
+"藩属"
+],
+"n": 8
+},
+"trọng thuẫn binh": {
+"a": "R",
+"to": "lính khiên nặng",
+"zh": [
+"重盾兵"
+],
+"n": 8
+},
+"chỉnh luyện": {
+"a": "R",
+"to": "luyện lại / chỉnh đốn",
+"zh": [
+"整练"
+],
+"n": 8
+},
+"đồng súng": {
+"a": "R",
+"to": "súng đồng",
+"zh": [
+"铜铳"
+],
+"n": 8
+},
+"phối hỏa khí": {
+"a": "R",
+"to": "kèm hỏa khí",
+"zh": [
+"配火器"
+],
+"n": 8
+},
+"bản quân": {
+"a": "R",
+"to": "quân chính / quân bản bộ",
+"zh": [
+"本军"
+],
+"n": 8
+},
+"uy lệnh": {
+"a": "R",
+"to": "uy quyền",
+"zh": [
+"威令"
+],
+"n": 8
+},
+"nạp khoản": {
+"a": "R",
+"to": "quy thuận",
+"zh": [
+"纳款"
+],
+"n": 8
+},
+"bắc tẩu": {
+"a": "R",
+"to": "chạy lên bắc",
+"zh": [
+"北走"
+],
+"n": 8
+},
+"động hướng": {
+"a": "R",
+"to": "động tĩnh",
+"zh": [
+"动向"
+],
+"n": 7
+},
+"công tộc": {
+"a": "R",
+"to": "tôn thất / dòng họ vua",
+"zh": [
+"公族"
+],
+"n": 7
+},
+"đô ấp": {
+"a": "R",
+"to": "thành ấp",
+"zh": [
+"都邑"
+],
+"n": 7
+},
+"doanh tụ": {
+"a": "R",
+"to": "trại làng",
+"zh": [
+"营聚"
+],
+"n": 7
+},
+"biên thú": {
+"a": "R",
+"to": "đồn biên ải",
+"zh": [
+"边戍"
+],
+"n": 7
+},
+"canh chiến": {
+"a": "R",
+"to": "nông chiến",
+"zh": [
+"耕战"
+],
+"n": 7
+},
+"qua tốt": {
+"a": "R",
+"to": "lính kích",
+"zh": [
+"戈卒"
+],
+"n": 7
+},
+"đồ tốt": {
+"a": "R",
+"to": "lính bộ",
+"zh": [
+"徒卒"
+],
+"n": 7
+},
+"cố thành": {
+"a": "R",
+"to": "thành cũ",
+"zh": [
+"故城"
+],
+"n": 7
+},
+"trị lý": {
+"a": "R",
+"to": "cai quản / quản lý",
+"zh": [
+"治理"
+],
+"n": 7
+},
+"yếu đạo": {
+"a": "R",
+"to": "đường trọng yếu",
+"zh": [
+"要道"
+],
+"n": 7
+},
+"điền phú": {
+"a": "R",
+"to": "thuế ruộng",
+"zh": [
+"田赋"
+],
+"n": 7
+},
+"doanh điền": {
+"a": "R",
+"to": "đồn điền",
+"zh": [
+"营田"
+],
+"n": 7
+},
+"xướng trù": {
+"a": "R",
+"to": "đếm thẻ",
+"zh": [
+"唱筹"
+],
+"n": 7
+},
+"tướng quan": {
+"a": "R",
+"to": "quan tướng",
+"zh": [
+"将官"
+],
+"n": 7
+},
+"tổng lý dân chính": {
+"a": "R",
+"to": "quản lý dân chính",
+"zh": [
+"总理民政"
+],
+"n": 7
+},
+"sĩ thứ": {
+"a": "R",
+"to": "kẻ sĩ và dân thường",
+"zh": [
+"士庶"
+],
+"n": 7
+},
+"quân lữ": {
+"a": "R",
+"to": "quân đội / quân nhu",
+"zh": [
+"军旅"
+],
+"n": 7
+},
+"mật hàm": {
+"a": "R",
+"to": "thư mật",
+"zh": [
+"密函"
+],
+"n": 7
+},
+"quân dung": {
+"a": "R",
+"to": "khí thế quân đội",
+"zh": [
+"军容"
+],
+"n": 7
+},
+"quý chủng": {
+"a": "R",
+"to": "dòng quý tộc",
+"zh": [
+"贵种"
+],
+"n": 7
+},
+"loạn chính": {
+"a": "R",
+"to": "làm loạn triều chính",
+"zh": [
+"乱政"
+],
+"n": 7
+},
+"thương thuẫn": {
+"a": "R",
+"to": "giáo khiên",
+"zh": [
+"枪盾"
+],
+"n": 7
+},
+"kích thủ": {
+"a": "R",
+"to": "lính kích",
+"zh": [
+"戟手"
+],
+"n": 7
+},
+"nho thần": {
+"a": "R",
+"to": "quan nho",
+"zh": [
+"儒臣"
+],
+"n": 7
+},
+"trọng loan đao": {
+"a": "R",
+"to": "loan đao nặng",
+"zh": [
+"重弯刀"
+],
+"n": 7
+},
+"điển chương": {
+"a": "R",
+"to": "chế độ lễ nghi",
+"zh": [
+"典章"
+],
+"n": 7
+},
+"biên tái": {
+"a": "R",
+"to": "biên ải",
+"zh": [
+"边塞"
+],
+"n": 7
+},
+"lang nha": {
+"a": "R",
+"to": "chùy răng sói",
+"zh": [
+"狼牙"
+],
+"n": 7
+},
+"chế thức cấm quân": {
+"a": "R",
+"to": "cấm quân chính quy",
+"zh": [
+"制式禁军"
+],
+"n": 7
+},
+"hỏa súng doanh": {
+"a": "R",
+"to": "doanh súng",
+"zh": [
+"火铳营"
+],
+"n": 7
+},
+"nữ phòng": {
+"a": "R",
+"to": "nữ quan hầu",
+"zh": [
+"女房"
+],
+"n": 7
+},
+"quốc thế": {
+"a": "R",
+"to": "thế nước",
+"zh": [
+"国势"
+],
+"n": 7
+},
+"thanh trượng": {
+"a": "R",
+"to": "đo đạc ruộng đất",
+"zh": [
+"清丈"
+],
+"n": 7
+},
+"gia đốc": {
+"a": "R",
+"to": "người đứng đầu gia tộc",
+"zh": [
+"家督"
+],
+"n": 7
+},
+"nhược quán": {
+"a": "R",
+"to": "tuổi đôi mươi",
+"zh": [
+"弱冠"
+],
+"n": 7
+},
+"thiết trát giáp": {
+"a": "R",
+"to": "giáp trát sắt",
+"zh": [
+"铁札甲"
+],
+"n": 7
+},
+"khí giới doanh": {
+"a": "R",
+"to": "doanh khí giới",
+"zh": [
+"器械营"
+],
+"n": 7
+},
+"tặng lễ": {
+"a": "R",
+"to": "tặng quà",
+"zh": [
+"赠礼"
+],
+"n": 7
+},
+"nạp phú": {
+"a": "R",
+"to": "nộp thuế",
+"zh": [
+"纳赋"
+],
+"n": 7
+},
+"thân quân trọng kỵ": {
+"a": "R",
+"to": "thân quân kỵ binh nặng",
+"zh": [
+"亲军重骑"
+],
+"n": 7
+},
+"sơn phòng": {
+"a": "R",
+"to": "phòng thủ núi",
+"zh": [
+"山防"
+],
+"n": 7
+},
+"vương trữ": {
+"a": "R",
+"to": "thái tử",
+"zh": [
+"王储"
+],
+"n": 7
+},
+"tiền trung kỳ": {
+"a": "R",
+"to": "giai đoạn đầu và giữa",
+"zh": [
+"前中期"
+],
+"n": 7
+},
+"công phòng": {
+"a": "R",
+"to": "công thủ",
+"zh": [
+"攻防"
+],
+"n": 7
+},
+"phòng cụ tinh lương": {
+"a": "R",
+"to": "giáp trụ tốt",
+"zh": [
+"防具精良"
+],
+"n": 7
+},
+"xung kích bá đạo": {
+"a": "R",
+"to": "xung kích dữ dội",
+"zh": [
+"冲击霸道"
+],
+"n": 7
+},
+"trọng thuẫn mâu phòng": {
+"a": "R",
+"to": "phòng thủ bằng khiên nặng và giáo",
+"zh": [
+"重盾矛防"
+],
+"n": 7
+},
+"thuẫn mâu phòng ngự": {
+"a": "R",
+"to": "phòng thủ bằng khiên và giáo",
+"zh": [
+"盾矛防御"
+],
+"n": 7
+},
+"đạp trương cường nỏ": {
+"a": "R",
+"to": "nỏ mạnh đạp chân",
+"zh": [
+"踏张强弩"
+],
+"n": 7
+},
+"quy phụ hậu kim": {
+"a": "R",
+"to": "quy thuận Hậu Kim",
+"zh": [
+"归附后金"
+],
+"n": 7
+},
+"trại bảo": {
+"a": "R",
+"to": "đồn trại",
+"zh": [
+"寨堡"
+],
+"n": 7
+},
+"khuê tú": {
+"a": "R",
+"to": "tiểu thư khuê các",
+"zh": [
+"闺秀"
+],
+"n": 7
+},
+"đài bảo": {
+"a": "R",
+"to": "đồn canh",
+"zh": [
+"台堡"
+],
+"n": 7
+},
+"biên tường": {
+"a": "R",
+"to": "tường biên ải",
+"zh": [
+"边墙"
+],
+"n": 7
+},
+"quý nữ": {
+"a": "R",
+"to": "tiểu thư quý tộc",
+"zh": [
+"贵女"
+],
+"n": 7
+},
+"sinh lực": {
+"a": "M",
+"to": "sinh mệnh (chỉ số máu, như game gốc) / sinh lực (nghĩa thường)",
+"zh": [],
+"n": 7,
+"note": "base game health stat",
+"win": true
+},
+"trữ vị": {
+"a": "R",
+"to": "ngôi thái tử",
+"zh": [
+"储位"
+],
+"n": 6
+},
+"nữ tử": {
+"a": "R",
+"to": "phụ nữ / cô gái",
+"zh": [
+"女子"
+],
+"n": 6
+},
+"quý thích": {
+"a": "R",
+"to": "thân tộc quyền quý",
+"zh": [
+"贵戚"
+],
+"n": 6
+},
+"hô ứng": {
+"a": "R",
+"to": "phối hợp / hỗ trợ lẫn nhau",
+"zh": [
+"呼应"
+],
+"n": 6
+},
+"chiến phủ": {
+"a": "R",
+"to": "rìu chiến",
+"zh": [
+"战斧"
+],
+"n": 6
+},
+"trường cung": {
+"a": "R",
+"to": "cung dài",
+"zh": [
+"长弓"
+],
+"n": 6
+},
+"phủ tốt": {
+"a": "R",
+"to": "lính rìu",
+"zh": [
+"斧卒"
+],
+"n": 6
+},
+"diêm trì": {
+"a": "R",
+"to": "hồ muối",
+"zh": [
+"盐池"
+],
+"n": 6
+},
+"hỗn biên": {
+"a": "R",
+"to": "hỗn hợp",
+"zh": [
+"混编"
+],
+"n": 6
+},
+"cấp dưỡng": {
+"a": "M",
+"to": "khẩu phần",
+"zh": [
+"给养"
+],
+"n": 6,
+"note": "cấp dưỡng = alimony/catering"
+},
+"từ tự": {
+"a": "R",
+"to": "đền miếu",
+"zh": [
+"祠祀"
+],
+"n": 6
+},
+"đăng ký hộ khẩu": {
+"a": "R",
+"to": "lập sổ hộ",
+"zh": [
+"登记户口"
+],
+"n": 6,
+"note": "hộ khẩu = modern bureaucratic"
+},
+"trạch đệ": {
+"a": "R",
+"to": "dinh thự / nhà ở",
+"zh": [
+"宅第"
+],
+"n": 6
+},
+"đốc suất bách công": {
+"a": "R",
+"to": "trông coi trăm thợ",
+"zh": [
+"督率百工"
+],
+"n": 6
+},
+"tộc thuộc": {
+"a": "R",
+"to": "tộc người",
+"zh": [
+"族属"
+],
+"n": 6
+},
+"mâu thuẫn binh": {
+"a": "M",
+"to": "lính giáo khiên",
+"zh": [
+"矛盾兵"
+],
+"n": 6,
+"note": "mâu thuẫn = contradiction in Vietnamese; 矛盾兵 = spear-and-shield troops"
+},
+"trưởng huynh": {
+"a": "R",
+"to": "anh cả",
+"zh": [
+"长兄"
+],
+"n": 6
+},
+"quan vọng": {
+"a": "R",
+"to": "đứng ngoài chờ xem",
+"zh": [
+"观望"
+],
+"n": 6
+},
+"cống phú": {
+"a": "R",
+"to": "cống nạp",
+"zh": [
+"贡赋"
+],
+"n": 6
+},
+"xưng phiên": {
+"a": "R",
+"to": "xưng thần / thần phục",
+"zh": [
+"称藩"
+],
+"n": 6
+},
+"quân sự phương lược": {
+"a": "R",
+"to": "chiến lược quân sự",
+"zh": [
+"军事方略"
+],
+"n": 6
+},
+"phụ trách xử lý": {
+"a": "R",
+"to": "lo liệu",
+"zh": [
+"负责处理"
+],
+"n": 6
+},
+"tài hóa": {
+"a": "R",
+"to": "của cải",
+"zh": [
+"财货"
+],
+"n": 6
+},
+"quyển cửu thập cửu": {
+"a": "R",
+"to": "quyển 99",
+"zh": [
+"卷九十九"
+],
+"n": 6
+},
+"xác lập hoàng thành": {
+"a": "R",
+"to": "lập hoàng thành",
+"zh": [
+"确立皇城"
+],
+"n": 6
+},
+"thiết vệ song bản": {
+"a": "R",
+"to": "song rìu",
+"zh": [
+"铁卫双板"
+],
+"n": 6
+},
+"chiến khải": {
+"a": "R",
+"to": "giáp",
+"zh": [
+"战铠"
+],
+"n": 6
+},
+"tự mộ": {
+"a": "R",
+"to": "tự tuyển",
+"zh": [
+"自募"
+],
+"n": 6
+},
+"thăng điện": {
+"a": "R",
+"to": "lên điện",
+"zh": [
+"升殿"
+],
+"n": 6
+},
+"hoằng dương": {
+"a": "R",
+"to": "truyền bá",
+"zh": [
+"弘扬"
+],
+"n": 6
+},
+"phi phủ": {
+"a": "R",
+"to": "rìu ném",
+"zh": [
+"飞斧"
+],
+"n": 6
+},
+"hộ trì": {
+"a": "R",
+"to": "bảo vệ / che chở",
+"zh": [
+"护持"
+],
+"n": 6
+},
+"quý tộc cung kỵ": {
+"a": "R",
+"to": "kỵ xạ quý tộc",
+"zh": [
+"贵族弓骑"
+],
+"n": 6
+},
+"liên phòng": {
+"a": "R",
+"to": "phòng thủ liên kết",
+"zh": [
+"联防"
+],
+"n": 6
+},
+"đạp xa": {
+"a": "R",
+"to": "guồng đạp",
+"zh": [
+"踏车"
+],
+"n": 6
+},
+"tạp phái": {
+"a": "R",
+"to": "phụ thu",
+"zh": [
+"杂派"
+],
+"n": 6
+},
+"chí nghiệp": {
+"a": "R",
+"to": "sự nghiệp",
+"zh": [
+"志业"
+],
+"n": 6
+},
+"kết ngoại viện": {
+"a": "R",
+"to": "tìm viện trợ bên ngoài",
+"zh": [
+"结外援"
+],
+"n": 6
+},
+"trọng pháo": {
+"a": "R",
+"to": "pháo hạng nặng",
+"zh": [
+"重炮"
+],
+"n": 6
+},
+"trọng thuẫn thương": {
+"a": "R",
+"to": "thương khiên nặng",
+"zh": [
+"重盾枪"
+],
+"n": 6
+},
+"cung bộ": {
+"a": "R",
+"to": "bộ binh cung",
+"zh": [
+"弓步"
+],
+"n": 6
+},
+"hợp chiến": {
+"a": "R",
+"to": "giao chiến",
+"zh": [
+"合战"
+],
+"n": 6
+},
+"binh lương": {
+"a": "R",
+"to": "quân lương",
+"zh": [
+"兵粮"
+],
+"n": 6
+},
+"dân lực": {
+"a": "R",
+"to": "sức dân",
+"zh": [
+"民力"
+],
+"n": 6
+},
+"nghiêm tra": {
+"a": "R",
+"to": "truy xét gắt gao",
+"zh": [
+"严查"
+],
+"n": 6
+},
+"quốc bản": {
+"a": "R",
+"to": "gốc rễ của nước",
+"zh": [
+"国本"
+],
+"n": 6
+},
+"bắc cảnh": {
+"a": "R",
+"to": "phương Bắc / biên giới phía bắc",
+"zh": [
+"北境"
+],
+"n": 6
+},
+"mã sáo": {
+"a": "M",
+"to": "mã sóc",
+"zh": [
+"马槊"
+],
+"n": 6,
+"note": "槊 = sóc, not sáo"
+},
+"hải cương": {
+"a": "R",
+"to": "vùng biển",
+"zh": [
+"海疆"
+],
+"n": 6
+},
+"song thủ trọng đao": {
+"a": "R",
+"to": "đao nặng hai tay",
+"zh": [
+"双手重刀"
+],
+"n": 6
+},
+"hoãn xưng vương": {
+"a": "R",
+"to": "chậm xưng vương",
+"zh": [
+"缓称王"
+],
+"n": 6
+},
+"dân dao": {
+"a": "R",
+"to": "ca dao",
+"zh": [
+"民谣"
+],
+"n": 6
+},
+"bị hặc": {
+"a": "R",
+"to": "bị luận tội",
+"zh": [
+"被劾"
+],
+"n": 6
+},
+"thất lợi": {
+"a": "R",
+"to": "thất bại",
+"zh": [
+"失利"
+],
+"n": 6
+},
+"chư vương túc vệ": {
+"a": "R",
+"to": "cận vệ các vương",
+"zh": [
+"诸王宿卫"
+],
+"n": 6
+},
+"di chính": {
+"a": "R",
+"to": "chính sách để lại",
+"zh": [
+"遗政"
+],
+"n": 6
+},
+"lương đài": {
+"a": "R",
+"to": "trạm lương",
+"zh": [
+"粮台"
+],
+"n": 6
+},
+"tu phục": {
+"a": "R",
+"to": "tu sửa",
+"zh": [
+"修复"
+],
+"n": 6
+},
+"sĩ lâm": {
+"a": "R",
+"to": "giới sĩ phu",
+"zh": [
+"士林"
+],
+"n": 6
+},
+"viện liêu": {
+"a": "R",
+"to": "cứu viện Liêu Đông",
+"zh": [
+"援辽"
+],
+"n": 6
+},
+"ngạch phò": {
+"a": "R",
+"to": "phò mã",
+"zh": [
+"额驸"
+],
+"n": 6
+},
+"tước tước": {
+"a": "M",
+"to": "tước bỏ tước vị",
+"zh": [
+"削爵"
+],
+"n": 6,
+"note": "tước tước is a doubled calque of 削爵"
+},
+"kỳ phân": {
+"a": "R",
+"to": "thuộc kỳ nào",
+"zh": [
+"旗分"
+],
+"n": 6
+},
+"cao tường": {
+"a": "R",
+"to": "giam cầm",
+"zh": [
+"高墙"
+],
+"n": 6,
+"note": "cao tường = prison; unclear to readers"
+},
+"chương tấu": {
+"a": "R",
+"to": "tấu sớ",
+"zh": [
+"章奏"
+],
+"n": 6
+},
+"sớ trần": {
+"a": "R",
+"to": "dâng sớ bày",
+"zh": [
+"疏陈"
+],
+"n": 6
+},
+"thủ lệnh": {
+"a": "R",
+"to": "thái thú, huyện lệnh",
+"zh": [
+"守令"
+],
+"n": 6
+},
+"đại ngục": {
+"a": "R",
+"to": "vụ án lớn",
+"zh": [
+"大狱"
+],
+"n": 6
+},
+"triều sĩ": {
+"a": "R",
+"to": "quan lại trong triều",
+"zh": [
+"朝士"
+],
+"n": 6
+},
+"sớ biện": {
+"a": "R",
+"to": "dâng sớ biện bạch",
+"zh": [
+"疏辨"
+],
+"n": 6
+},
+"truy luận": {
+"a": "R",
+"to": "truy xét",
+"zh": [
+"追论"
+],
+"n": 6
+},
+"thượng ngự": {
+"a": "R",
+"to": "vua ngự",
+"zh": [
+"上御"
+],
+"n": 6
+},
+"đồ hình": {
+"a": "R",
+"to": "sơ đồ",
+"zh": [],
+"n": 6
+},
+"bình chủ nghĩa": {
+"a": "M",
+"to": "chủ nghĩa hòa bình",
+"zh": [],
+"n": 6,
+"note": "word order wrong in Hòa bình chủ nghĩa"
+},
+"quản hạt": {
+"a": "R",
+"to": "quyền cai quản",
+"zh": [],
+"n": 6
+},
+"trọng khí": {
+"a": "R",
+"to": "bảo vật",
+"zh": [
+"重器"
+],
+"n": 5
+},
+"thừa hư": {
+"a": "R",
+"to": "thừa cơ",
+"zh": [
+"乘虚"
+],
+"n": 5
+},
+"hạ hộ": {
+"a": "R",
+"to": "hộ dân thường",
+"zh": [
+"下户"
+],
+"n": 5
+},
+"cảnh nội": {
+"a": "R",
+"to": "trong cõi",
+"zh": [
+"境内"
+],
+"n": 5
+},
+"công thất": {
+"a": "R",
+"to": "dòng họ nhà vua",
+"zh": [
+"公室"
+],
+"n": 5
+},
+"thọ địch": {
+"a": "R",
+"to": "bị địch bao vây",
+"zh": [
+"受敌"
+],
+"n": 5
+},
+"giáo sĩ": {
+"a": "M",
+"to": "lính tinh luyện",
+"zh": [
+"教士"
+],
+"n": 5,
+"note": "giáo sĩ = missionary; 教士 here is trained elite troops"
+},
+"minh đàn": {
+"a": "R",
+"to": "đàn thề",
+"zh": [
+"盟坛"
+],
+"n": 5
+},
+"đại thị": {
+"a": "R",
+"to": "chợ lớn",
+"zh": [
+"大市"
+],
+"n": 5
+},
+"tỷ phù": {
+"a": "R",
+"to": "ấn phù",
+"zh": [
+"玺符"
+],
+"n": 5
+},
+"binh thế": {
+"a": "R",
+"to": "thế quân",
+"zh": [
+"兵势"
+],
+"n": 5
+},
+"qua mâu": {
+"a": "R",
+"to": "giáo mác",
+"zh": [
+"戈矛"
+],
+"n": 5
+},
+"nỏ tốt": {
+"a": "R",
+"to": "lính nỏ",
+"zh": [
+"弩卒"
+],
+"n": 5
+},
+"tư thuộc": {
+"a": "R",
+"to": "dân thuộc riêng",
+"zh": [
+"私属"
+],
+"n": 5
+},
+"công quan": {
+"a": "R",
+"to": "quan coi công xưởng",
+"zh": [
+"工官"
+],
+"n": 5
+},
+"thanh vọng": {
+"a": "R",
+"to": "danh tiếng",
+"zh": [
+"声望"
+],
+"n": 5
+},
+"liên tọa": {
+"a": "R",
+"to": "chịu tội lây",
+"zh": [
+"连坐"
+],
+"n": 5
+},
+"tước trật": {
+"a": "R",
+"to": "cấp bậc tước",
+"zh": [
+"爵秩"
+],
+"n": 5
+},
+"ân uy": {
+"a": "R",
+"to": "ban ơn và răn đe",
+"zh": [
+"恩威"
+],
+"n": 5
+},
+"câu vực": {
+"a": "R",
+"to": "mương rãnh",
+"zh": [
+"沟洫"
+],
+"n": 5
+},
+"ý tượng": {
+"a": "R",
+"to": "hình tượng",
+"zh": [
+"意象"
+],
+"n": 5
+},
+"trị binh": {
+"a": "R",
+"to": "luyện quân",
+"zh": [
+"治兵"
+],
+"n": 5
+},
+"quan lương": {
+"a": "M",
+"to": "cửa ải và cầu",
+"zh": [
+"关梁"
+],
+"n": 5,
+"note": "関梁 = passes and bridges (toll); quan lương misreads as grain"
+},
+"bảo bích": {
+"a": "R",
+"to": "đồn lũy",
+"zh": [
+"堡壁"
+],
+"n": 5
+},
+"hiểm cố": {
+"a": "R",
+"to": "hiểm trở vững chắc",
+"zh": [
+"险固"
+],
+"n": 5
+},
+"giữ quân": {
+"a": "M",
+"to": "quân giữ thành",
+"zh": [
+"守军"
+],
+"n": 5,
+"note": "giữ quân is reversed word order of 守军"
+},
+"dịch trường": {
+"a": "R",
+"to": "xưởng dịch kinh",
+"zh": [
+"译场"
+],
+"n": 5
+},
+"châu bối": {
+"a": "R",
+"to": "ngọc trai",
+"zh": [
+"珠贝"
+],
+"n": 5
+},
+"bắc địa": {
+"a": "R",
+"to": "đất bắc",
+"zh": [
+"北地"
+],
+"n": 5
+},
+"vạn lạc": {
+"a": "R",
+"to": "vạn lều",
+"zh": [
+"万落"
+],
+"n": 5
+},
+"kết viện": {
+"a": "R",
+"to": "kết minh",
+"zh": [
+"结援"
+],
+"n": 5
+},
+"lương gia": {
+"a": "R",
+"to": "nhà lành",
+"zh": [
+"良家"
+],
+"n": 5
+},
+"di pháp": {
+"a": "R",
+"to": "phép để lại",
+"zh": [
+"遗法"
+],
+"n": 5
+},
+"chiêu phủ khương hồ": {
+"a": "R",
+"to": "chiêu an Khương Hồ",
+"zh": [
+"招抚羌胡"
+],
+"n": 5
+},
+"phong sơn": {
+"a": "R",
+"to": "chiếm núi",
+"zh": [
+"封山"
+],
+"n": 5
+},
+"thượng nguyên": {
+"a": "R",
+"to": "đầu nguồn",
+"zh": [
+"上源"
+],
+"n": 5
+},
+"kinh quyển": {
+"a": "R",
+"to": "quyển kinh",
+"zh": [
+"经卷"
+],
+"n": 5
+},
+"tụ nộ": {
+"a": "R",
+"to": "dồn giận",
+"zh": [
+"聚怒"
+],
+"n": 5
+},
+"vạn chúng": {
+"a": "R",
+"to": "vạn quân",
+"zh": [
+"万众"
+],
+"n": 5
+},
+"thí nghịch": {
+"a": "R",
+"to": "giết vua",
+"zh": [
+"弑逆"
+],
+"n": 5
+},
+"liêu tá": {
+"a": "R",
+"to": "thuộc cấp",
+"zh": [
+"僚佐"
+],
+"n": 5
+},
+"cựu liêu": {
+"a": "R",
+"to": "bề tôi cũ",
+"zh": [
+"旧僚"
+],
+"n": 5
+},
+"sinh biến": {
+"a": "R",
+"to": "xảy ra biến",
+"zh": [
+"生变"
+],
+"n": 5
+},
+"cách tuyệt": {
+"a": "R",
+"to": "bị cắt đứt / bị chia cắt",
+"zh": [
+"隔绝"
+],
+"n": 5
+},
+"trưng phát quan trung": {
+"a": "R",
+"to": "Điều động Quan Trung",
+"zh": [
+"征发关中"
+],
+"n": 5
+},
+"trân dị": {
+"a": "R",
+"to": "của quý vật lạ",
+"zh": [
+"珍异"
+],
+"n": 5
+},
+"khương hào quy phụ": {
+"a": "R",
+"to": "Khương hào quy thuận",
+"zh": [
+"羌豪归附"
+],
+"n": 5
+},
+"đông quy": {
+"a": "R",
+"to": "về đông",
+"zh": [
+"东归"
+],
+"n": 5
+},
+"thành phòng tàn phá": {
+"a": "R",
+"to": "thành trì tan hoang",
+"zh": [
+"城防残破"
+],
+"n": 5
+},
+"cự thủ": {
+"a": "R",
+"to": "cố thủ",
+"zh": [
+"拒守"
+],
+"n": 5
+},
+"phù đăng tải ký": {
+"a": "M",
+"to": "Phù Đăng tái ký",
+"zh": [
+"苻登载记"
+],
+"n": 5,
+"note": "载记 = tái ký, not tải"
+},
+"bắc biên": {
+"a": "R",
+"to": "biên cương phía bắc",
+"zh": [
+"北边"
+],
+"n": 5
+},
+"thanh yếu": {
+"a": "R",
+"to": "chức quan thanh cao quan trọng",
+"zh": [
+"清要"
+],
+"n": 5
+},
+"khắc phục thần châu": {
+"a": "M",
+"to": "lấy lại Thần Châu",
+"zh": [
+"克复神州"
+],
+"n": 5,
+"note": "khắc phục = overcome; 克复 = recover"
+},
+"mưu nghị": {
+"a": "R",
+"to": "bàn mưu",
+"zh": [
+"谋议"
+],
+"n": 5
+},
+"quyển cửu thập ngũ": {
+"a": "R",
+"to": "Quyển 95",
+"zh": [
+"卷九十五"
+],
+"n": 5
+},
+"cựu nhân": {
+"a": "R",
+"to": "người cũ",
+"zh": [
+"旧人"
+],
+"n": 5
+},
+"thị chúng": {
+"a": "R",
+"to": "bêu đầu",
+"zh": [
+"示众"
+],
+"n": 5
+},
+"triều cục": {
+"a": "R",
+"to": "cục diện triều đình",
+"zh": [
+"朝局"
+],
+"n": 5
+},
+"ấu tử": {
+"a": "R",
+"to": "con nhỏ",
+"zh": [
+"幼子"
+],
+"n": 5
+},
+"hợp lưu": {
+"a": "R",
+"to": "hòa vào nhau / dồn lại",
+"zh": [
+"合流"
+],
+"n": 5
+},
+"cử sự": {
+"a": "R",
+"to": "khởi sự / nổi dậy",
+"zh": [
+"举事"
+],
+"n": 5
+},
+"chư trấn": {
+"a": "R",
+"to": "các trấn",
+"zh": [
+"诸镇"
+],
+"n": 5
+},
+"đồng diện trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng mặt đồng",
+"zh": [
+"铜面重骑"
+],
+"n": 5
+},
+"ban trực trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng Ban trực",
+"zh": [
+"班直重骑"
+],
+"n": 5
+},
+"mã giáp": {
+"a": "R",
+"to": "giáp ngựa",
+"zh": [
+"马甲"
+],
+"n": 5
+},
+"xích kim": {
+"a": "R",
+"to": "vàng ròng",
+"zh": [
+"赤金"
+],
+"n": 5
+},
+"tướng khải": {
+"a": "R",
+"to": "giáp tướng",
+"zh": [
+"将铠"
+],
+"n": 5
+},
+"cung chúng": {
+"a": "R",
+"to": "cung thủ",
+"zh": [
+"弓众"
+],
+"n": 5
+},
+"cung đội": {
+"a": "R",
+"to": "đội cung",
+"zh": [
+"弓队"
+],
+"n": 5
+},
+"bản trận": {
+"a": "R",
+"to": "trung quân / đại bản doanh",
+"zh": [
+"本阵"
+],
+"n": 5
+},
+"di biểu": {
+"a": "R",
+"to": "di thư",
+"zh": [
+"遗表"
+],
+"n": 5
+},
+"đẳng quý tiện": {
+"a": "R",
+"to": "bình đẳng sang hèn",
+"zh": [
+"等贵贱"
+],
+"n": 5
+},
+"hán gia": {
+"a": "R",
+"to": "người Hán",
+"zh": [
+"汉家"
+],
+"n": 5
+},
+"tập doanh": {
+"a": "R",
+"to": "đánh úp doanh trại",
+"zh": [
+"袭营"
+],
+"n": 5
+},
+"kiến chế": {
+"a": "R",
+"to": "biên chế",
+"zh": [
+"建制"
+],
+"n": 5
+},
+"thu liễm": {
+"a": "R",
+"to": "thu lại",
+"zh": [
+"收敛"
+],
+"n": 5
+},
+"huân quý": {
+"a": "R",
+"to": "công thần quyền quý",
+"zh": [
+"勋贵"
+],
+"n": 5
+},
+"tử tiết": {
+"a": "R",
+"to": "chết vì tiết nghĩa",
+"zh": [
+"死节"
+],
+"n": 5
+},
+"cổ cừ": {
+"a": "R",
+"to": "kênh cũ",
+"zh": [
+"古渠"
+],
+"n": 5
+},
+"quan điền": {
+"a": "R",
+"to": "ruộng công",
+"zh": [
+"官田"
+],
+"n": 5
+},
+"định đỉnh trung nguyên": {
+"a": "R",
+"to": "làm chủ Trung Nguyên",
+"zh": [
+"定鼎中原"
+],
+"n": 5
+},
+"toàn cảnh sản": {
+"a": "M",
+"to": "sản lượng toàn cõi",
+"zh": [
+"全境产"
+],
+"n": 5,
+"note": "toàn cảnh = panorama; 全境 = toàn cõi"
+},
+"chư quân": {
+"a": "R",
+"to": "các đạo quân",
+"zh": [
+"诸军"
+],
+"n": 5
+},
+"thừa loạn": {
+"a": "R",
+"to": "nhân loạn",
+"zh": [
+"乘乱"
+],
+"n": 5
+},
+"phản thương": {
+"a": "M",
+"to": "phản sát thương",
+"zh": [
+"反伤"
+],
+"n": 5,
+"note": "phản thương not understood; 反伤 = reflect damage"
+},
+"tiễn tháp": {
+"a": "R",
+"to": "tháp tên",
+"zh": [
+"箭塔"
+],
+"n": 5
+},
+"dung hợp": {
+"a": "R",
+"to": "hợp nhất / hòa hợp",
+"zh": [
+"融合"
+],
+"n": 5
+},
+"kiên thổ": {
+"a": "R",
+"to": "đất vững",
+"zh": [
+"坚土"
+],
+"n": 5
+},
+"lễ ngộ sĩ nhân": {
+"a": "R",
+"to": "kính trọng kẻ sĩ",
+"zh": [
+"礼遇士人"
+],
+"n": 5
+},
+"hưng học cải chế": {
+"a": "R",
+"to": "chấn hưng học hành, cải cách chế độ",
+"zh": [
+"兴学改制"
+],
+"n": 5
+},
+"hỏa tiễn thủ": {
+"a": "R",
+"to": "xạ thủ tên lửa",
+"zh": [
+"火箭手"
+],
+"n": 5
+},
+"phá kỵ": {
+"a": "R",
+"to": "chống kỵ",
+"zh": [
+"破骑"
+],
+"n": 5
+},
+"trường phủ phá giáp": {
+"a": "R",
+"to": "rìu dài phá giáp",
+"zh": [
+"长斧破甲"
+],
+"n": 5
+},
+"đạo cụ": {
+"a": "M",
+"to": "dụng cụ",
+"zh": [
+"道具"
+],
+"n": 5,
+"note": "đạo cụ = stage props; 道具 here = tools/gear"
+},
+"đế hậu": {
+"a": "R",
+"to": "vua và hoàng hậu",
+"zh": [
+"帝后"
+],
+"n": 5
+},
+"ủng đới": {
+"a": "R",
+"to": "phò lập",
+"zh": [
+"拥戴"
+],
+"n": 5
+},
+"hiệu trung": {
+"a": "R",
+"to": "tận trung",
+"zh": [
+"效忠"
+],
+"n": 5
+},
+"cốt đóa trọng kỵ": {
+"a": "R",
+"to": "kỵ binh nặng cốt đóa",
+"zh": [
+"骨朵重骑"
+],
+"n": 5
+},
+"thực thu": {
+"a": "R",
+"to": "thu thực tế",
+"zh": [
+"实收"
+],
+"n": 5
+},
+"tổng chế": {
+"a": "R",
+"to": "thống lĩnh",
+"zh": [
+"总制"
+],
+"n": 5
+},
+"phụng niên hiệu": {
+"a": "R",
+"to": "dùng niên hiệu",
+"zh": [
+"凤年号"
+],
+"n": 5
+},
+"diêm đồ": {
+"a": "R",
+"to": "dân buôn muối lậu",
+"zh": [
+"盐徒"
+],
+"n": 5
+},
+"phái binh": {
+"a": "R",
+"to": "cử quân",
+"zh": [
+"派兵"
+],
+"n": 5
+},
+"đại tiết": {
+"a": "R",
+"to": "khí tiết",
+"zh": [
+"大节"
+],
+"n": 5
+},
+"can thành": {
+"a": "R",
+"to": "trụ cột / bức tường che chở",
+"zh": [
+"干城"
+],
+"n": 5
+},
+"xung phong thương kỵ": {
+"a": "M",
+"to": "kỵ binh giáo xung phong",
+"zh": [
+"冲锋枪骑"
+],
+"n": 5,
+"note": "xung phong thương = submachine gun"
+},
+"bì giáp cung thủ": {
+"a": "R",
+"to": "cung thủ giáp da",
+"zh": [
+"皮甲弓手"
+],
+"n": 5
+},
+"chế thức thương kỵ": {
+"a": "R",
+"to": "thương kỵ tiêu chuẩn",
+"zh": [
+"制式枪骑"
+],
+"n": 5
+},
+"trường phủ đột kỵ": {
+"a": "R",
+"to": "rìu dài đột kỵ",
+"zh": [
+"长斧突骑"
+],
+"n": 5
+},
+"mông cổ trường phủ": {
+"a": "R",
+"to": "rìu dài Mông Cổ",
+"zh": [
+"蒙古长斧"
+],
+"n": 5
+},
+"chu sư đoản đao": {
+"a": "R",
+"to": "thủy quân",
+"zh": [
+"舟师短刀"
+],
+"n": 5
+},
+"chu sư câu thương": {
+"a": "R",
+"to": "thủy quân",
+"zh": [
+"舟师钩枪"
+],
+"n": 5
+},
+"chu sư hỏa tiễn": {
+"a": "R",
+"to": "thủy quân",
+"zh": [
+"舟师火箭"
+],
+"n": 5
+},
+"chu sư hỏa đồng": {
+"a": "R",
+"to": "thủy quân",
+"zh": [
+"舟师火筒"
+],
+"n": 5
+},
+"hải bá": {
+"a": "R",
+"to": "bá chủ vùng biển",
+"zh": [
+"海霸"
+],
+"n": 5,
+"note": "hải bá = sea overlord"
+},
+"kính nỗ thủ": {
+"a": "R",
+"to": "lính nỏ mạnh",
+"zh": [
+"劲弩手"
+],
+"n": 5,
+"note": "kính nỗ thủ"
+},
+"tái tạo nguyên thất": {
+"a": "R",
+"to": "dựng lại nhà Nguyên",
+"zh": [
+"再造元室"
+],
+"n": 5
+},
+"thương quốc": {
+"a": "R",
+"to": "nước thương mại / nước buôn",
+"zh": [
+"商国"
+],
+"n": 5
+},
+"hàng chúng": {
+"a": "R",
+"to": "quân hàng / quân đầu hàng",
+"zh": [
+"降众"
+],
+"n": 5
+},
+"bảo cử": {
+"a": "R",
+"to": "tiến cử / cử lên",
+"zh": [
+"保举"
+],
+"n": 5
+},
+"bộ ngũ": {
+"a": "R",
+"to": "hàng ngũ / quân lính",
+"zh": [
+"部伍"
+],
+"n": 5
+},
+"thân quý": {
+"a": "R",
+"to": "quý tộc / hoàng thân",
+"zh": [
+"亲贵"
+],
+"n": 5
+},
+"hịch điều": {
+"a": "R",
+"to": "truyền hịch gọi / hịch triệu",
+"zh": [
+"檄调"
+],
+"n": 5
+},
+"dân khốn": {
+"a": "R",
+"to": "dân khổ",
+"zh": [
+"民困"
+],
+"n": 5
+},
+"phản công đảo toán": {
+"a": "R",
+"to": "đòi lại ruộng đất, trả thù",
+"zh": [
+"反攻倒算"
+],
+"n": 5,
+"note": "modern PRC idiom, anachronistic"
+},
+"kỳ phụ": {
+"a": "R",
+"to": "vùng kinh kỳ",
+"zh": [
+"畿辅"
+],
+"n": 5
+},
+"tổ chế": {
+"a": "R",
+"to": "phép tổ tiên / lệ xưa",
+"zh": [
+"祖制"
+],
+"n": 5
+},
+"bộ nghị": {
+"a": "R",
+"to": "bộ bàn bạc",
+"zh": [
+"部议"
+],
+"n": 5
+},
+"cơ nghi": {
+"a": "R",
+"to": "kế sách / việc cần kíp",
+"zh": [
+"机宜"
+],
+"n": 5
+},
+"hình chế": {
+"a": "R",
+"to": "hình dạng / kiểu dáng",
+"zh": [
+"形制"
+],
+"n": 4
+},
+"lâm xạ": {
+"a": "R",
+"to": "cung thủ rừng",
+"zh": [
+"林射"
+],
+"n": 4,
+"note": "lâm xạ"
+},
+"hoạt kê đa trí": {
+"a": "R",
+"to": "hài hước đa mưu",
+"zh": [
+"滑稽多智"
+],
+"n": 4,
+"note": "hoạt kê obscure"
+},
+"tướng tướng": {
+"a": "M",
+"to": "tướng và tể tướng",
+"zh": [
+"将相"
+],
+"n": 4,
+"note": "将相; 'tướng tướng' is a calque error"
+},
+"cơ biến": {
+"a": "R",
+"to": "ứng biến",
+"zh": [
+"机变"
+],
+"n": 4
+},
+"phì nhiêu": {
+"a": "R",
+"to": "màu mỡ",
+"zh": [
+"肥饶"
+],
+"n": 4
+},
+"tư đấu": {
+"a": "R",
+"to": "đánh nhau riêng",
+"zh": [
+"私斗"
+],
+"n": 4
+},
+"xưng bệnh": {
+"a": "R",
+"to": "cáo ốm",
+"zh": [
+"称病"
+],
+"n": 4
+}
+}

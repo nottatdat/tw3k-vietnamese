@@ -1,0 +1,89 @@
+{
+ "_doc": "lead's project-wide renames, applied last: [source must contain (case-insensitive), vi old (regex, case-insensitive), vi new]",
+ "190e": [
+  [
+   "Preparation",
+   "Cảnh bị",
+   "chuẩn bị"
+  ],
+  [
+   "Enforcement",
+   "Thi hành",
+   "cưỡng chế"
+  ],
+  [
+   "Harmony",
+   "Ninh hòa",
+   "hòa thuận"
+  ],
+  [
+   "Insurgency",
+   "Quỷ trá",
+   "phiến loạn"
+  ],
+  [
+   "Jurisdiction",
+   "Quyền hạt",
+   "quyền cai quản"
+  ],
+  [
+   "Subservience",
+   "Cung thuận|Khuất phục",
+   "phục tùng"
+  ],
+  [
+   "Inner Circle",
+   "Vòng tròn thân cận",
+   "thân tín"
+  ],
+  [
+   "Method and Flow",
+   "Bút pháp và Khí vận",
+   "pháp và Thế"
+  ]
+ ],
+ "hx25": [
+  [
+   "重甲",
+   "Trọng giáp",
+   "giáp nặng"
+  ],
+  [
+   "守将",
+   "Thủ tướng",
+   "tướng giữ"
+  ],
+  [
+   "省库",
+   "tỉnh khố",
+   "ngân khố tỉnh"
+  ],
+  [
+   "专属",
+   "Chuyên thuộc",
+   "riêng"
+  ],
+  [
+   "宗藩",
+   "tông chủ - chư hầu|tông phiên",
+   "thượng quốc - chư hầu"
+  ],
+  [
+   "兵线",
+   "các đơn vị|tuyến binh",
+   "dòng binh"
+  ]
+ ],
+ "ming": [
+  [
+   "国本",
+   "gốc rễ của nước",
+   "ngôi thái tử"
+  ],
+  [
+   "宗藩",
+   "tông chủ - chư hầu",
+   "thượng quốc - chư hầu"
+  ]
+ ]
+}

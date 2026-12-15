@@ -1,0 +1,71 @@
+{
+ "__sub__": [
+  [
+   "viết là “Súy 𨨢”",
+   "viết bằng một chữ hiếm bộ Kim"
+  ],
+  [
+   "Hồ Nhất Thanh \\(清\\)",
+   "Hồ Nhất Thanh (viết bằng một chữ Thanh khác)"
+  ],
+  [
+   " \\(design/[^)]*\\)",
+   ""
+  ],
+  [
+   "S8史实核对\\.tsv",
+   "bảng đối chiếu sử liệu"
+  ],
+  [
+   "\\s*慨 nhiên",
+   " khảng khái"
+  ],
+  [
+   "“鐭”",
+   "một chữ khác"
+  ],
+  [
+   "■〈[^〉]*〉",
+   "■"
+  ],
+  [
+   " ?[（(][㐀-鿿]+[)）]",
+   ""
+  ],
+  [
+   " [㐀-鿿]+(?=[)）])",
+   ""
+  ],
+  [
+   "Chu Thịnh 𤂂",
+   "Chu Thịnh (tên có chữ hiếm)"
+  ],
+  [
+   "𥮾",
+   "Trâm"
+  ],
+  [
+   "𨩴",
+   "Xuyên"
+  ],
+  [
+   "𫍯",
+   "Hàm"
+  ],
+  [
+   "𫞩",
+   "Môn"
+  ],
+  [
+   "𬙂",
+   "Diễn"
+  ],
+  [
+   "𬬩",
+   "Dặc"
+  ]
+ ],
+ "__key__": {
+  "random_localisation_strings_string_year_format": "%d CN"
+ }
+}

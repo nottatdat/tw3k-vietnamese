@@ -1,0 +1,9 @@
+Translate one chunk of a Total War: Three Kingdoms mod from Chinese to Vietnamese.
+
+1. Read hx25-vi/RULES.md and follow it exactly.
+2. Read the input chunk hx25-vi/chunks/CHUNK.json (a JSON list of {id, ctx, zh, tm?}).
+   - `tm` = approved translations of names/terms that appear in zh. Use those exact forms.
+   - Name-table chunks (ctx names_name_*, regions_onscreen_*, provinces_onscreen_*, factions_screen_name_*): give the proper name only. Consecutive names_name ids usually belong to the same faction/culture, so use neighbouring entries to tell Chinese, Jurchen/Mongol, Japanese, Korean, Vietnamese or Southeast Asian names apart and apply RULES 3a-3d.
+3. Write hx25-vi/out/CHUNK.json: a JSON object {"<id>": "<vietnamese>"} with exactly one entry per input id (every id, same order, none skipped or merged). Never output Chinese characters. Write the whole file in one go with the Write tool (no partial files elsewhere).
+4. Check: run python3 -c 'import json,re;i=json.load(open("hx25-vi/chunks/CHUNK.json"));o=json.load(open("hx25-vi/out/CHUNK.json"));print(len(i),len(o),set(str(e["id"]) for e in i)==set(o),sum(bool(re.search("[㐀-鿿]",v)) for v in o.values()))' — it must print equal counts, True, 0. Fix and rewrite if not.
+Reply with just "done <n> entries".

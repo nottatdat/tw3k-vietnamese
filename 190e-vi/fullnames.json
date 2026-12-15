@@ -1,0 +1,4681 @@
+{
+"Huang Gai": [
+"Hoàng Cái"
+],
+"Bao Dan": [
+"Bảo Đan"
+],
+"Beigong Boyu": [
+"Bắc Cung Bá Ngọc"
+],
+"Bi Lan": [
+"Tất Lam"
+],
+"Bian Zhang": [
+"Biên Chương"
+],
+"Bo Cai": [
+"Ba Tài"
+],
+"Bu Si": [
+"Bốc Tị"
+],
+"Cao De": [
+"Tào Đức"
+],
+"Cao Ding": [
+"Tào Đỉnh"
+],
+"Chen Dan": [
+"Trần Đam"
+],
+"Chen Deng": [
+"Trần Đăng"
+],
+"Chen Su": [
+"Trần Túc"
+],
+"Cheng Qiu": [
+"Trình Cầu"
+],
+"Chu Gong": [
+"Chử Cống"
+],
+"Deng Sheng": [
+"Đặng Thịnh",
+"Đặng Thăng"
+],
+"Ding Yuan": [
+"Đinh Nguyên"
+],
+"Dong He": [
+"Đổng Hòa"
+],
+"Dong Chong": [
+"Đổng Trọng"
+],
+"Duan Gui": [
+"Đoạn Khuê"
+],
+"Liu Hong": [
+"Lưu Hoành",
+"Lưu Hồng",
+"Lưu Hoằng"
+],
+"Liu Bian": [
+"Lưu Biện"
+],
+"Liu Xie": [
+"Lưu Hiệp",
+"Lưu Giai"
+],
+"Feng Fang": [
+"Phùng Phương"
+],
+"Fu Xie": [
+"Phó Nhiếp"
+],
+"Gao Wang": [
+"Cao Vọng"
+],
+"Gao You": [
+"Cao Dụ"
+],
+"Geng Bi": [
+"Cảnh Bỉ"
+],
+"Guo Sheng": [
+"Quách Thắng"
+],
+"Han Kui": [
+"Hàn Khôi"
+],
+"Han Zhong": [
+"Hàn Trung"
+],
+"He Jin": [
+"Hà Tiến"
+],
+"Huang Yan": [
+"Hoàng Diễn"
+],
+"Jiu Dan": [
+"Tựu Đam"
+],
+"Wang Song": [
+"Vương Tống"
+],
+"Li Song": [
+"Lật Tung"
+],
+"Li Wenhou": [
+"Lý Văn Hầu"
+],
+"Liang Boning": [
+"Lương Bá Ninh"
+],
+"Liang Zhongning": [
+"Lương Trọng Ninh"
+],
+"Ling Zheng": [
+"Linh Chinh"
+],
+"Liu Cheng": [
+"Lưu Thừa"
+],
+"Liu Xun": [
+"Lưu Huân",
+"Lưu Tuần"
+],
+"Lu Bao": [
+"Lục Báo"
+],
+"Lü Boshe": [
+"Lữ Bá Xa"
+],
+"Lu Jun": [
+"Lục Tuấn"
+],
+"Lu Qian": [
+"Lục Khiêm"
+],
+"Lu Shang": [
+"Lục Thượng"
+],
+"Lu Yu": [
+"Lục Vu",
+"Lư Dục"
+],
+"Lu Zhi": [
+"Lư Thực",
+"Lư Chí"
+],
+"Luo Jun": [
+"Lạc Tuấn"
+],
+"Ma Xiang": [
+"Mã Tương"
+],
+"Ma Yuanyi": [
+"Mã Nguyên Nghĩa"
+],
+"Qiao Xuan": [
+"Kiều Huyền"
+],
+"Sima Ju": [
+"Tư Mã Cúc",
+"Tư Mã Cứ"
+],
+"Song Dian": [
+"Tống Điển"
+],
+"Sun Zhang": [
+"Tôn Chương"
+],
+"Tang Zhou": [
+"Đường Chu"
+],
+"Wang Guo": [
+"Vương Quốc"
+],
+"Wang Rui": [
+"Vương Duệ"
+],
+"Wu Ba": [
+"Ngô Bá"
+],
+"Wu Qiong": [
+"Ngũ Quỳnh"
+],
+"Xia Yun": [
+"Hạ Uẩn"
+],
+"Xing Zhang": [
+"Tính Chương"
+],
+"Xue Zhou": [
+"Tiết Châu"
+],
+"Xun Shuang": [
+"Tuân Sảng"
+],
+"Ying Feng": [
+"Ứng Phụng"
+],
+"Ying Xun": [
+"Ứng Tuần"
+],
+"Zhang Bao": [
+"Trương Bảo",
+"Trương Bào"
+],
+"Zhang Gong": [
+"Trương Cung"
+],
+"Zhang Jue": [
+"Trương Giác"
+],
+"Zhang Liang": [
+"Trương Lương"
+],
+"Zhang Mancheng": [
+"Trương Mạn Thành"
+],
+"Zhang Rang": [
+"Trương Nhượng"
+],
+"Zhao Hong": [
+"Triệu Hoằng"
+],
+"Zhao Zhi": [
+"Triệu Chỉ"
+],
+"Zhao Zhong": [
+"Triệu Trung"
+],
+"Zhou Ang": [
+"Chu Ngang"
+],
+"Zhou Bi": [
+"Chu Tất"
+],
+"Zhou Shen": [
+"Chu Thận"
+],
+"Zhou Yu": [
+"Chu Ngung",
+"Chu Du"
+],
+"Zong Yuan": [
+"Tông Viên"
+],
+"Zou Jing": [
+"Trâu Tĩnh"
+],
+"Li Xi": [
+"Lý Tập"
+],
+"Chen Yu": [
+"Trần Vũ"
+],
+"Hou Cheng": [
+"Hầu Thành"
+],
+"Hu Mao": [
+"Hỗ Mạo"
+],
+"Huanglong Luo": [
+"Hoàng Long La"
+],
+"Li Li": [
+"Lý Lợi"
+],
+"Li Xian": [
+"Lý Xiêm"
+],
+"Li Ying": [
+"Lý Ứng"
+],
+"Bu Ji": [
+"Bốc Cơ",
+"Bộ Cơ"
+],
+"Pan Lin": [
+"Phan Lâm"
+],
+"Yao Feng": [
+"Dao Phúng"
+],
+"Zhang Fang": [
+"Trương Phương",
+"Trương Phòng"
+],
+"Zhou Bo": [
+"Chu Bột"
+],
+"Zhurong": [
+"Chúc Dung"
+],
+"She Bo": [
+"Xá Ba"
+],
+"Qu Pan": [
+"Cừ Bàn",
+"Khuất Phan"
+],
+"Ahuinan": [
+"A Hội Nam"
+],
+"Cheng Bing": [
+"Trình Bỉnh"
+],
+"Dailai Dongzhu": [
+"Đái Lai Động Chủ"
+],
+"Dongtuna": [
+"Đổng Trà Na"
+],
+"Jinhuansanjie": [
+"Kim Hoàn Tam Kết"
+],
+"Duosi": [
+"Đóa Tư"
+],
+"Meng Huo": [
+"Mạnh Hoạch"
+],
+"Mulu": [
+"Mộc Lộc"
+],
+"Shamoke": [
+"Sa Ma Kha"
+],
+"Wutugu": [
+"Ngột Đột Cốt"
+],
+"Mangyachang": [
+"Mang Nha Trường"
+],
+"Meng Jie": [
+"Mạnh Tiết"
+],
+"Meng You": [
+"Mạnh Ưu"
+],
+"Yi": [
+"Dực"
+],
+"Cai": [
+"Thái"
+],
+"Minlan": [
+"Mẫn Lan"
+],
+"Mengli": [
+"Mông Li"
+],
+"Shi Kuang": [
+"Sĩ Khuông"
+],
+"Shi Wei": [
+"Thạch Vĩ",
+"Sĩ Hối"
+],
+"Shi Xin": [
+"Sĩ Hân"
+],
+"Xi Ni": [
+"Hề Nê"
+],
+"Yang Feng": [
+"Dương Phong",
+"Dương Phụng"
+],
+"Rong": [
+"Dung"
+],
+"Chen Bai": [
+"Trần Bại"
+],
+"Fei Qiu": [
+"Phí Thu"
+],
+"Que Jian": [
+"Khích Kiệm"
+],
+"Liu Dan": [
+"Lưu Đản"
+],
+"Liu Fan": [
+"Lưu Phạm"
+],
+"Liu Mao": [
+"Lưu Mạo"
+],
+"Chen Gui": [
+"Trần Khuê"
+],
+"Cai Feng": [
+"Thái Phúng"
+],
+"Cao Chi": [
+"Tào Sí"
+],
+"Cao Jie": [
+"Tào Tiết"
+],
+"Cao Teng": [
+"Tào Đằng"
+],
+"Dong Junya": [
+"Đổng Quân Nhã"
+],
+"Kong Zhou": [
+"Khổng Trụ"
+],
+"Liu Shu": [
+"Lưu Thư"
+],
+"Liu Xiong": [
+"Lưu Hùng"
+],
+"Liu Yu": [
+"Lưu Dư",
+"Lưu Ngu"
+],
+"Ma Ping": [
+"Mã Bình"
+],
+"Shi Ci": [
+"Sĩ Tứ"
+],
+"Sun Zhong": [
+"Tôn Trọng"
+],
+"Yan Yang": [
+"Nghiêm Dương"
+],
+"Yuan Feng": [
+"Viên Phùng"
+],
+"Han Chong": [
+"Hàn Sùng"
+],
+"Han Tong": [
+"Hàn Đồng"
+],
+"Han Xin": [
+"Hàn Hâm"
+],
+"Cang Qinting": [
+"Thương Cần Đình"
+],
+"Dong Li": [
+"Đổng Lệ"
+],
+"Zuozi Zhulan": [
+"Tả Tỳ Châu Lan"
+],
+"Gongsun Jinting": [
+"Công Tôn Kim Đình"
+],
+"Nie Tingping": [
+"Nhiếp Đình Bình"
+],
+"Han Anyue": [
+"Hàn An Nguyệt"
+],
+"Han Lian": [
+"Hàn Lệ An"
+],
+"Gu Ruilan": [
+"Cổ Thụy Lan"
+],
+"Miao Wanwan": [
+"Mâu Uyển Uyển"
+],
+"Huang Anbao": [
+"Hoàng An Bảo"
+],
+"Xie Yingxiu": [
+"Tạ Anh Tú"
+],
+"Yu Minxiang": [
+"Dục Mẫn Hương"
+],
+"Tong Yurui": [
+"Đồng Ngọc Thụy"
+],
+"Liu Huimin": [
+"Lưu Tuệ Mẫn"
+],
+"Jue Jiejie": [
+"Quyết Khiết Khiết"
+],
+"Sang Mengan": [
+"Tang Mộng An"
+],
+"Liu Min": [
+"Lưu Mẫn"
+],
+"Liu Pingmin": [
+"Lưu Bình Mẫn"
+],
+"Lu Yanglan": [
+"Lư Dương Lan"
+],
+"Lian Zhi": [
+"Liêm Chí"
+],
+"Hui Lanli": [
+"Huệ Lan Lệ"
+],
+"Li Shi": [
+"Lý Thi"
+],
+"Wang Mengjuan": [
+"Vương Mộng Quyên"
+],
+"Wang Baolan": [
+"Vương Bảo Lan"
+],
+"Wang Fangyue": [
+"Vương Phương Nguyệt"
+],
+"Wang Lanlan": [
+"Vương Lan Lan"
+],
+"Qi Liting": [
+"Kỳ Lệ Đình"
+],
+"Kang Qinmeng": [
+"Khang Cần Mộng"
+],
+"Deng Ningqin": [
+"Đặng Ninh Cần"
+],
+"Ze Yue": [
+"Trách Nguyệt"
+],
+"Bi Jieyan": [
+"Tất Khiết Diễm"
+],
+"Fan Liyan": [
+"Phồn Lệ Diễm"
+],
+"Zhang Shangxiu": [
+"Trương Thượng Tú"
+],
+"Zhang Xiangyang": [
+"Trương Hương Dương"
+],
+"Zhang Yanyan": [
+"Trương Diễm Diễm"
+],
+"Wang Shu": [
+"Vương Thuật"
+],
+"Ze Bu": [
+"Trách Bố"
+],
+"Bao Xin": [
+"Bảo Tín"
+],
+"Bao Xun": [
+"Bảo Huân"
+],
+"Bian Rang": [
+"Biên Nhượng"
+],
+"Bu Zhi": [
+"Bộ Chất"
+],
+"Cai He": [
+"Thái Hòa"
+],
+"Cai Mao": [
+"Thái Mạo"
+],
+"Cai Xun": [
+"Thái Huân"
+],
+"Cai Yang": [
+"Thái Dương"
+],
+"Cai Yong": [
+"Thái Ung"
+],
+"Cai Zhong": [
+"Thái Trung"
+],
+"Cao Ang": [
+"Tào Ngang"
+],
+"Cao Biao": [
+"Tào Bưu"
+],
+"Cao Cao": [
+"Tào Tháo"
+],
+"Cao Chong": [
+"Tào Xung"
+],
+"Cao Chun": [
+"Tào Thuần"
+],
+"Cao Fan": [
+"Tào Phạm"
+],
+"Cao Hong": [
+"Tào Hồng",
+"Tào Hoành"
+],
+"Cao Jun": [
+"Tào Tuấn"
+],
+"Cao Pi": [
+"Tào Phi"
+],
+"Cao Ren": [
+"Tào Nhân"
+],
+"Cao Rui": [
+"Tào Duệ"
+],
+"Cao Shuang": [
+"Tào Sảng"
+],
+"Cao Song": [
+"Tào Tung"
+],
+"Cao Xi": [
+"Tào Hy"
+],
+"Cao Xing": [
+"Tào Tính"
+],
+"Cao Xiu": [
+"Tào Hưu"
+],
+"Cao Yan": [
+"Tào Ngạn"
+],
+"Cao Zhang": [
+"Tào Chương"
+],
+"Cao Zhen": [
+"Tào Chân"
+],
+"Cao Zhi": [
+"Tào Thực"
+],
+"Chang Diao": [
+"Thường Điêu"
+],
+"Chang Lin": [
+"Thường Lâm"
+],
+"Chang Xi": [
+"Xương Hy"
+],
+"Chang Xia": [
+"Thường Hiệp"
+],
+"Che Zhou": [
+"Xa Trụ"
+],
+"Chen Biao": [
+"Trần Biểu"
+],
+"Chen Chao": [
+"Trần Siêu"
+],
+"Chen Di": [
+"Trần Chi"
+],
+"Chen Gong": [
+"Trần Cung"
+],
+"Chen Heng": [
+"Trần Hoành"
+],
+"Chen Ji": [
+"Trần Kỷ"
+],
+"Chen Jiu": [
+"Trần Tựu"
+],
+"Chen Lin": [
+"Trần Lâm"
+],
+"Chen Qian": [
+"Trần Khiên"
+],
+"Chen Qun": [
+"Trần Quần"
+],
+"Chen Rong": [
+"Trần Dung"
+],
+"Chen Wu": [
+"Trần Vũ"
+],
+"Chen Xiu": [
+"Trần Tu"
+],
+"Chen Zhen": [
+"Trần Chấn"
+],
+"Chen Zheng": [
+"Trần Chính"
+],
+"Chen Zhi": [
+"Trần Chi"
+],
+"Cheng Ji": [
+"Thành Tế",
+"Trình Kỳ"
+],
+"Cheng Pu": [
+"Trình Phổ"
+],
+"Cheng Xu": [
+"Trình Tự"
+],
+"Cheng Yi": [
+"Thành Nghi"
+],
+"Cheng Yu": [
+"Trình Dục",
+"Trình Úc"
+],
+"Chenggong Ying": [
+"Thành Công Anh"
+],
+"Chunyu Qiong": [
+"Thuần Vu Quỳnh"
+],
+"Cui Jun": [
+"Thôi Quân"
+],
+"Cui Lie": [
+"Thôi Liệt"
+],
+"Cui Lin": [
+"Thôi Lâm"
+],
+"Cui Yan": [
+"Thôi Diễm"
+],
+"Deng Ai": [
+"Đặng Ngải"
+],
+"Deng Fang": [
+"Đặng Phương"
+],
+"Deng Ju": [
+"Đặng Câu"
+],
+"Deng Yang": [
+"Đặng Dương"
+],
+"Deng Yuan": [
+"Đặng Uyên"
+],
+"Deng Zhi": [
+"Đặng Chi"
+],
+"Deng Zhong": [
+"Đặng Trung"
+],
+"Dian Wei": [
+"Điển Vi"
+],
+"Ding Feng": [
+"Đinh Phụng"
+],
+"Ding Yi": [
+"Đinh Nghi"
+],
+"Dong Bai": [
+"Đổng Bạch"
+],
+"Dong Bi": [
+"Đổng Bật"
+],
+"Dong Chao": [
+"Đổng Siêu"
+],
+"Dong Cheng": [
+"Đổng Thừa"
+],
+"Dong Feng": [
+"Đổng Phụng"
+],
+"Dong Heng": [
+"Đổng Hành"
+],
+"Dong Huang": [
+"Đổng Hoàng"
+],
+"Zheng Min": [
+"Trịnh Mân"
+],
+"Dong Xi": [
+"Đổng Tập"
+],
+"Dong Yue": [
+"Đổng Việt"
+],
+"Dong Yun": [
+"Đổng Doãn"
+],
+"Dong Zhao": [
+"Đổng Chiêu"
+],
+"Dong Zhuo": [
+"Đổng Trác"
+],
+"Dou Fu": [
+"Đậu Phụ"
+],
+"Du Ji": [
+"Đỗ Kỳ"
+],
+"Du Qiong": [
+"Đỗ Quỳnh"
+],
+"Du Shu": [
+"Đỗ Thứ"
+],
+"Duan Wei": [
+"Đoạn Ổi"
+],
+"Fa Zheng": [
+"Pháp Chính"
+],
+"Fan Chou": [
+"Phiền Trù"
+],
+"Fan Min": [
+"Phiền Mẫn"
+],
+"Fan Qin": [
+"Phồn Khâm"
+],
+"Feng Li": [
+"Phùng Lễ"
+],
+"Feng Shuo": [
+"Phùng Thạc"
+],
+"Feng Xi": [
+"Phùng Tập"
+],
+"Fu Gan": [
+"Phó Cán"
+],
+"Fu Jia": [
+"Phó Hỗ"
+],
+"Fu Qian": [
+"Phó Thiêm"
+],
+"Fu Rong": [
+"Phó Dung"
+],
+"Fu Shou": [
+"Phục Thọ"
+],
+"Fu Wan": [
+"Phục Hoàn"
+],
+"Fu Xuan": [
+"Phó Huyền"
+],
+"Gan Ji": [
+"Cán Cát"
+],
+"Gan Li": [
+"Cam Lễ"
+],
+"Gan Ning": [
+"Cam Ninh"
+],
+"Gao Dai": [
+"Cao Đại"
+],
+"Gao Ding": [
+"Cao Định"
+],
+"Gao Gan": [
+"Cao Cán"
+],
+"Gao Lü": [
+"Cao Lự"
+],
+"Gao Pei": [
+"Cao Phái"
+],
+"Gao Rou": [
+"Cao Nhu"
+],
+"Gao Sheng": [
+"Cao Thắng"
+],
+"Gao Shun": [
+"Cao Thuận"
+],
+"Ge Xuan": [
+"Cát Huyền"
+],
+"Geng Ji": [
+"Cảnh Kỷ"
+],
+"Geng Wu": [
+"Cảnh Vũ"
+],
+"Gong Lu": [
+"Cung Lộc"
+],
+"Gongsun Du": [
+"Công Tôn Độ"
+],
+"Gongsun Gong": [
+"Công Tôn Cung"
+],
+"Gongsun Kang": [
+"Công Tôn Khang"
+],
+"Gongsun Xiu": [
+"Công Tôn Tu"
+],
+"Gongsun Xu": [
+"Công Tôn Tục"
+],
+"Gongsun Yuan": [
+"Công Tôn Uyên"
+],
+"Gongsun Yue": [
+"Công Tôn Việt"
+],
+"Gongsun Zan": [
+"Công Tôn Toản"
+],
+"Gu Yong": [
+"Cố Ung"
+],
+"Min Chun": [
+"Mẫn Thuần"
+],
+"Guan Jing": [
+"Quan Tĩnh"
+],
+"Guan Lu": [
+"Quản Lộ"
+],
+"Guan Ning": [
+"Quản Ninh"
+],
+"Guan Ping": [
+"Quan Bình"
+],
+"Guan Xing": [
+"Quan Hưng"
+],
+"Guan Yu": [
+"Quan Vũ"
+],
+"Guanqiu Dian": [
+"Quán Khâu Điền"
+],
+"Guo Huai": [
+"Quách Hoài"
+],
+"Guo Jia": [
+"Quách Gia"
+],
+"Guo Nüwang": [
+"Quách Nữ Vương"
+],
+"Guo Si": [
+"Quách Dĩ"
+],
+"Guo Tu": [
+"Quách Đồ"
+],
+"Guo Xian": [
+"Quách Hiến"
+],
+"Guo Yuan": [
+"Quách Viên"
+],
+"Han Dang": [
+"Hàn Đương"
+],
+"Han Fu": [
+"Hàn Phức"
+],
+"Han Hao": [
+"Hàn Hạo"
+],
+"Han Ji": [
+"Hàn Kỵ"
+],
+"Han Juzi": [
+"Hàn Tử"
+],
+"Han Ran": [
+"Hàn Nhiễm"
+],
+"Han Rong": [
+"Hàn Dung"
+],
+"Han Sui": [
+"Hàn Toại"
+],
+"Han Yin": [
+"Hàn Dận"
+],
+"Handan Chun": [
+"Hàm Đan Thuần"
+],
+"Handan Shang": [
+"Hàm Đan Thương",
+"Hàm Đan Thượng"
+],
+"Hao Meng": [
+"Hách Manh"
+],
+"He Da": [
+"Hạ Đạt"
+],
+"He Qi": [
+"Hạ Tề"
+],
+"He Yan": [
+"Hà Yến"
+],
+"He Zeng": [
+"Hà Tằng"
+],
+"Hong Ming": [
+"Hồng Minh"
+],
+"Hou Yin": [
+"Hầu Âm"
+],
+"Hu Feng": [
+"Hồ Phong"
+],
+"Hu Zhao": [
+"Hồ Chiêu"
+],
+"Hu Zhi": [
+"Hồ Chất"
+],
+"Hu Zong": [
+"Hồ Tống"
+],
+"Hua Biao": [
+"Hoa Biểu"
+],
+"Hua Rong": [
+"Hoa Dung"
+],
+"Hua Tuo": [
+"Hoa Đà"
+],
+"Hua Xin": [
+"Hoa Hâm"
+],
+"Hua Xiong": [
+"Hoa Hùng"
+],
+"Huan Dian": [
+"Hoàn Điển"
+],
+"Huan Fan": [
+"Hoàn Phạm"
+],
+"Huan Jia": [
+"Hoàn Gia"
+],
+"Huan Lin": [
+"Hoàn Lân"
+],
+"Huan Zhi": [
+"Hoàn Trị"
+],
+"Huang Chong": [
+"Hoàng Sùng"
+],
+"Huang Quan": [
+"Hoàng Quyền"
+],
+"Huang She": [
+"Hoàng Xạ"
+],
+"Huang Wan": [
+"Hoàng Uyển"
+],
+"Huang Zhong": [
+"Hoàng Trung"
+],
+"Huang Zu": [
+"Hoàng Tổ"
+],
+"Huangfu Mi": [
+"Hoàng Phủ Mật"
+],
+"Huangfu Song": [
+"Hoàng Phủ Tung"
+],
+"Huo Jun": [
+"Hoắc Tuấn"
+],
+"Huo Nu": [
+"Hoắc Nô"
+],
+"Huo Xing": [
+"Hoắc Tính"
+],
+"Ji Ben": [
+"Cát Bản"
+],
+"Ji Ling": [
+"Kỷ Linh"
+],
+"Ji Miao": [
+"Cát Mạc"
+],
+"Ji Mu": [
+"Cát Mục"
+],
+"Jia Chong": [
+"Giả Sung"
+],
+"Jia Cong": [
+"Giả Tông"
+],
+"Jia Fan": [
+"Giả Phạm"
+],
+"Jia Kui": [
+"Giả Quỳ"
+],
+"Jia Xu": [
+"Giả Hủ"
+],
+"Jian Xiong": [
+"Giản Hùng"
+],
+"Jiang Gong": [
+"Giang Cung"
+],
+"Jiang Ji": [
+"Tưởng Tế"
+],
+"Jiang Qin": [
+"Tưởng Khâm"
+],
+"Jiang Wan": [
+"Tưởng Uyển"
+],
+"Jiang Wei": [
+"Khương Duy"
+],
+"Jin Xuan": [
+"Kim Toàn"
+],
+"Jin Yi": [
+"Kim Y"
+],
+"Ju Jun": [
+"Tự Tuấn"
+],
+"Ju Shou": [
+"Tự Thụ"
+],
+"Kan Ze": [
+"Hám Trạch"
+],
+"Kong Rong": [
+"Khổng Dung"
+],
+"Kuai Liang": [
+"Khoái Lương"
+],
+"Kuai Yue": [
+"Khoái Việt"
+],
+"Bu Lianshi": [
+"Bộ Luyện Sư"
+],
+"Hua Yan": [
+"Hoa Diễm"
+],
+"Da Qiao": [
+"Đại Kiều"
+],
+"Fan Peishan": [
+"Phồn Bội Thiện"
+],
+"Guan Yinping": [
+"Quan Ngân Bình"
+],
+"Huang Yueying": [
+"Hoàng Nguyệt Anh"
+],
+"Gui Zheng": [
+"Khuê Chính"
+],
+"Sun Ren": [
+"Tôn Nhân"
+],
+"Bai Xia": [
+"Bách Hiệp"
+],
+"Xiao Qiao": [
+"Tiểu Kiều"
+],
+"Huan Anyang": [
+"Hoàn An Dương"
+],
+"Zheng Jiang": [
+"Trịnh Giang"
+],
+"Lei Tong": [
+"Lôi Đồng"
+],
+"Li Chao": [
+"Lý Triều"
+],
+"Li Damu": [
+"Lý Đại Mục"
+],
+"Li Dian": [
+"Lý Điển"
+],
+"Li Fu": [
+"Lý Phục",
+"Lý Phúc"
+],
+"Li Huan": [
+"Lý Hoàn"
+],
+"Li Hui": [
+"Lý Khôi"
+],
+"Li Jue": [
+"Lý Thôi"
+],
+"Li Kan": [
+"Lý Kham"
+],
+"Li Kang": [
+"Lý Khang"
+],
+"Li Le": [
+"Lý Nhạc"
+],
+"Li Meng": [
+"Lý Mông"
+],
+"Li Miao": [
+"Lý Mạc"
+],
+"Li Ru": [
+"Lý Nho"
+],
+"Li Shao": [
+"Lý Thiệu"
+],
+"Li Shu": [
+"Lý Thuật"
+],
+"Li Su": [
+"Lý Túc"
+],
+"Li Tong": [
+"Lý Thông"
+],
+"Li Xiu": [
+"Lý Hưu"
+],
+"Li Xu": [
+"Lý Úc"
+],
+"Li Yan": [
+"Lý Nghiêm"
+],
+"Li Yu": [
+"Lý Ngọc"
+],
+"Liang Gang": [
+"Lương Cương"
+],
+"Liang Mao": [
+"Lương Mậu"
+],
+"Liang Xi": [
+"Lương Tập"
+],
+"Liang Xing": [
+"Lương Hưng"
+],
+"Lin Xun": [
+"Lâm Tuân"
+],
+"Ling Cao": [
+"Lăng Tháo"
+],
+"Ling Tong": [
+"Lăng Thống"
+],
+"Linghu Yu": [
+"Lệnh Hồ Ngu"
+],
+"Liu Bei": [
+"Lưu Bị"
+],
+"Liu Biao": [
+"Lưu Biểu"
+],
+"Liu Chong": [
+"Lưu Sủng"
+],
+"Liu Cong": [
+"Lưu Tông"
+],
+"Liu Dai": [
+"Lưu Đại"
+],
+"Liu Fang": [
+"Lưu Phóng"
+],
+"Liu Feng": [
+"Lưu Phong"
+],
+"Liu Fu": [
+"Lưu Phức"
+],
+"Liu He": [
+"Lưu Hòa",
+"Lưu Hạp"
+],
+"Liu Ji": [
+"Lưu Cơ"
+],
+"Liu Jing": [
+"Lưu Tĩnh"
+],
+"Liu Jun": [
+"Lưu Tuấn"
+],
+"Liu Qi": [
+"Lưu Kỳ"
+],
+"Liu Shan": [
+"Lưu Thiền"
+],
+"Liu Shang": [
+"Lưu Thượng"
+],
+"Liu Shao": [
+"Lưu Thiệu"
+],
+"Liu Yan": [
+"Lưu Yên",
+"Lưu Diễm",
+"Lưu Yến"
+],
+"Liu Yao": [
+"Lưu Do"
+],
+"Liu Ye": [
+"Lưu Diệp"
+],
+"Liu Yi": [
+"Lưu Nghị",
+"Lưu Nhất"
+],
+"Liu Yin": [
+"Liễu Ẩn"
+],
+"Liu Zan": [
+"Lưu Tán"
+],
+"Liu Zhang": [
+"Lưu Chương"
+],
+"Liu Zhen": [
+"Lưu Trinh"
+],
+"Lou Gui": [
+"Lâu Khuê"
+],
+"Lü Bu": [
+"Lữ Bố"
+],
+"Lü Chang": [
+"Lữ Thường"
+],
+"Lü Dai": [
+"Lữ Đại"
+],
+"Lü Fan": [
+"Lữ Phạm"
+],
+"Lü Gong": [
+"Lữ Công"
+],
+"Lu Ji": [
+"Lục Cơ"
+],
+"Lü Ju": [
+"Lữ Cư"
+],
+"Lü Kai": [
+"Lữ Khải"
+],
+"Lu Kang": [
+"Lục Khang"
+],
+"Lu Mao": [
+"Lục Mạo"
+],
+"Lü Meng": [
+"Lữ Mông"
+],
+"Lu Shu": [
+"Lỗ Thục"
+],
+"Lu Su": [
+"Lỗ Túc"
+],
+"Lü Weihuang": [
+"Lữ Uy Hoàng"
+],
+"Lü Xing": [
+"Lữ Hưng"
+],
+"Lu Xun": [
+"Lục Tốn"
+],
+"Lü Yi": [
+"Lữ Nhất"
+],
+"Lun Zhi": [
+"Luân Trực"
+],
+"Luo Tong": [
+"Lạc Thống"
+],
+"Ma Chao": [
+"Mã Siêu"
+],
+"Ma Dai": [
+"Mã Đại"
+],
+"Ma Liang": [
+"Mã Lương"
+],
+"Ma Mao": [
+"Mã Mậu"
+],
+"Ma Midi": [
+"Mã Nhật Đê"
+],
+"Ma Qiu": [
+"Mã Thu"
+],
+"Ma Su": [
+"Mã Tắc"
+],
+"Ma Teng": [
+"Mã Đằng"
+],
+"Ma Tie": [
+"Mã Thiết"
+],
+"Ma Wan": [
+"Mã Ngoạn"
+],
+"Ma Xiu": [
+"Mã Hưu"
+],
+"Ma Yu": [
+"Mã Vũ"
+],
+"Man Chong": [
+"Mãn Sủng"
+],
+"Mei Cheng": [
+"Mai Thành"
+],
+"Meng Da": [
+"Mạnh Đạt"
+],
+"Mi Heng": [
+"Nễ Hành"
+],
+"Miao Xi": [
+"Mâu Tập"
+],
+"Han Duantui": [
+"Hàn Đoạn Thối"
+],
+"Niu Fu": [
+"Ngưu Phụ"
+],
+"Pan Jun": [
+"Phan Tuấn"
+],
+"Pan Xu": [
+"Phan Úc"
+],
+"Pan Zhang": [
+"Phan Chương"
+],
+"Jian De": [
+"Giản Đức"
+],
+"Pang Ji": [
+"Phùng Kỷ"
+],
+"Pang Tong": [
+"Bàng Thống"
+],
+"Pei Jun": [
+"Bùi Tuấn"
+],
+"Pei Qian": [
+"Bùi Tiềm"
+],
+"Peng Yang": [
+"Bành Dạng"
+],
+"Qi Zhou": [
+"Tề Chu"
+],
+"Qiao Mao": [
+"Kiều Mạo"
+],
+"Qiao Rui": [
+"Kiều Nhuy"
+],
+"Qiao Zhou": [
+"Tiếu Chu"
+],
+"Qin Huang": [
+"Tần Hoảng"
+],
+"Qin Mi": [
+"Tần Mật"
+],
+"Qin Yilu": [
+"Tần Nghi Lộc"
+],
+"Hui Gong": [
+"Huệ Cung"
+],
+"Qu Ying": [
+"Khúc Anh"
+],
+"Quan Cong": [
+"Toàn Tông"
+],
+"Quan Ji": [
+"Toàn Ký"
+],
+"Quan Rou": [
+"Toàn Nhu"
+],
+"Quan Xi": [
+"Toàn Hi"
+],
+"Que Xuan": [
+"Khuyết Tuyên"
+],
+"Ren Jun": [
+"Nhậm Tuấn"
+],
+"Ren Kui": [
+"Nhậm Quỳ"
+],
+"Ren Qi": [
+"Nhậm Kỳ"
+],
+"Ruan Ji": [
+"Nguyễn Tịch"
+],
+"Ruan Yu": [
+"Nguyễn Vũ"
+],
+"Rui Xuan": [
+"Nhuế Huyền"
+],
+"Shan Gu": [
+"Đan Cố"
+],
+"Shan Tao": [
+"Sơn Đào"
+],
+"Shen De": [
+"Thẩm Đức"
+],
+"Shen Pei": [
+"Thẩm Phối"
+],
+"Shen You": [
+"Thẩm Hữu"
+],
+"Sheng Xian": [
+"Thịnh Hiến"
+],
+"Shi Huan": [
+"Sử Hoán"
+],
+"Shi Huang": [
+"Sử Hoàng"
+],
+"Shi Hui": [
+"Sĩ Huy"
+],
+"Shi Wu": [
+"Sĩ Vũ"
+],
+"Shi Xie": [
+"Sĩ Nhiếp"
+],
+"Shi Yi": [
+"Sĩ Nhất",
+"Thị Nghi"
+],
+"Shi Zhi": [
+"Sĩ Chi"
+],
+"Shi Zuan": [
+"Sư Toản"
+],
+"Shisun Rui": [
+"Sĩ Tôn Thụy"
+],
+"Sima Fang": [
+"Tư Mã Phòng"
+],
+"Sima Fu": [
+"Tư Mã Phu",
+"Tư Mã Phức",
+"Tư Mã Hoa"
+],
+"Sima Lang": [
+"Tư Mã Lãng"
+],
+"Sima Shi": [
+"Tư Mã Sư",
+"Tư Mã Thực"
+],
+"Sima Wang": [
+"Tư Mã Vọng"
+],
+"Sima Yi": [
+"Tư Mã Ý",
+"Tư Mã Nghi"
+],
+"Sima Zhao": [
+"Tư Mã Chiêu"
+],
+"Song Jian": [
+"Tống Kiến"
+],
+"Song Yang": [
+"Tống Dương"
+],
+"Su Fei": [
+"Tô Phi"
+],
+"Su Shang": [
+"Tô Thượng"
+],
+"Su Shuo": [
+"Tô Thước"
+],
+"Su Ze": [
+"Tô Tắc"
+],
+"Sui Gu": [
+"Khôi Cố"
+],
+"Sui Yuanjin": [
+"Khôi Nguyên Tiến"
+],
+"Sun Ce": [
+"Tôn Sách"
+],
+"Sun Deng": [
+"Tôn Đăng"
+],
+"Sun He": [
+"Tôn Hòa"
+],
+"Sun Huan": [
+"Tôn Hoán"
+],
+"Sun Jian": [
+"Tôn Kiên"
+],
+"Sun Jiao": [
+"Tôn Hiểu"
+],
+"Sun Jun": [
+"Tôn Tuấn"
+],
+"Sun Li": [
+"Tôn Lễ"
+],
+"Sun Lü": [
+"Tôn Lự"
+],
+"Sun Luyu": [
+"Tôn Lỗ Dục"
+],
+"Sun Qian": [
+"Tôn Càn"
+],
+"Sun Quan": [
+"Tôn Quyền"
+],
+"Sun Shao": [
+"Tôn Thiệu",
+"Tôn Thiều"
+],
+"Sun Xu": [
+"Tôn Tư"
+],
+"Sun Yi": [
+"Tôn Dực"
+],
+"Sun Yu": [
+"Tôn Du"
+],
+"Sun Zi": [
+"Tôn Tư"
+],
+"Taishi Ci": [
+"Thái Sử Từ"
+],
+"Tao Qian": [
+"Đào Khiêm"
+],
+"Tao Shang": [
+"Đào Thượng"
+],
+"Tao Ying": [
+"Đào Ứng"
+],
+"Teng Yin": [
+"Đằng Dận"
+],
+"Tian Chou": [
+"Điền Trù"
+],
+"Tian Fen": [
+"Điền Phân"
+],
+"Tian Feng": [
+"Điền Phong"
+],
+"Tian Jing": [
+"Điền Cảnh"
+],
+"Tian Kai": [
+"Điền Khải"
+],
+"Tian Yu": [
+"Điền Dự"
+],
+"Tuoba Liwei": [
+"Thác Bạt Lực Vi"
+],
+"Wang Bi": [
+"Vương Tất"
+],
+"Wang Biao": [
+"Vương Biểu"
+],
+"Wang Can": [
+"Vương Sán"
+],
+"Wang Dang": [
+"Vương Đương"
+],
+"Wang Fu": [
+"Vương Phủ"
+],
+"Wang Gong": [
+"Vương Quăng"
+],
+"Wang Ji": [
+"Vương Cơ"
+],
+"Wang Jian": [
+"Vương Kiến"
+],
+"Wang Jing": [
+"Vương Kinh"
+],
+"Wang Jun": [
+"Vương Tuấn"
+],
+"Wang Kuang": [
+"Vương Khuông"
+],
+"Wang Lan": [
+"Vương Lãm"
+],
+"Wang Lang": [
+"Vương Lãng"
+],
+"Wang Lei": [
+"Vương Lũy"
+],
+"Wang Lie": [
+"Vương Liệt"
+],
+"Wang Ling": [
+"Vương Lăng"
+],
+"Wang Ping": [
+"Vương Bình"
+],
+"Wang Qi": [
+"Vương Kỳ"
+],
+"Wang Shi": [
+"Vương Sĩ"
+],
+"Wang Shuang": [
+"Vương Song"
+],
+"Wang Su": [
+"Vương Túc"
+],
+"Wang Xi": [
+"Vương Hi"
+],
+"Wang Xiang": [
+"Vương Tường",
+"Vương Tượng"
+],
+"Wang Xiu": [
+"Vương Tu"
+],
+"Wang Yi": [
+"Vương Dị"
+],
+"Yu Degong": [
+"Du Đức Công"
+],
+"Wang Yu": [
+"Vương Úc"
+],
+"Wang Yuanji": [
+"Vương Nguyên Cơ"
+],
+"Wang Yun": [
+"Vương Doãn"
+],
+"Wang Zhi": [
+"Vương Trực"
+],
+"Wei Dan": [
+"Vi Đản"
+],
+"Wei Feng": [
+"Ngụy Phúng"
+],
+"Wei Gu": [
+"Vệ Cố"
+],
+"Wei Guan": [
+"Vệ Quán"
+],
+"Wei Huang": [
+"Vi Hoảng"
+],
+"Wei Ji": [
+"Vệ Kế"
+],
+"Wei Jie": [
+"Ngụy Kiệt"
+],
+"Wei Kai": [
+"Vệ Khai"
+],
+"Wei Kang": [
+"Vi Khang"
+],
+"Wei Shu": [
+"Ngụy Thư"
+],
+"Wei Wen": [
+"Vệ Ôn"
+],
+"Wei Yan": [
+"Ngụy Diên"
+],
+"Wei You": [
+"Ngụy Du"
+],
+"Wei Zhao": [
+"Vi Chiêu"
+],
+"Wen Chou": [
+"Văn Xú"
+],
+"Wen Hui": [
+"Ôn Khôi"
+],
+"Wu Can": [
+"Ngô Sán"
+],
+"Wu Fan": [
+"Ngô Phạm"
+],
+"Wu Fu": [
+"Ngũ Phu"
+],
+"Wu Huan": [
+"Ngô Hoàn"
+],
+"Wu Jing": [
+"Ngô Cảnh"
+],
+"Wu Shuo": [
+"Ngô Thạc"
+],
+"Wu Yi": [
+"Ngô Ý"
+],
+"Wu Zhi": [
+"Ngô Chất"
+],
+"Xi Zhen": [
+"Tập Trân",
+"Tập Trinh"
+],
+"Xia She": [
+"Hạ Xá"
+],
+"Xia Zhao": [
+"Hạ Chiêu"
+],
+"Xiahou Ba": [
+"Hạ Hầu Bá"
+],
+"Xiahou Dun": [
+"Hạ Hầu Đôn"
+],
+"Xiahou Hui": [
+"Hạ Hầu Huy"
+],
+"Xiahou Jie": [
+"Hạ Hầu Kiệt"
+],
+"Xiahou Rong": [
+"Hạ Hầu Vinh"
+],
+"Xiahou Shang": [
+"Hạ Hầu Thượng"
+],
+"Xiahou Xuan": [
+"Hạ Hầu Huyền"
+],
+"Xiahou Yuan": [
+"Hạ Hầu Uyên"
+],
+"Xiahou Zuo": [
+"Hạ Hầu Tá"
+],
+"Xiang Chong": [
+"Hướng Sủng"
+],
+"Xiang Cun": [
+"Hướng Tồn"
+],
+"Xiang Lang": [
+"Hướng Lãng"
+],
+"Xianyu Fu": [
+"Tiên Vu Phụ"
+],
+"Xianyu Yin": [
+"Tiên Vu Ngân"
+],
+"Xin Ping": [
+"Tân Bình"
+],
+"Xin Xianying": [
+"Tân Hiến Anh"
+],
+"Xing Yong": [
+"Hình Ngung"
+],
+"Xu Chu": [
+"Hứa Chử"
+],
+"Xu Gan": [
+"Từ Cán"
+],
+"Xu Gong": [
+"Hứa Cống"
+],
+"Xu Huang": [
+"Từ Hoảng"
+],
+"Xu Jing": [
+"Hứa Tĩnh"
+],
+"Xu Miao": [
+"Từ Mạc"
+],
+"Xu Rong": [
+"Từ Vinh"
+],
+"Xu Shao": [
+"Hứa Thiệu"
+],
+"Xu Shu": [
+"Từ Thứ"
+],
+"Xu Ta": [
+"Từ Tha"
+],
+"Xu Xuan": [
+"Từ Tuyên"
+],
+"Xu Yan": [
+"Hứa Yến",
+"Từ Viêm"
+],
+"Xu Yi": [
+"Hứa Nghi",
+"Từ Ấp",
+"Từ Dịch"
+],
+"Xu You": [
+"Hứa Du"
+],
+"Xu Zhao": [
+"Hứa Chiêu"
+],
+"Xu Zhi": [
+"Từ Chất"
+],
+"Xuan Fan": [
+"Tuyên Phan"
+],
+"Xue Li": [
+"Tiết Lễ"
+],
+"Xue Xu": [
+"Tiết Hủ"
+],
+"Xue Zong": [
+"Tiết Tống"
+],
+"Xun Wei": [
+"Tuân Vĩ"
+],
+"Xun You": [
+"Tuân Du"
+],
+"Xun Yu": [
+"Tuân Úc"
+],
+"Xun Yue": [
+"Tuân Duyệt"
+],
+"Yan Baihu": [
+"Nghiêm Bạch Hổ"
+],
+"Yan Gang": [
+"Nghiêm Cương"
+],
+"Yan Liang": [
+"Nhan Lương"
+],
+"Yan Pu": [
+"Diêm Phố"
+],
+"Yan Rou": [
+"Diêm Nhu"
+],
+"Yan Wen": [
+"Diêm Ôn"
+],
+"Yao Xiang": [
+"Dao Tượng"
+],
+"Yan Xing": [
+"Diêm Hành"
+],
+"Yan Yu": [
+"Nghiêm Dư"
+],
+"Yang Biao": [
+"Dương Bưu"
+],
+"Yang Bo": [
+"Dương Bạch"
+],
+"Yang Chou": [
+"Dương Xú"
+],
+"Yang Dao": [
+"Dương Đạo"
+],
+"Yang Hong": [
+"Dương Hồng"
+],
+"Yang Huai": [
+"Dương Hoài"
+],
+"Yang Huiyu": [
+"Dương Huy Du"
+],
+"Yang Qun": [
+"Dương Quần"
+],
+"Yang Ren": [
+"Dương Nhiệm"
+],
+"Yang Song": [
+"Dương Tùng"
+],
+"Yang Xi": [
+"Dương Hý"
+],
+"Yang Xiu": [
+"Dương Tu"
+],
+"Yang Yi": [
+"Dương Nghi"
+],
+"Yang Zhong": [
+"Dương Trung"
+],
+"Yao Tai": [
+"Dao Thái"
+],
+"Yao Zhou": [
+"Dao Trụ"
+],
+"Yin Li": [
+"Doãn Lễ"
+],
+"Yin Lu": [
+"Doãn Lư"
+],
+"Ying Qu": [
+"Ứng Cừ"
+],
+"Ying Shao": [
+"Ứng Thiệu"
+],
+"Ying Yang": [
+"Ứng Sướng"
+],
+"Ying Yu": [
+"Ứng Dư"
+],
+"Yong Kai": [
+"Ung Khải"
+],
+"You Tu": [
+"Vưu Đột"
+],
+"Yu Du": [
+"Vu Độc"
+],
+"Yu Fan": [
+"Ngu Phiên"
+],
+"Yu Jin": [
+"Vu Cấm"
+],
+"Yu Qin": [
+"Ngu Khâm"
+],
+"Yu Zhujian": [
+"Úc Trúc Kiện"
+],
+"Yuan Huan": [
+"Viên Hoán"
+],
+"Yuan Shang": [
+"Viên Thượng"
+],
+"Yuan Shao": [
+"Viên Thiệu"
+],
+"Yuan Shu": [
+"Viên Thuật"
+],
+"Yuan Tan": [
+"Viên Đàm"
+],
+"Yuan Xi": [
+"Viên Hi"
+],
+"Yuan Yao": [
+"Viên Diệu"
+],
+"Yuan Yi": [
+"Viên Di"
+],
+"Yue Dun": [
+"Nhạc Đôn"
+],
+"Yue Jin": [
+"Nhạc Tiến"
+],
+"Yue Jiu": [
+"Nhạc Tựu"
+],
+"Yue Lin": [
+"Nhạc Lâm"
+],
+"Zang Ba": [
+"Tang Bá"
+],
+"Zang Hong": [
+"Tang Hồng"
+],
+"Zao Zhi": [
+"Tảo Chi"
+],
+"Ze Rong": [
+"Trách Dung"
+],
+"Zhang Ba": [
+"Trương Bá"
+],
+"Zhang Bu": [
+"Trương Bố"
+],
+"Zhang Chao": [
+"Trương Siêu"
+],
+"Zhang Cheng": [
+"Trương Thừa",
+"Trương Thịnh"
+],
+"Zhang Chunhua": [
+"Trương Xuân Hoa"
+],
+"Zhang Fei": [
+"Trương Phi"
+],
+"Zhang Fu": [
+"Trương Phú"
+],
+"Zhang Guang": [
+"Trương Quảng"
+],
+"Zhang He": [
+"Trương Cáp"
+],
+"Zhang Hong": [
+"Trương Hoành"
+],
+"Zhang Hu": [
+"Trương Hổ"
+],
+"Zhang Ji": [
+"Trương Cơ",
+"Trương Tế"
+],
+"Zhang Jian": [
+"Trương Kiền"
+],
+"Zhang Jin": [
+"Trương Tiến"
+],
+"Zhang Liao": [
+"Trương Liêu"
+],
+"Zhang Lu": [
+"Trương Lỗ"
+],
+"Zhang Meng": [
+"Trương Mãnh"
+],
+"Zhang Mi": [
+"Trương Di"
+],
+"Zhang Miao": [
+"Trương Mạc"
+],
+"Zhang Min": [
+"Trương Mân"
+],
+"Zhang Mu": [
+"Trương Mộ"
+],
+"Zhang Nan": [
+"Trương Nam"
+],
+"Zhang Quan": [
+"Trương Tuyền"
+],
+"Zhang Ren": [
+"Trương Nhiệm"
+],
+"Zhang Song": [
+"Trương Tùng"
+],
+"Zhang Wen": [
+"Trương Ôn"
+],
+"Zhang Xiu": [
+"Trương Tú"
+],
+"Zhang Ya": [
+"Trương Nhã"
+],
+"Zhang Yan": [
+"Trương Yên",
+"Trương Diễm"
+],
+"Zhang Yang": [
+"Trương Dương"
+],
+"Zhang Yi": [
+"Trương Dật",
+"Trương Dực",
+"Trương Duệ",
+"Trương Dịch"
+],
+"Zhang Yun": [
+"Trương Doãn"
+],
+"Zhang Zan": [
+"Trương Toản"
+],
+"Zhang Ze": [
+"Trương Tắc"
+],
+"Zhang Zhao": [
+"Trương Chiêu"
+],
+"Zhang Zhen": [
+"Trương Chấn"
+],
+"Zhang Zhi": [
+"Trương Chi"
+],
+"Zhang Zun": [
+"Trương Tuân"
+],
+"Zhao Ang": [
+"Triệu Ngang"
+],
+"Zhao Du": [
+"Triệu Độc"
+],
+"Zhao Guang": [
+"Triệu Quảng"
+],
+"Zhao Lei": [
+"Triệu Lũy"
+],
+"Zhao Qi": [
+"Triệu Kỳ"
+],
+"Zhao Qian": [
+"Triệu Khiêm"
+],
+"Zhao Rui": [
+"Triệu Duệ"
+],
+"Zhao Wei": [
+"Triệu Vĩ"
+],
+"Zhao Wen": [
+"Triệu Ôn"
+],
+"Zhao Yan": [
+"Triệu Nghiễm"
+],
+"Zhao Yi": [
+"Triệu Nhất"
+],
+"Zhao Yun": [
+"Triệu Vân"
+],
+"Zhen Xiang": [
+"Chân Tượng"
+],
+"Zheng Bao": [
+"Trịnh Bảo"
+],
+"Zheng Gan": [
+"Trịnh Cam"
+],
+"Zheng Mao": [
+"Trịnh Mậu"
+],
+"Zheng Mo": [
+"Trịnh Mặc"
+],
+"Zheng Sui": [
+"Trịnh Toại"
+],
+"Zheng Tai": [
+"Trịnh Thái"
+],
+"Zheng Xuan": [
+"Trịnh Huyền"
+],
+"Zheng Yan": [
+"Trịnh Viêm"
+],
+"Zhong Ji": [
+"Chủng Tập"
+],
+"Zhong Yao": [
+"Chung Do"
+],
+"Zhong Yong": [
+"Chung Ung"
+],
+"Zhongchang Tong": [
+"Trọng Trường Thống"
+],
+"Zhou He": [
+"Chu Hạ"
+],
+"Zhou Huan": [
+"Chu Hoán"
+],
+"Zhou Shao": [
+"Chu Thiệu"
+],
+"Zhou Tai": [
+"Chu Thái"
+],
+"Zhou Xin": [
+"Chu Hân"
+],
+"Zhou Yin": [
+"Chu Dận"
+],
+"Zhou Zhi": [
+"Chu Chi"
+],
+"Zhu En": [
+"Chu Ân"
+],
+"Zhu Fu": [
+"Chu Phù"
+],
+"Zhu Gui": [
+"Chúc Quy"
+],
+"Zhu Han": [
+"Chu Hán"
+],
+"Zhu Hao": [
+"Chu Hạo"
+],
+"Zhu Huan": [
+"Chu Hoàn"
+],
+"Zhu Ju": [
+"Chu Cư"
+],
+"Zhu Jun": [
+"Chu Tuấn"
+],
+"Zhu Ling": [
+"Chu Linh"
+],
+"Zhu Ran": [
+"Chu Nhiên"
+],
+"Zhu Yi": [
+"Chu Dị"
+],
+"Zhu Zhen": [
+"Chu Trinh"
+],
+"Zhu Zhi": [
+"Chu Chí"
+],
+"Zhuge Dan": [
+"Gia Cát Đản"
+],
+"Zhuge Jin": [
+"Gia Cát Cẩn"
+],
+"Zhuge Ke": [
+"Gia Cát Khác"
+],
+"Zhuge Liang": [
+"Gia Cát Lượng"
+],
+"Zhuge Qiao": [
+"Gia Cát Kiều"
+],
+"Zhuge Rong": [
+"Gia Cát Dung"
+],
+"Zhuge Xuan": [
+"Gia Cát Huyền"
+],
+"Zhuge Zhi": [
+"Gia Cát Trực"
+],
+"Zong Yu": [
+"Tông Dự"
+],
+"Zou Dan": [
+"Trâu Đan"
+],
+"Zou Lin": [
+"Trâu Lâm"
+],
+"Zuozi Hangba": [
+"Tả Tỳ Trượng Bát"
+],
+"Gongxu Yan": [
+"Công Tự Nhan"
+],
+"Gong Du": [
+"Cung Đô"
+],
+"Guan Hai": [
+"Quản Hợi"
+],
+"Guo Da": [
+"Quách Đại"
+],
+"Han Xian": [
+"Hàn Xiêm"
+],
+"He Man": [
+"Hà Mạn"
+],
+"He Yi": [
+"Hà Nghi"
+],
+"Huang Shao": [
+"Hoàng Thiệu"
+],
+"Liao Hua": [
+"Liêu Hóa"
+],
+"Liu Pi": [
+"Lưu Tịch"
+],
+"Pei Yuanshao": [
+"Bùi Nguyên Thiệu"
+],
+"Wang Du": [
+"Vương Độ"
+],
+"Wang Rao": [
+"Vương Nhiêu"
+],
+"Xu He": [
+"Từ Hòa"
+],
+"Zhang Kai": [
+"Trương Khải"
+],
+"Zhao Bo": [
+"Triệu Bá"
+],
+"Sima Gui": [
+"Tư Mã Côi"
+],
+"Sima Yan": [
+"Tư Mã Viêm",
+"Tư Mã Yến"
+],
+"Sima You": [
+"Tư Mã Du",
+"Tư Mã Hữu"
+],
+"Bai Jin": [
+"Bạch Kim"
+],
+"Bao Luan": [
+"Bảo Loan"
+],
+"Bao Xiangru": [
+"Bảo Tương Như"
+],
+"Bian Bing": [
+"Biện Bính"
+],
+"Bu Ci": [
+"Bốc Từ"
+],
+"Bu Jun": [
+"Bốc Quân"
+],
+"Cao Huan": [
+"Tào Hoán"
+],
+"Chai Chang": [
+"Sài Trường"
+],
+"Du Cha": [
+"Đỗ Sát"
+],
+"Fan Zhou": [
+"Phiếm Châu"
+],
+"Gongsun Hong": [
+"Công Tôn Hoành"
+],
+"Gu Zhen": [
+"Cốc Chẩn"
+],
+"He Lun": [
+"Hà Luân"
+],
+"Huang Xin": [
+"Hoàng Tín"
+],
+"Huangfu Shang": [
+"Hoàng Phủ Thương"
+],
+"Jia Mi": [
+"Giả Mật"
+],
+"Jia Mo": [
+"Giả Mặc"
+],
+"Jing Hong": [
+"Cảnh Hồng"
+],
+"Jin Yu": [
+"Cận Úc"
+],
+"Ju Ruo": [
+"Câu Nhược"
+],
+"Kang Ji": [
+"Khang Tiếp"
+],
+"Ku Song": [
+"Khổ Tủng"
+],
+"Gu Yanyan": [
+"Cổ Diễm Diễm"
+],
+"Hua Jinting": [
+"Hoa Kim Đình"
+],
+"Lu Lianshi": [
+"Lục Luyện Sư"
+],
+"Li Chang": [
+"Lý Xương"
+],
+"Li Han": [
+"Lý Hàm"
+],
+"Liang Shi": [
+"Lương Thế"
+],
+"Liu Shen": [
+"Lưu Thẩm"
+],
+"Lu Yun": [
+"Lục Doãn"
+],
+"Luo Luban": [
+"La Lỗ Ban"
+],
+"Pei Wei": [
+"Bùi Vĩ"
+],
+"Qi Sheng": [
+"Kỳ Thịnh"
+],
+"Qian Pu": [
+"Khiên Phác"
+],
+"Que Chang": [
+"Khuyết Sưởng"
+],
+"Ruan Shen": [
+"Nguyễn Thẩm"
+],
+"Shan Yu": [
+"Sơn Ngọc"
+],
+"Shen Chuan": [
+"Thân Xuyên"
+],
+"Shi Chao": [
+"Thạch Siêu"
+],
+"Shu Yu": [
+"Thư Ngu"
+],
+"Sima Ai": [
+"Tư Mã Nghệ"
+],
+"Sima Bing": [
+"Tư Mã Băng"
+],
+"Sima Chang": [
+"Tư Mã Sướng"
+],
+"Sima Chao": [
+"Tư Mã Siêu"
+],
+"Sima Chi": [
+"Tư Mã Sí"
+],
+"Sima Cui": [
+"Tư Mã Túy"
+],
+"Sima Dan": [
+"Tư Mã Đam"
+],
+"Sima Di": [
+"Tư Mã Địch"
+],
+"Sima Fan": [
+"Tư Mã Phạm"
+],
+"Sima Gan": [
+"Tư Mã Cán"
+],
+"Sima Hong": [
+"Tư Mã Hoằng"
+],
+"Sima Huang": [
+"Tư Mã Hoảng"
+],
+"Sima Hun": [
+"Tư Mã Hỗn"
+],
+"Sima Ji": [
+"Tư Mã Kỷ",
+"Tư Mã Tế"
+],
+"Sima Jian": [
+"Tư Mã Giám",
+"Tư Mã Giản"
+],
+"Sima Jiong": [
+"Tư Mã Quýnh"
+],
+"Sima Kuo": [
+"Tư Mã Khoác"
+],
+"Sima Liang": [
+"Tư Mã Lượng"
+],
+"Sima Lun": [
+"Tư Mã Luân"
+],
+"Sima Mao": [
+"Tư Mã Mậu"
+],
+"Sima Mo": [
+"Tư Mã Mô"
+],
+"Sima Mu": [
+"Tư Mã Mục"
+],
+"Sima Pi": [
+"Tư Mã Bì"
+],
+"Sima Pu": [
+"Tư Mã Phổ"
+],
+"Sima Qian": [
+"Tư Mã Kiền"
+],
+"Sima Rong": [
+"Tư Mã Dung"
+],
+"Sima Rui": [
+"Tư Mã Duệ",
+"Tư Mã Nhuy"
+],
+"Sima Shuo": [
+"Tư Mã Thạc"
+],
+"Sima Song": [
+"Tư Mã Tung"
+],
+"Sima Sui": [
+"Tư Mã Tùy"
+],
+"Sima Tai": [
+"Tư Mã Thái"
+],
+"Sima Wei": [
+"Tư Mã Vĩ",
+"Tư Mã Uy"
+],
+"Sima Xi": [
+"Tư Mã Hi"
+],
+"Sima Xia": [
+"Tư Mã Hiệp"
+],
+"Sima Xiao": [
+"Tư Mã Đặng"
+],
+"Sima Xin": [
+"Tư Mã Hâm"
+],
+"Sima Xu": [
+"Tư Mã Hủ"
+],
+"Sima Yang": [
+"Tư Mã Dạng"
+],
+"Sima Yao": [
+"Tư Mã Do"
+],
+"Sima Yin": [
+"Tư Mã Dĩnh"
+],
+"Sima Ying": [
+"Tư Mã Anh",
+"Tư Mã Dĩnh"
+],
+"Sima Yong": [
+"Tư Mã Ngung"
+],
+"Sima Yue": [
+"Tư Mã Việt"
+],
+"Sima Yun": [
+"Tư Mã Doãn"
+],
+"Sima Zan": [
+"Tư Mã Tán"
+],
+"Sima Zhi": [
+"Tư Mã Thực",
+"Tư Mã Trị"
+],
+"Sima Zong": [
+"Tư Mã Tông"
+],
+"Song Wei": [
+"Tống Vy"
+],
+"Song Zhou": [
+"Tống Trụ"
+],
+"Su Ting": [
+"Lật Đình"
+],
+"Sun Xiu": [
+"Tôn Tú"
+],
+"Tang Si": [
+"Đường Tự"
+],
+"Tang Wen": [
+"Đường Ôn"
+],
+"Tian Ben": [
+"Điền Bản"
+],
+"Wan Buyi": [
+"Vạn Bất Nghi"
+],
+"Xi Kan": [
+"Hý Khản"
+],
+"Xiang Shi": [
+"Tương Thị"
+],
+"Yang Zhuo": [
+"Dương Chước"
+],
+"Ying Xiang": [
+"Toánh Tượng"
+],
+"Zhang Hua": [
+"Trương Hoa"
+],
+"Zheng Dan": [
+"Chính Đạm"
+],
+"Zong Yi": [
+"Tông Nghĩa"
+],
+"Zuo Cen": [
+"Tả Sầm"
+],
+"Ma Shi": [
+"Mã Thị"
+],
+"Pang De": [
+"Bàng Đức"
+],
+"Dong Min": [
+"Đổng Mân"
+],
+"Jian Yong": [
+"Giản Ung"
+],
+"Dong Peishan": [
+"Đổng Bội Thiện"
+],
+"Hou Jinting": [
+"Hầu Kim Đình"
+],
+"Lü Ji": [
+"Lữ Cơ"
+],
+"Lu Zheng": [
+"Lục Chính"
+],
+"Hua Lanli": [
+"Hoa Lan Lệ"
+],
+"Ma Yunlu": [
+"Mã Vân Lục"
+],
+"Yijian Liting": [
+"Y Kiện Lệ Đình"
+],
+"Yuan Anyang": [
+"Viên An Dương"
+],
+"Zhang Xueer": [
+"Trương Tuyết Nhi"
+],
+"Zhu Beng": [
+"Chu Băng"
+],
+"Zou Yuan": [
+"Trâu Viên"
+],
+"Qu Gong": [
+"Cù Cung"
+],
+"Zhao Guoda": [
+"Triệu Quốc Đạt"
+],
+"Yan Xiang": [
+"Diêm Tượng",
+"Nghiêm Tượng"
+],
+"Zhang Xun": [
+"Trương Huân"
+],
+"Wu Anguo": [
+"Vũ An Quốc"
+],
+"Gao Ci": [
+"Cao Tứ"
+],
+"Buyeo Gusu": [
+"Phù Dư Cừu Thủ"
+],
+"Buyeo Goi": [
+"Phù Dư Cổ Nhĩ"
+],
+"Buyeo Usu": [
+"Phù Dư Ưu Thọ"
+],
+"Buyeo Jil": [
+"Phù Dư Chất"
+],
+"Buyeo Saban": [
+"Phù Dư Sa Bạn"
+],
+"Gil Seon": [
+"Cát Tuyên"
+],
+"Jin Gwa": [
+"Chân Quả"
+],
+"Jin Chung": [
+"Chân Trung"
+],
+"Jin Mul": [
+"Chân Vật"
+],
+"Jin Ga": [
+"Chân Khả"
+],
+"Hoe Hoe": [
+"Hồi Hội"
+],
+"Woo Du": [
+"Ưu Đậu"
+],
+"Go Su": [
+"Cao Thọ"
+],
+"Yu Gi": [
+"Duy Kỷ"
+],
+"Gon No": [
+"Côn Nô"
+],
+"Buyeo Giru": [
+"Phù Dư Kỷ Lâu"
+],
+"Buyeo Gaeru": [
+"Phù Dư Cái Lâu"
+],
+"Go Nammu": [
+"Cao Nam Vũ"
+],
+"Buyeo Chogo": [
+"Phù Dư Tiếu Cổ"
+],
+"Seok Beolhyu ": [
+"Tích Phạt Hưu "
+],
+"Go Munseong": [
+"Cao Văn Tinh"
+],
+"Hae Ganwigeo": [
+"Giải Giản Vị Cư"
+],
+"Kim Suro": [
+"Kim Thủ Lộ"
+],
+"Yeo Bulnae": [
+"Lê Bất Nại"
+],
+"Heo Hwangok": [
+"Hứa Hoàng Ngọc"
+],
+"Kim Geodeung": [
+"Kim Cư Đăng"
+],
+"Tam Hari": [
+"Đam Hạ Lý"
+],
+"Hae Mayeo": [
+"Giải Ma Dư"
+],
+"Woo Wigeo": [
+"Ngưu Vị Cư"
+],
+"Go Seongbang": [
+"Cao Thánh Bang"
+],
+"Go Ik": [
+"Cao Dực"
+],
+"Go Balgi": [
+"Cao Phát Kỳ"
+],
+"Go Yeonu": [
+"Cao Diên Ưu"
+],
+"Go Gyesu": [
+"Cao Kế Tu"
+],
+"Go Uwigeo": [
+"Cao Ưu Vị Cư"
+],
+"Go Bakwigeo": [
+"Cao Bác Vị Cư"
+],
+"Queen Woo": [
+"Vu Vương Hậu"
+],
+"An Ryu": [
+"Yến Lưu"
+],
+"Eul Paso": [
+"Ất Ba Tố"
+],
+"Jwa Garyeo": [
+"Tả Khả Lự"
+],
+"Eo Biryu": [
+"Ư Ti Lưu"
+],
+"Myeongrim Eosu": [
+"Minh Lâm Vu Thấu"
+],
+"Yu Yu": [
+"Nữu Do"
+],
+"Yu Okgu": [
+"Hữu Ốc Câu"
+],
+"Go Yeonbul": [
+"Cao Nhiên Phất"
+],
+"Hunyeo": [
+"Hậu Nữ"
+],
+"Deuk Rae": [
+"Đắc Lai"
+],
+"Seok Naehae": [
+"Tích Nại Giải"
+],
+"Lady Sulyeo": [
+"Thuật Lễ Phu Nhân"
+],
+"Seok Jobun": [
+"Tích Trợ Bí"
+],
+"Seok Cheomhae": [
+"Tích Triêm Giải"
+],
+"Seok Naeeum": [
+"Tích Nại Âm"
+],
+"Seok Uro": [
+"Tích Vu Lão"
+],
+"Seok Aihyeo": [
+"Tích A Nhĩ Hề"
+],
+"Seok Lady": [
+"Tích Phu Nhân"
+],
+"Kim Gudo": [
+"Kim Cừu Đạo"
+],
+"Kim Michu": [
+"Kim Vị Trâu"
+],
+"Kim Malgu": [
+"Kim Mạt Cừu"
+],
+"Mul Gyeja": [
+"Vật Kê Tử"
+],
+"Gu Suhyeo": [
+"Cừu Tu Hề"
+],
+"Chung Hwon": [
+"Trung Huyên"
+],
+"Yeon Jin": [
+"Liên Thìn"
+],
+"Heung Seon": [
+"Hưng Thiện"
+],
+"Seol Bu": [
+"Tiết Phù"
+],
+"Seol Ji": [
+"Tiết Chi"
+],
+"Guk Ryang": [
+"Quốc Lương"
+],
+"Sul Myeong": [
+"Thuật Danh"
+],
+"Hwon Gyeon": [
+"Huyên Kiên"
+],
+"Yun Jong": [
+"Doãn Tông"
+],
+"Gang Hwon": [
+"Khang Huyên"
+],
+"Seok Goljeong": [
+"Tích Cốt Chính"
+],
+"Seok Imae": [
+"Tích Y Mãi"
+],
+"Go Baekgo": [
+"Cao Bá Cố"
+],
+"Woo So": [
+"Vu Chiếu"
+],
+"Fei Zhan": [
+"Phí Sạn"
+],
+"Nangong Xinyu": [
+"Nam Cung Hân Ngữ"
+],
+"Fei Yang": [
+"Phí Dương"
+],
+"Nangong Zixiao": [
+"Nam Cung Tử Hiếu"
+],
+"Fei Yuelan": [
+"Phí Duyệt Lan"
+],
+"Fei Xin": [
+"Phí Hân"
+],
+"Zhang Wu": [
+"Trương Vũ"
+],
+"Chen Sun": [
+"Trần Tôn"
+],
+"Chen Fu": [
+"Trần Phúc"
+],
+"Deng Kai": [
+"Đặng Khải"
+],
+"Peng Shi": [
+"Bành Thức"
+],
+"Ma Qin": [
+"Mã Tần"
+],
+"Lu He": [
+"Lộ Hợp"
+],
+"Luo Li": [
+"La Lệ"
+],
+"Sui Chun": [
+"Tùy Xuân"
+],
+"Liao Shi": [
+"Liêu Thức"
+],
+"Shi Fen": [
+"Sĩ Phân"
+],
+"Shi Caiwei": [
+"Sĩ Thái Vi"
+],
+"Shi Gan": [
+"Sĩ Cán"
+],
+"Shi Song": [
+"Sĩ Tụng"
+],
+"Shi Han": [
+"Sĩ Hạm"
+],
+"Shi Lihua": [
+"Sĩ Lệ Hoa"
+],
+"Zhou Jing": [
+"Chu Kinh"
+],
+"Dan Meng": [
+"Đam Manh"
+],
+"Fan Xin": [
+"Phiên Hâm"
+],
+"Fan Miao": [
+"Phiên Miêu"
+],
+"Zhang Ni": [
+"Trương Nghi"
+],
+"Meng Guang": [
+"Mạnh Quang"
+],
+"Fei Guan": [
+"Phí Quán"
+],
+"Liu Chan": [
+"Lưu Xiển"
+],
+"Liu Ting": [
+"Lưu Đình"
+],
+"Wang Mou": [
+"Vương Mưu"
+],
+"Liu Gui": [
+"Lưu Hội"
+],
+"Fei Shi": [
+"Phí Thi"
+],
+"Fei Yi": [
+"Phí Y"
+],
+"Zheng Du": [
+"Trịnh Độ"
+],
+"Linghu Na": [
+"Lệnh Hồ Na"
+],
+"Zhao Yuanjiang": [
+"Triệu Viện Khương"
+],
+"Zhao Shurou": [
+"Triệu Thư Nhu"
+],
+"Zhao Lingjing": [
+"Triệu Linh Tĩnh"
+],
+"Sheng Dao": [
+"Thịnh Đạo"
+],
+"Shen Dan": [
+"Thân Đam"
+],
+"Shen Yi": [
+"Thân Nghi"
+],
+"Li Yi": [
+"Lý Dị"
+],
+"Pang Le": [
+"Bàng Nhạc"
+],
+"Leng Bao": [
+"Lãnh Bào"
+],
+"Ma Han": [
+"Mã Hán"
+],
+"Li Si": [
+"Lý Tư"
+],
+"Zhang Su": [
+"Trương Túc"
+],
+"Zhou Qun": [
+"Chu Quần"
+],
+"Zhang Yu": [
+"Trương Dụ"
+],
+"Ma Xun": [
+"Mã Huân"
+],
+"Ma Zhong": [
+"Mã Trung"
+],
+"Jia Mei": [
+"Giả Mỹ"
+],
+"Li Quan": [
+"Lý Quyền"
+],
+"Wang Xian": [
+"Vương Hàm"
+],
+"Cuan Xi": [
+"Thoán Tập"
+],
+"Wang Shang": [
+"Vương Thương"
+],
+"Jing Yi": [
+"Cảnh Nghị"
+],
+"Wang Lian": [
+"Vương Liên"
+],
+"Wu Chen": [
+"Ngô Lâm"
+],
+"Ru Xun": [
+"Nhụ Huân"
+],
+"Wu Mai": [
+"Ngô Mai"
+],
+"Wu Xiang": [
+"Ngô Hương"
+],
+"Wu Xi": [
+"Ngô Tịch",
+"Ngũ Tập"
+],
+"Huan Ye": [
+"Hoàn Diệp"
+],
+"Liao Li": [
+"Liêu Lập"
+],
+"Xu Yuanxian": [
+"Từ Nguyên Hiền"
+],
+"Wen Gong": [
+"Văn Cung"
+],
+"Xu Ci": [
+"Hứa Từ"
+],
+"Hu Qian": [
+"Hồ Tiềm"
+],
+"Zhuo Xiangyun": [
+"Trác Tương Vân"
+],
+"Lai Feng": [
+"Lại Phượng"
+],
+"Lai Zu": [
+"Lại Thốc"
+],
+"Lai Gong": [
+"Lại Hoành",
+"Lại Cung"
+],
+"Yuan Hui": [
+"Viên Huy"
+],
+"Yuan Ba": [
+"Viên Bá"
+],
+"Yuan Min": [
+"Viên Mẫn"
+],
+"Yang Yong": [
+"Dương Ngung"
+],
+"Fu Qun": [
+"Phó Quần"
+],
+"Hao Pu": [
+"Hách Phổ"
+],
+"Shentu Xiang": [
+"Thân Đồ Hương"
+],
+"Zhang Meimei": [
+"Trương Mỹ Mai"
+],
+"Zhang Lili": [
+"Trương Lệ Lị"
+],
+"Zhang Luoluo": [
+"Trương La La"
+],
+"Ou Jing": [
+"Khu Cảnh"
+],
+"Mou Juzi": [
+"Mưu Tử"
+],
+"Yi Liao": [
+"Di Liêu"
+],
+"Qian Bo": [
+"Tiền Ba",
+"Tiền Bác"
+],
+"Sun Jing": [
+"Tôn Tĩnh"
+],
+"Wu Huai": [
+"Ngô Hoài"
+],
+"Wu Ju": [
+"Ngô Cự"
+],
+"Zhang Xian": [
+"Trương Tiện"
+],
+"Liu Pan": [
+"Lưu Bàn"
+],
+"Chen Wen": [
+"Trần Ôn"
+],
+"Gongsun Fan": [
+"Công Tôn Phạm"
+],
+"Gao Lan": [
+"Cao Lãm"
+],
+"Qu Yi": [
+"Khúc Nghĩa"
+],
+"Wu Xian": [
+"Ngô Hiện"
+],
+"Yan Yan": [
+"Nghiêm Nhan"
+],
+"Wu Gan": [
+"Ngô Càn"
+],
+"Zhang Heng": [
+"Trương Hoành"
+],
+"Hou Xuan": [
+"Hầu Tuyển"
+],
+"Yang Qiu": [
+"Dưỡng Thu"
+],
+"Cheng Yin": [
+"Trình Ngân"
+],
+"Zhang Wei": [
+"Trương Vệ"
+],
+"Wu Kuang": [
+"Ngô Khuông"
+],
+"Dong Fu": [
+"Đổng Phục"
+],
+"Hu Zhen": [
+"Hồ Chẩn"
+],
+"Huche 'Er": [
+"Hồ Xa Nhi"
+],
+"Wang Fang": [
+"Vương Phương"
+],
+"Shen Mi": [
+"Thẩm Di"
+],
+"Lou Fa": [
+"Lâu Phát"
+],
+"Yang Ang": [
+"Dương Ngang"
+],
+"Pang Xi": [
+"Bàng Hy"
+],
+"Lei Bo": [
+"Lôi Bạc"
+],
+"Yuan Yin": [
+"Viên Dận"
+],
+"Wen Ping": [
+"Văn Sính"
+],
+"Huang Chengyan": [
+"Hoàng Thừa Ngạn"
+],
+"Cai Yan": [
+"Thái Diễm"
+],
+"Cai Zan": [
+"Thái Toản"
+],
+"Chen Ying": [
+"Trần Ứng"
+],
+"Sun Guan": [
+"Tôn Quán"
+],
+"Zhao Fan": [
+"Triệu Phạm"
+],
+"Zong Cheng": [
+"Tông Thừa"
+],
+"Cai Dan": [
+"Thái Đam"
+],
+"Cai Yun": [
+"Thái Uẩn"
+],
+"Yuan Teng": [
+"Viên Đằng"
+],
+"Yuan Ning": [
+"Viên Ninh"
+],
+"Cao Anmin": [
+"Tào An Dân"
+],
+"Cao Qinghe": [
+"Tào Thanh Hà"
+],
+"Xiahou Mao": [
+"Hạ Hầu Mậu"
+],
+"Xiahou Heng": [
+"Hạ Hầu Hành"
+],
+"Xi Zhicai": [
+"Hí Chí Tài"
+],
+"Wang Sheng": [
+"Vương Sinh"
+],
+"Tong Zhi": [
+"Đồng Chi"
+],
+"Liu Pei": [
+"Lưu Bội"
+],
+"Liu Bai": [
+"Lưu Bại"
+],
+"Cai Pingwan": [
+"Thái Bình Uyển"
+],
+"Cai Jinshu": [
+"Thái Kim Thư"
+],
+"Xun Chen": [
+"Tuân Thầm"
+],
+"Xun Fan": [
+"Tuân Phạm"
+],
+"Xun Zili": [
+"Tuân Tí Lễ"
+],
+"Xun Fang": [
+"Tuân Phòng"
+],
+"Gongsun Yu": [
+"Công Tôn Vũ"
+],
+"Gongsun You": [
+"Công Tôn Dậu"
+],
+"Huang Ang": [
+"Hoàng Ngang"
+],
+"Ma Ai": [
+"Mã Ngải"
+],
+"Song Xian": [
+"Tống Hiến"
+],
+"Wei Xu": [
+"Ngụy Tục"
+],
+"Bao Sanniang": [
+"Bảo Tam Nương"
+],
+"Guan Suo": [
+"Quan Sách"
+],
+"Chen Dao": [
+"Trần Đáo"
+],
+"Zhong Hui": [
+"Chung Hội"
+],
+"Pan Feng": [
+"Phan Phượng"
+],
+"Budugen": [
+"Bộ Độ Căn"
+],
+"Chenglugui": [
+"Thành Luật Quy"
+],
+"Fulohan": [
+"Phù La Hàn"
+],
+"Kebineng": [
+"Kha Tỷ Năng"
+],
+"Kuitou": [
+"Khôi Đầu"
+],
+"Mohuba": [
+"Mạc Hộ Bạt"
+],
+"Qianman": [
+"Khiên Mạn"
+],
+"Suli": [
+"Tố Lợi"
+],
+"Tufa Pigu": [
+"Ngốc Phát Thất Cô"
+],
+"Tuoba Jiefan": [
+"Thác Bạt Cật Phần"
+],
+"Mike": [
+"Mại Khách"
+],
+"Jueji": [
+"Quyết Cơ"
+],
+"Dou Mao": [
+"Đậu Mậu"
+],
+"Agui": [
+"A Quý"
+],
+"Yang Wanwan": [
+"Dương Uyển Uyển"
+],
+"Qiang Duan": [
+"Khương Đoan"
+],
+"Yang Qianwan": [
+"Dương Thiên Vạn"
+],
+"Yu Ji": [
+"Vu Cát"
+],
+"Zuo Ci": [
+"Tả Từ"
+],
+"Zhang Lin": [
+"Trương Lâm"
+],
+"Ma Chun": [
+"Mã Xuân"
+],
+"Ma Ya": [
+"Mã Nhã"
+],
+"Zhang Jiu": [
+"Trương Tựu"
+],
+"Yang Fu": [
+"Dương Phụ"
+],
+"Jiang Xu": [
+"Khương Tự"
+],
+"Wei Qing": [
+"Vi Thanh"
+],
+"Wei Duan": [
+"Vi Đoan"
+],
+"He Luan": [
+"Hòa Loan"
+],
+"Pang Yu": [
+"Bàng Dục"
+],
+"Zhao E": [
+"Triệu Nga"
+],
+"Ge Jing": [
+"Cát Tĩnh"
+],
+"Huang Xun": [
+"Hoàng Huân"
+],
+"Huang Hua": [
+"Hoàng Hoa"
+],
+"Huang Chun": [
+"Hoàng Xuân"
+],
+"Huang Min": [
+"Hoàng Mẫn"
+],
+"Yin Feng": [
+"Doãn Phụng"
+],
+"Qu Yan": [
+"Cúc Diễn"
+],
+"Xin Pi": [
+"Tân Bì"
+],
+"Yan Jun": [
+"Nghiêm Tuấn"
+],
+"Jiang Shi": [
+"Tưởng Thạch"
+],
+"Tian Le": [
+"Điền Nhạc"
+],
+"Kong Gui": [
+"Khổng Quế"
+],
+"Ke Wu": [
+"Kha Ngô"
+],
+"Liang Shuang": [
+"Lương Song"
+],
+"Chen Duan": [
+"Trần Đoan"
+],
+"Qin Song": [
+"Tần Tùng"
+],
+"Syiyan": [
+"Thỉ Yến"
+],
+"Teng Dan": [
+"Đằng Đam"
+],
+"Teng Zhou": [
+"Đằng Trụ"
+],
+"Yalu": [
+"Nga Lệ"
+],
+"Yu Mi": [
+"Vu Vi"
+],
+"Zhang Ying": [
+"Trương Anh"
+],
+"Fan Neng": [
+"Phiền Năng"
+],
+"Sun Ben": [
+"Tôn Bí"
+],
+"Sun Fu": [
+"Tôn Phụ"
+],
+"Sun Hao": [
+"Tôn Hạo"
+],
+"Sun Lang": [
+"Tôn Lãng"
+],
+"Sun Kuang": [
+"Tôn Khuông"
+],
+"Zu Mao": [
+"Tổ Mậu"
+],
+"Sun Qiang": [
+"Tôn Khương"
+],
+"Zhou Cang": [
+"Chu Thương"
+],
+"Liu Du": [
+"Lưu Độ"
+],
+"Han Xuan": [
+"Hàn Huyền"
+],
+"Chen Han": [
+"Trần Hàn"
+],
+"Chen Qiu": [
+"Trần Cầu"
+],
+"Chen Qiao": [
+"Trần Kiều"
+],
+"Si Cong": [
+"Tư Tòng"
+],
+"Han Yan": [
+"Hàn Yến"
+],
+"Yuan Zhong": [
+"Viên Trung"
+],
+"Lu Ming": [
+"Lục Minh"
+],
+"Gu Hui": [
+"Cố Huy"
+],
+"Gu Shao": [
+"Cố Thiệu"
+],
+"Hui Qu": [
+"Huệ Cù"
+],
+"Zhou Ying": [
+"Chu Anh"
+],
+"Huang Kui": [
+"Hoàng Khuê"
+],
+"Lu Fei": [
+"Lục Phí"
+],
+"Lu Dang": [
+"Lục Đương"
+],
+"Lu Bing": [
+"Lục Băng"
+],
+"Zhao Yu": [
+"Triệu Dục"
+],
+"Yu Zi": [
+"Vu Tư"
+],
+"Gan Mei": [
+"Cam Phu Nhân"
+],
+"Ying Lun": [
+"Ứng Luân"
+],
+"Zuo Chengzu": [
+"Tả Thừa Tổ"
+],
+"Wang Zifu": [
+"Vương Tử Phục"
+],
+"Xiao Jian": [
+"Tiêu Kiến"
+],
+"Chen Jiao": [
+"Trần Kiểu"
+],
+"Chen Cong": [
+"Trần Tông"
+],
+"Wei Zi": [
+"Vệ Tư"
+],
+"Bi Chen": [
+"Tất Thầm"
+],
+"Xu Si": [
+"Hứa Dĩ"
+],
+"Wang Kai": [
+"Vương Khải"
+],
+"Fang Yue": [
+"Phương Duyệt"
+],
+"Mu Shun": [
+"Mục Thuận"
+],
+"Miao Shang": [
+"Mâu Thượng"
+],
+"Qian Zhao": [
+"Khiên Chiêu"
+],
+"Wang Men": [
+"Vương Môn"
+],
+"Fan Fang": [
+"Phạm Phương"
+],
+"Shan Jing": [
+"Đan Kinh"
+],
+"Xiahou Lan": [
+"Hạ Hầu Lan"
+],
+"Gongsun Baoyue": [
+"Công Tôn Bảo Nguyệt"
+],
+"Gongsun Mo": [
+"Công Tôn Mạc"
+],
+"Zhang Chang": [
+"Trương Trường"
+],
+"Gongsun Ya": [
+"Công Tôn Nhã"
+],
+"Fan Xian": [
+"Phạm Tiên"
+],
+"Hu Cai": [
+"Hồ Tài"
+],
+"Shi Ren": [
+"Sĩ Nhân"
+],
+"He Kui": [
+"Hà Quỳ"
+],
+"Guo Gong": [
+"Quách Cống"
+],
+"Shu Shao": [
+"Thư Thiệu"
+],
+"Ying Rong": [
+"Dĩnh Dung",
+"Anh Dung"
+],
+"Yu She": [
+"Du Thiệp"
+],
+"Xun Zheng": [
+"Tuân Chính"
+],
+"Li Feng": [
+"Lý Phong"
+],
+"Bing Zhi": [
+"Bỉnh Chỉ"
+],
+"Zhou Shang": [
+"Chu Thượng"
+],
+"Li Qian": [
+"Lý Càn"
+],
+"Wen Ji": [
+"Văn Tắc"
+],
+"Wen Qin": [
+"Văn Khâm"
+],
+"Zhao Cen": [
+"Triệu Sầm"
+],
+"Yang Ding": [
+"Dương Định"
+],
+"Wei Qian": [
+"Ngụy Khiêm"
+],
+"Zhou Che": [
+"Chu Xa"
+],
+"Rong Fang": [
+"Vinh Phương"
+],
+"Wu Fen": [
+"Ngô Phấn"
+],
+"Wu Qi": [
+"Ngô Kỳ"
+],
+"Xu Zhen": [
+"Từ Chân"
+],
+"Sun Shi": [
+"Tôn Thị"
+],
+"Xu Kun": [
+"Từ Côn"
+],
+"Xu Xiu": [
+"Từ Tú"
+],
+"Rui Zhi": [
+"Nhuế Chỉ"
+],
+"Rui Liang": [
+"Nhuế Lương"
+],
+"Liu Ai": [
+"Lưu Ái"
+],
+"Liu Jin": [
+"Lưu Kim"
+],
+"Liu Wei": [
+"Lưu Uy"
+],
+"Ke Ren": [
+"Kha Nhân"
+],
+"Tong Yin": [
+"Đồng Ấn"
+],
+"Tong Jie": [
+"Đồng Khiết"
+],
+"Tong You": [
+"Đồng Du"
+],
+"Tong Yang": [
+"Đồng Dương"
+],
+"Zhou Shan": [
+"Chu Thiện"
+],
+"Jia Hua": [
+"Giả Hoa"
+],
+"Liu Dun": [
+"Lưu Đôn"
+],
+"Zhongli Xu": [
+"Chung Ly Tự"
+],
+"Chunyu Dan": [
+"Thuần Vu Đan"
+],
+"Teng Ling": [
+"Đằng Linh"
+],
+"Hua Ji": [
+"Hoa Tập"
+],
+"Bing Yuan": [
+"Bỉnh Nguyên"
+],
+"Jiang Gan": [
+"Tưởng Cán"
+],
+"Zheng Hun": [
+"Trịnh Hồn"
+],
+"Cang Ci": [
+"Thương Từ"
+],
+"Xianyu Dan": [
+"Tiên Vu Đan"
+],
+"Shang Sheng": [
+"Thương Thăng"
+],
+"Zhang Luo": [
+"Trương La"
+],
+"He Xiong": [
+"Hà Hùng"
+],
+"Zhan Qiang": [
+"Chiêm Cường"
+],
+"Dai Liang": [
+"Đái Lương"
+],
+"Liu Jue": [
+"Lưu Giác"
+],
+"Wu De": [
+"Ngô Đức"
+],
+"Xu Dan": [
+"Hứa Đam"
+],
+"Bao Tao": [
+"Bảo Thao"
+],
+"Bao Zhong": [
+"Bảo Trung"
+],
+"Zong Bao": [
+"Tông Bảo"
+],
+"Lü You": [
+"Lữ Do"
+],
+"Wu Dun": [
+"Ngô Đôn"
+],
+"Zhu Min": [
+"Chu Mẫn"
+],
+"Zhu Lian": [
+"Chu Liêm"
+],
+"Zhou Shu": [
+"Chu Thuật"
+],
+"Huangfu Jianshou": [
+"Hoàng Phủ Kiên Thọ"
+],
+"Lu Xu": [
+"Lô Tự"
+],
+"Gu Li": [
+"Cốc Lợi"
+],
+"Song Qian": [
+"Tống Khiêm"
+],
+"Puyang Yi": [
+"Bộc Dương Dật"
+],
+"Chunyu Shi": [
+"Thuần Vu Thức"
+],
+"Zheng Fei": [
+"Trịnh Phỉ"
+],
+"Zhang Duo": [
+"Trương Đa"
+],
+"Xu Qian": [
+"Hứa Càn"
+],
+"Chen Ce": [
+"Trần Sách"
+],
+"Zhao Da": [
+"Triệu Đạt"
+],
+"Zuo Xian": [
+"Tả Hàm"
+],
+"Ni Xiaode": [
+"Nghê Hiếu Đức"
+],
+"Ouyang Su": [
+"Âu Dương Tô"
+],
+"Ni Kan": [
+"Nghê Hám"
+],
+"Ni Lu": [
+"Nghê Lộc"
+],
+"Wan Bing": [
+"Vạn Bỉnh"
+],
+"Chen Bao": [
+"Trần Bảo"
+],
+"Kuang Gan": [
+"Khoáng Cam"
+],
+"Sheng Kuang": [
+"Thịnh Khuông"
+],
+"Sheng Mai": [
+"Thịnh Mạch"
+],
+"Zhou Gu": [
+"Chu Cốc"
+],
+"Dai Yuan": [
+"Đái Viên"
+],
+"Bian Hong": [
+"Biên Hồng"
+],
+"Gui Lan": [
+"Quy Lãm"
+],
+"Xu Sheng": [
+"Từ Thịnh"
+],
+"Xie Jiong": [
+"Tạ Quýnh"
+],
+"Xie Zhen": [
+"Tạ Trinh"
+],
+"Xie Mi": [
+"Tạ Mật"
+],
+"Xie Cheng": [
+"Tạ Thừa"
+],
+"Zhuang Zhen": [
+"Trang Trân"
+],
+"Yan Xia": [
+"Nghiêm Hạ"
+],
+"Yan Lan": [
+"Nghiêm Lan"
+],
+"Huang Luo": [
+"Hoàng La"
+],
+"Chen Mu": [
+"Trần Mục"
+],
+"Peng Hu": [
+"Bành Hổ"
+],
+"Zhu Shulian": [
+"Chu Thúc Liêm"
+],
+"Wan Yan": [
+"Vạn Diễn"
+],
+"Wu Mian": [
+"Ngô Miễn"
+],
+"Hua Dang": [
+"Hoa Đương"
+],
+"Puyang Lian": [
+"Bộc Dương Liên"
+],
+"Zhuge Guo": [
+"Gia Cát Quả"
+],
+"Zhuge Pian": [
+"Gia Cát Biền"
+],
+"Zhuge Jun": [
+"Gia Cát Quân"
+],
+"Zhuge Fu": [
+"Gia Cát Phục"
+],
+"Zhuge Luo": [
+"Gia Cát Lạc"
+],
+"Zhuge Gan": [
+"Gia Cát Cam"
+],
+"Zhuge Bin": [
+"Gia Cát Bân"
+],
+"Zhuge Qiong": [
+"Gia Cát Quỳnh"
+],
+"Zhuge Ji": [
+"Gia Cát Kế"
+],
+"Zhuge Xu": [
+"Gia Cát Tự"
+],
+"Kuai Qi": [
+"Khoái Kỳ"
+],
+"Pang Degong": [
+"Bàng Đức Công"
+],
+"Sima Hui": [
+"Tư Mã Huy"
+],
+"Pang Shanmin": [
+"Bàng Sơn Dân"
+],
+"Zhuge Gui": [
+"Gia Cát Khuê"
+],
+"Zhuge Suo": [
+"Gia Cát Sách"
+],
+"Zhuge Chao": [
+"Gia Cát Triều"
+],
+"Zhuge Men": [
+"Gia Cát Môn"
+],
+"Pan Shun": [
+"Phan Thuận"
+],
+"Pan Man": [
+"Phan Mạn"
+],
+"Pan Juan": [
+"Phan Quyên"
+],
+"Pan Ke": [
+"Phan Khả"
+],
+"Lü He": [
+"Lữ Hợp"
+],
+"Wu Wu": [
+"Ngô Ngũ"
+],
+"Ding Fan": [
+"Đinh Phiên"
+],
+"Zu Shan": [
+"Tổ Sơn"
+],
+"Jin Qi": [
+"Kim Kỳ"
+],
+"Qu Chuntao": [
+"Cúc Xuân Đào"
+],
+"You Mi": [
+"Vưu Ti"
+],
+"You Yu": [
+"Vưu Ngọc"
+],
+"Wang Jin": [
+"Vương Kim"
+],
+"Chen Pu": [
+"Trần Bộc"
+],
+"Wang Hai": [
+"Vương Hải"
+],
+"Peng Cai": [
+"Bành Tài"
+],
+"Wu Dang": [
+"Ngô Đãng"
+],
+"Ouhou Cai": [
+"Âu Hầu Thái"
+],
+"Zu Mo": [
+"Tổ Mạt"
+],
+"Zu Si": [
+"Tổ Tự"
+],
+"Zu Ting": [
+"Tổ Đình"
+],
+"Zu Cui": [
+"Tổ Thúy"
+],
+"Zu Hong": [
+"Tổ Hồng"
+],
+"Yuan Yu": [
+"Uyển Ngự"
+],
+"Hong Jin": [
+"Hồng Tiến"
+],
+"Zou Ta": [
+"Trâu Tha"
+],
+"Qian Tong": [
+"Tiền Đồng"
+],
+"Jiao Yi": [
+"Tiêu Dĩ"
+],
+"Dang Lianhua": [
+"Đảng Liên Hoa"
+],
+"Lei Ding": [
+"Lôi Định"
+],
+"Yang Kui": [
+"Dương Quỳ"
+],
+"Xin Fangyue": [
+"Tân Phương Nguyệt"
+],
+"Xi Jiao": [
+"Hề Hiểu"
+],
+"Zuo Yu": [
+"Tả Vũ"
+],
+"Zao Zhan": [
+"Tảo Trạm"
+],
+"Cheng Fu": [
+"Trình Phủ"
+],
+"Su Dai": [
+"Tô Đại"
+],
+"Bei Jia": [
+"Bối Gia"
+],
+"Bei Yu": [
+"Bối Vũ"
+],
+"Linghu Qian": [
+"Lệnh Hồ Thiến"
+],
+"Bei Chong": [
+"Bối Xung"
+],
+"Su Ping": [
+"Tô Bình"
+],
+"Su Kelan": [
+"Tô Khả Lam"
+],
+"Heng Ruiling": [
+"Hành Duệ Linh"
+],
+"Bian Rou": [
+"Biên Nhu"
+],
+"Bian Baozhai": [
+"Biên Bảo Thoa"
+],
+"Lü Qian": [
+"Lữ Kiền"
+],
+"Yang Jun": [
+"Dương Tuấn"
+],
+"Huan Shao": [
+"Hoàn Thiệu"
+],
+"Xu Xi": [
+"Từ Hấp"
+],
+"Jiong Mu": [
+"Quý Mẫu"
+],
+"Du Song": [
+"Đỗ Tùng"
+],
+"Zhang Shuo": [
+"Trương Thạc"
+],
+"Chen Sheng": [
+"Trần Sinh"
+],
+"Li Gui": [
+"Lý Khuê"
+],
+"Cai Hui": [
+"Thái Huệ"
+],
+"Fan Yufeng": [
+"Phiền Ngọc Phượng"
+],
+"Fu Xun": [
+"Phó Tốn"
+],
+"Han Song": [
+"Hàn Tung"
+],
+"Cai Huizhen": [
+"Thái Huệ Trân"
+],
+"Liu Xiu": [
+"Lưu Tu"
+],
+"Liu Xian": [
+"Lưu Tiên",
+"Lưu Hiền"
+],
+"Deng Yi": [
+"Đặng Hy"
+],
+"Huo Du": [
+"Hoắc Đốc"
+],
+"Wang Wei": [
+"Vương Uy"
+],
+"Deng Ji": [
+"Đặng Cơ"
+],
+"Song Zhong": [
+"Tống Trung"
+],
+"Qimu Kai": [
+"Kỳ Mẫu Khai"
+],
+"Zhang Chi": [
+"Trương Xích"
+],
+"Shen Cheng": [
+"Thẩm Thành"
+],
+"Lü Bing": [
+"Lữ Tịnh"
+],
+"Li Tiao": [
+"Lý Điều"
+],
+"Bian Xi": [
+"Biện Hỷ"
+],
+"Kou Xiaolan": [
+"Khấu Hiểu Liên"
+],
+"Zhu Liu": [
+"Chu Lưu"
+],
+"She Yuan": [
+"Xạ Viên"
+],
+"She Jian": [
+"Xạ Kiên"
+],
+"Huangfu Qi": [
+"Hoàng Phủ Tề"
+],
+"Yu Bao": [
+"Ngu Báo"
+],
+"Wen Ying": [
+"Văn Dĩnh"
+],
+"He Xia": [
+"Hòa Hiệp"
+],
+"Shi En": [
+"Sử Ân"
+],
+"Shi Qi": [
+"Sử Tề"
+],
+"Shi Changchang": [
+"Sử Sướng Sướng"
+],
+"Liu Xi": [
+"Lưu Hi"
+],
+"Zhang Xiang": [
+"Trương Tường"
+],
+"Deng Zixiao": [
+"Đặng Tử Hiếu"
+],
+"Niu Wei": [
+"Ngưu Ngụy Quận"
+],
+"Niu Dan": [
+"Ngưu Đản"
+],
+"Hu Man": [
+"Hỗ Mạn"
+],
+"Hu Yu": [
+"Hỗ Dự"
+],
+"Deng Xian": [
+"Đặng Hiền"
+],
+"Zheng Tiansheng": [
+"Trịnh Thiên Sinh"
+],
+"Deng Xi": [
+"Đặng Hy"
+],
+"Yin Mo": [
+"Doãn Mặc"
+],
+"Chen Shi": [
+"Trần Thức"
+],
+"He Zong": [
+"Hà Tông"
+],
+"Liu Hu": [
+"Lưu Hổ"
+],
+"Han Xi": [
+"Hàn Hi"
+],
+"Liu Rui": [
+"Lưu Duệ"
+],
+"Yi Ji": [
+"Y Tịch"
+],
+"Zhuo Ying": [
+"Trác Ưng"
+],
+"Wang Qian": [
+"Vương Khiên"
+],
+"Song Shurou": [
+"Tống Thư Nhu"
+],
+"Zhang Jing": [
+"Trương Tĩnh"
+],
+"Huan Jie": [
+"Hoàn Giai"
+],
+"Zhang Zhongjing": [
+"Trương Trọng Cảnh"
+],
+"Xing Daorong": [
+"Hình Đạo Vinh"
+],
+"Gong Zhi": [
+"Củng Chí"
+],
+"Yang Ling": [
+"Dương Lăng"
+],
+"Du Kui": [
+"Đỗ Quỳ"
+],
+"Zhang Cun": [
+"Trương Tồn"
+],
+"Zi Luan": [
+"Tử Loan"
+]
+}
