@@ -1,0 +1,292 @@
+{
+  "format": "tw3k-playsets",
+  "version": 2,
+  "game": "threekingdoms",
+  "playsets": [
+    {
+      "name": "Chiến Quốc 307 TCN (307 BC)",
+      "mods": [
+        {
+          "pack": "rtz307bc_vi.pack",
+          "workshop": "3853956389",
+          "title": "Chiến Quốc 307 TCN (纵横捭阖) - Việt hóa"
+        },
+        {
+          "pack": "nhoquyen_viethoa.pack",
+          "workshop": "2443361017",
+          "title": "NQ: Việt Hóa - Vietnamese Translate Pack - Made by Nhỏ Quyên - ver 5.1.0 (Full 1.7.2)"
+        },
+        {
+          "pack": "!rtz_era_307bc.pack",
+          "workshop": "3850414119",
+          "title": "Warring States 307 BC · 战国 纵横捭阖"
+        }
+      ]
+    },
+    {
+      "name": "Era 384 4.0, large map",
+      "mods": [
+        {
+          "pack": "rtz384_40_vi.pack",
+          "workshop": "3856348462",
+          "title": "Era 384 4.0 Bản đồ lớn (淝水之后) - Việt hóa"
+        },
+        {
+          "pack": "!!rtz_era_384_40.pack",
+          "workshop": "3852748937",
+          "title": "淝水之后 4.0 大地图版 | 384 · The Shattered North 4.0 (Large Map)"
+        },
+        {
+          "pack": "nhoquyen_viethoa.pack",
+          "workshop": "2443361017",
+          "title": "NQ: Việt Hóa - Vietnamese Translate Pack - Made by Nhỏ Quyên - ver 5.1.0 (Full 1.7.2)"
+        }
+      ]
+    },
+    {
+      "name": "Ming 1644",
+      "mods": [
+        {
+          "pack": "ming1644_battle_vi.pack",
+          "workshop": "3838475242",
+          "title": "Ming 1644 Battle (甲申之变 战斗大修) - Việt hóa"
+        },
+        {
+          "pack": "ming1644_taizi_vi.pack",
+          "workshop": "3833295601",
+          "title": "Ming 1644 Thái tử - Việt hóa"
+        },
+        {
+          "pack": "ming1644_vi.pack",
+          "workshop": "3833295543",
+          "title": "Ming 1644 (甲申之变) - Việt hóa"
+        },
+        {
+          "pack": "nhoquyen_viethoa.pack",
+          "workshop": "2443361017",
+          "title": "NQ: Việt Hóa - Vietnamese Translate Pack - Made by Nhỏ Quyên - ver 5.1.0 (Full 1.7.2)"
+        },
+        {
+          "pack": "1644zhandouhuopijianrong.pack",
+          "workshop": "3832549128",
+          "title": "1644甲申之变战斗大修+火枪火炮优化平衡兼容MOD（V1.61+V1.7）（真实战斗版）"
+        },
+        {
+          "pack": "!!!!ming_submod_units_update1_v12.pack",
+          "workshop": "3829329876",
+          "title": "甲申之变·战斗大修子mod（ver1.61）"
+        },
+        {
+          "pack": "1644qiangpaoyouhua.pack",
+          "workshop": "3829202140",
+          "title": "1644火枪火炮优化平衡（V1.7版）"
+        },
+        {
+          "pack": "!ming1644_taizi.pack",
+          "workshop": "3824389255",
+          "title": "甲申之变 · 太子篇（v2.0）"
+        },
+        {
+          "pack": "ming1644.pack",
+          "workshop": "3817018670",
+          "title": "甲申之变（正式版 v2.0）"
+        },
+        {
+          "pack": "ming_models.pack",
+          "workshop": "3816328109",
+          "title": "甲申之变 · 模型包（V2.0）"
+        }
+      ]
+    },
+    {
+      "name": "Thiệu Tống 1127",
+      "mods": [
+        {
+          "pack": "shaosong1127_vi.pack",
+          "workshop": "3856348527",
+          "title": "Thiệu Tống 1127 (绍宋) - Việt hóa"
+        },
+        {
+          "pack": "nhoquyen_viethoa.pack",
+          "workshop": "2443361017",
+          "title": "NQ: Việt Hóa - Vietnamese Translate Pack - Made by Nhỏ Quyên - ver 5.1.0 (Full 1.7.2)"
+        },
+        {
+          "pack": "v2.5_shaosong.pack",
+          "workshop": "3852255551",
+          "title": "绍宋全面战争 1127-剧情包"
+        },
+        {
+          "pack": "v2.5_shaosong_models.pack",
+          "workshop": "3852251645",
+          "title": "绍宋全面战争 1127-模型依赖包"
+        },
+        {
+          "pack": "v2.5_mod_huaxia_map.pack",
+          "workshop": "3852244125",
+          "title": "华夏扩展大地图（三作共用前置包）"
+        }
+      ]
+    },
+    {
+      "name": "Nguyên mạt 1360",
+      "mods": [
+        {
+          "pack": "yuanmo1360_vi.pack",
+          "workshop": "3856348622",
+          "title": "Nguyên mạt 1360 (元末) - Việt hóa"
+        },
+        {
+          "pack": "nhoquyen_viethoa.pack",
+          "workshop": "2443361017",
+          "title": "NQ: Việt Hóa - Vietnamese Translate Pack - Made by Nhỏ Quyên - ver 5.1.0 (Full 1.7.2)"
+        },
+        {
+          "pack": "v2.5_yuanmo.pack",
+          "workshop": "3852248656",
+          "title": "元末全面战争 1360-剧情包"
+        },
+        {
+          "pack": "v2.5_yuanmo_models.pack",
+          "workshop": "3852245165",
+          "title": "元末全面战争 1360-模型依赖包"
+        },
+        {
+          "pack": "v2.5_mod_huaxia_map.pack",
+          "workshop": "3852244125",
+          "title": "华夏扩展大地图（三作共用前置包）"
+        }
+      ]
+    },
+    {
+      "name": "190 Expanded",
+      "mods": [
+        {
+          "pack": "190e_vi.pack",
+          "workshop": "3856348696",
+          "title": "190 Expanded - Việt hóa"
+        },
+        {
+          "pack": "nhoquyen_viethoa.pack",
+          "workshop": "2443361017",
+          "title": "NQ: Việt Hóa - Vietnamese Translate Pack - Made by Nhỏ Quyên - ver 5.1.0 (Full 1.7.2)"
+        },
+        {
+          "pack": "thegathering_core_object.pack",
+          "workshop": "2281892119",
+          "title": "The Gathering : Core Object 1.2.2"
+        },
+        {
+          "pack": "!!!190_expanded_improved_performance.pack",
+          "workshop": "3580632759",
+          "title": "Improved Performance for 190 Expanded"
+        },
+        {
+          "pack": "levie_improveduiperformance.pack",
+          "workshop": "2804293305",
+          "title": "Improved Campaign Map Performance"
+        },
+        {
+          "pack": "mtu_tup_unique_models_pandas.pack",
+          "workshop": "2943131838",
+          "title": "MTU/TUP Unique Models for Unique Characters"
+        },
+        {
+          "pack": "!!190_expanded_region.pack",
+          "workshop": "3240150507",
+          "title": "190 Expanded's Extra Regions"
+        },
+        {
+          "pack": "!!190_expanded_with_characters.pack",
+          "workshop": "2875547086",
+          "title": "190 Expanded [Factions & Characters]"
+        },
+        {
+          "pack": "!!190_expanded_overhauladdition.pack",
+          "workshop": "3010906135",
+          "title": "190 Expanded [Overhaul]"
+        },
+        {
+          "pack": "171_2_rebalancing_light.pack",
+          "workshop": "3413493195",
+          "title": "Alternate Unit & Hero Balance for 190E"
+        },
+        {
+          "pack": "clonalone.pack",
+          "workshop": "2792891564",
+          "title": "WDG [Models Only]"
+        },
+        {
+          "pack": "drknpandas_model.pack",
+          "workshop": "2436256199",
+          "title": "Drunken Panda's Model Pack"
+        },
+        {
+          "pack": "panda_reskin_all_in_one.pack",
+          "workshop": "2744887602",
+          "title": "Panda's Reskin Mod ALL IN ONE"
+        },
+        {
+          "pack": "[mod]lady_bian_flc.pack",
+          "workshop": "1812159400",
+          "title": "Make Them Unique 3.3 (Wu Anguo)"
+        },
+        {
+          "pack": "puzzle complete.pack",
+          "workshop": "1836381931",
+          "title": "Puzzle illustration (1.7.1)"
+        },
+        {
+          "pack": "mod_puzzle3d.pack",
+          "workshop": "2236951583",
+          "title": "Puzzle3D (v1.7.1)"
+        },
+        {
+          "pack": "p_generic_officers_revamped.pack",
+          "workshop": "3452956179",
+          "title": "Generic Officers Revamped"
+        },
+        {
+          "pack": "!!!new_faction_flag.pack",
+          "workshop": "3339975563",
+          "title": "새로운 세력 깃발 New faction flags"
+        },
+        {
+          "pack": "mod_configuration.pack",
+          "workshop": "3566484907",
+          "title": "Mod Config Tool [Beta]"
+        },
+        {
+          "pack": "!cz_bug_fix.pack",
+          "workshop": "2423136085",
+          "title": "1.7.2 Bug Fix"
+        }
+      ]
+    },
+    {
+      "name": "1004–1449 Song-Yuan-Ming",
+      "mods": [
+        {
+          "pack": "songyuanming_vi.pack",
+          "workshop": "3856578410",
+          "title": "Tống – Nguyên – Minh (Song-Yuan-Ming 宋元明风云) - Việt hóa"
+        },
+        {
+          "pack": "nhoquyen_viethoa.pack",
+          "workshop": "2443361017",
+          "title": "NQ: Việt Hóa - Vietnamese Translate Pack - Made by Nhỏ Quyên - ver 5.1.0 (Full 1.7.2)"
+        },
+        {
+          "pack": "!yuanmo_sym_core.pack",
+          "workshop": "3848719508",
+          "title": "Song-Yuan-Ming 宋元明风云: Eight Eras of East Asia, 1004–1399"
+        },
+        {
+          "pack": "yuanmo_sym_assets.pack",
+          "workshop": "3848719447",
+          "title": "Song-Yuan-Ming 宋元明风云: Art, Models & Voice (needs the main mod)"
+        }
+      ]
+    }
+  ]
+}

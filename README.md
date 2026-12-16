@@ -33,7 +33,7 @@ and every item of the original mod, so subscribing to it is the quickest setup.
 | `vi-review/` | The cross-mod "plain Vietnamese" pass: `STYLE_PLAIN.md` (house style), `terms.json` (656 decided terms: Hán Việt calque → plain form), name decisions, review prompts and tools (`corpus`, `candidates`, `finalize`, `patch_pack` …). |
 | `rtz307-vi/`, `rtz384lm-vi/`, `hx25-vi/`, `190e-vi/`, `sym-vi/` | One work folder per mod: `RULES.md` / `PROMPT.txt` (translator brief), lead fixes and decisions, and `tools/` (extract → chunk → translate → review → build → verify). `hx25-vi/tools/pack.py` is the shared `.pack` / `.loc` reader and writer. |
 | `vi-fonts/` | Builds `vi_fonts_fix.pack`: CA's `.cuf` bitmap fonts with Vietnamese letters added. |
-| `tw3k-launcher-playsets/` | A patch for the official launcher that adds a "Playset" picker (one click per mod setup). |
+| `tw3k-launcher-playsets/` | Playsets for the official launcher, Paradox-style: switch, edit and share mod lists. Works with any mods; see its README. |
 | `workshop-tools/` | Upload to Workshop without steamcmd, through the Steamworks API, including the `PACK_NAME` / `game_version` key-value tags the launcher needs, and create collections. |
 | `export_tables.py`, `sync.sh` | Regenerate this repository from the work folders and the released packs. |
 
