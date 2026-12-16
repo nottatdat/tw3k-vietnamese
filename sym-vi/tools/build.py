@@ -199,7 +199,17 @@ def lua(path):
     for st in sorted(repl):
         en, r = repl[st]; out.append(d[pos:st]); out.append(r); pos = en
     out.append(d[pos:]); d = ''.join(out)
+    for a, b in LUA_POST.get(os.path.basename(path), ()):
+        assert d.count(a) == 1, (path, a, d.count(a)); d = d.replace(a, b); STATS['post'] += 1
     return wrap_fix(d, path).encode('utf8')
+# per-file edits after translation (user, 2026-12-15): the historical-event list (sy_22_dual_ui) showed
+# "YM1351-19 Mùa thu năm Chí Chính thứ 18 · <title>" per row, too long for the 350px rows: show only the title (code,
+# season and year stay in the hover tip). Page label: '第 N / M 页' is a page count, not a turn ("Trang N / M").
+LUA_POST = {'sy_22_dual_ui.lua': [
+    ("kit.toggle(w,'sy_dual_select_'..i,badge..ev.id..' '..title,",
+     "local _d,_t=title:match('^(.-) · (.+)$'); if _d and _d:find('[Nn]ăm') then title=_t end\n  "
+     "kit.toggle(w,'sy_dual_select_'..i,badge..title,"),
+    ("'Lượt '..V.page..' / '..total_pages..' trang'", "'Trang '..V.page..' / '..total_pages")]}
 XT = re.compile(r'\btext="([^"]*)"')
 # per-key overrides: the date format follows NQ / vanilla ("207 CN"), not "%d năm" (which reads as a duration)
 KEYFIX = {'random_localisation_strings_string_year_format': '%d CN'}
@@ -250,6 +260,17 @@ for f in sorted(glob.glob('extra/**/*', recursive=True)):
     if os.path.isfile(f):
         files.append((os.path.relpath(f, 'extra').replace('/', '\\'), open(f, 'rb').read()))
 out = os.path.join(OUT, NAME_OUT)
+# main menu + its background: the game's own layout instead of the mod's restyle (user choice 2026-12-15). The mod's main.twui.xml is
+# purely cosmetic (logo lockup, ink panels, button plates; no script uses its components), so ship vanilla's at the
+# same path; our pack loads above the mod and wins.
+VANILLA_DATA = '/mnt/data/SteamLibrary/steamapps/common/Total War THREE KINGDOMS/data/data.pack'
+# hud_frontend.twui.xml: the mod adds a static painting + mist layer (ym_lobby_bg_static / ym_lobby_parallax_mist) over
+# the game's 3D menu scene; vanilla's copy restores the original background.
+VANILLA_UI = ['ui\\frontend ui\\main.twui.xml', 'ui\\frontend ui\\hud_frontend.twui.xml']
+_ve = {e[0].lower(): e for e in pack.read_pack(VANILLA_DATA)[1]}
+for MAIN in VANILLA_UI:
+    assert MAIN in _ve, 'vanilla file not found: ' + MAIN
+    files = [x for x in files if x[0].lower() != MAIN] + [(MAIN, pack.get(VANILLA_DATA, _ve[MAIN]))]
 pack.write_pack(out, files + cuf)
 print(NAME_OUT, len(files) + len(cuf), 'files | wrap functions', STATS['wrap'], '| name joins spaced', STATS['names'],
       '| lua pattern literals', STATS['lit'], '| pipe literals', STATS['pipe'], '| strings left in Chinese', left)

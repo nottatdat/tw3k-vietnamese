@@ -5,9 +5,10 @@ Replaces steamcmd + the separate tag fix: one SubmitItemUpdate sets content, pre
 description, visibility, Workshop tags (mod, ui) and the hidden key-value tags the TW3K launcher
 needs (PACK_NAME = lowercase pack file name, game_version = 65543).
 
-usage: ugc_publish.py <item.vdf> [--private]
+usage: ugc_publish.py <item.vdf> [--private] [--desc-only]
 Reads appid/contentfolder/previewfile/visibility/title/description/changenote/publishedfileid from the
 steamcmd-style vdf; publishedfileid 0 creates a new item and the new id is written back into the vdf.
+--desc-only updates an existing item's title/description only (no content, preview, tags or visibility).
 """
 import ctypes as C, os, re, sys, time, glob
 
@@ -80,6 +81,13 @@ try:
         open(vdf_path, 'w', encoding='utf-8').write(re.sub(r'("publishedfileid"\s*)"0"', r'\g<1>"%d"' % fid, src))
         print('created item', fid, '(id written to the vdf)')
     h = L.SteamAPI_ISteamUGC_StartItemUpdate(ugc, appid, fid)
+    if '--desc-only' in sys.argv:
+        assert fid, 'item must exist for --desc-only'
+        ok = [L.SteamAPI_ISteamUGC_SetItemTitle(ugc, h, field('title').encode()),
+              L.SteamAPI_ISteamUGC_SetItemDescription(ugc, h, field('description').encode())]
+        if not all(ok): sys.exit('a Set* call was rejected: %s' % ok)
+        res = wait(L.SteamAPI_ISteamUGC_SubmitItemUpdate(ugc, h, (field('changenote') or '').encode()), SubmitItemUpdateResult, 3404)
+        print('submit EResult', res.result, '| item', fid); sys.exit(0 if res.result == 1 else 1)
     ok = [L.SteamAPI_ISteamUGC_SetItemTitle(ugc, h, field('title').encode()),
           L.SteamAPI_ISteamUGC_SetItemDescription(ugc, h, field('description').encode()),
           L.SteamAPI_ISteamUGC_SetItemContent(ugc, h, folder.encode()),

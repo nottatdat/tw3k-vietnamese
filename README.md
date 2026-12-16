@@ -9,20 +9,21 @@ A Vietnamese speaker has not fully proofread them yet. Feedback and corrections 
 
 ## Workshop items
 
-| Mod | Original | Vietnamese pack |
-|---|---|---|
-| Chiến Quốc 307 TCN (纵横捭阖) | [3850414119](https://steamcommunity.com/sharedfiles/filedetails/?id=3850414119) | [3853956389](https://steamcommunity.com/sharedfiles/filedetails/?id=3853956389) |
-| Era 384 (淝水之后) | [3808594996](https://steamcommunity.com/sharedfiles/filedetails/?id=3808594996) | [3834136669](https://steamcommunity.com/sharedfiles/filedetails/?id=3834136669) + economy add-on [3834136758](https://steamcommunity.com/sharedfiles/filedetails/?id=3834136758) |
-| Era 384 4.0, large map | [3852748937](https://steamcommunity.com/sharedfiles/filedetails/?id=3852748937) | [3856348462](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348462) |
-| Ming 1644 (甲申之变) | [3817018670](https://steamcommunity.com/sharedfiles/filedetails/?id=3817018670) | [3833295543](https://steamcommunity.com/sharedfiles/filedetails/?id=3833295543), Thái tử [3833295601](https://steamcommunity.com/sharedfiles/filedetails/?id=3833295601), Battle [3838475242](https://steamcommunity.com/sharedfiles/filedetails/?id=3838475242) |
-| Thiệu Tống 1127 (绍宋, 华夏 V2.5) | [3852255551](https://steamcommunity.com/sharedfiles/filedetails/?id=3852255551) | [3856348527](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348527) |
-| Nguyên mạt 1360 (元末, 华夏 V2.5) | [3852248656](https://steamcommunity.com/sharedfiles/filedetails/?id=3852248656) | [3856348622](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348622) |
-| 190 Expanded | [2875547086](https://steamcommunity.com/sharedfiles/filedetails/?id=2875547086) | [3856348696](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348696) |
-| 1004–1449: Song-Yuan-Ming (宋元明风云) | [3848719508](https://steamcommunity.com/sharedfiles/filedetails/?id=3848719508) | [3856578410](https://steamcommunity.com/sharedfiles/filedetails/?id=3856578410) |
+| Mod | Original | Vietnamese pack | Full setup collection |
+|---|---|---|---|
+| Chiến Quốc 307 TCN (纵横捭阖) | [3850414119](https://steamcommunity.com/sharedfiles/filedetails/?id=3850414119) | [3853956389](https://steamcommunity.com/sharedfiles/filedetails/?id=3853956389) | [3853959753](https://steamcommunity.com/sharedfiles/filedetails/?id=3853959753) |
+| Era 384 (淝水之后) | [3808594996](https://steamcommunity.com/sharedfiles/filedetails/?id=3808594996) | [3834136669](https://steamcommunity.com/sharedfiles/filedetails/?id=3834136669) + economy add-on [3834136758](https://steamcommunity.com/sharedfiles/filedetails/?id=3834136758) | [3835583036](https://steamcommunity.com/sharedfiles/filedetails/?id=3835583036) |
+| Era 384 4.0, large map | [3852748937](https://steamcommunity.com/sharedfiles/filedetails/?id=3852748937) | [3856348462](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348462) | [3857120621](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120621) |
+| Ming 1644 (甲申之变) | [3817018670](https://steamcommunity.com/sharedfiles/filedetails/?id=3817018670) | [3833295543](https://steamcommunity.com/sharedfiles/filedetails/?id=3833295543), Thái tử [3833295601](https://steamcommunity.com/sharedfiles/filedetails/?id=3833295601), Battle [3838475242](https://steamcommunity.com/sharedfiles/filedetails/?id=3838475242) | [3833297888](https://steamcommunity.com/sharedfiles/filedetails/?id=3833297888) |
+| Thiệu Tống 1127 (绍宋, 华夏 V2.5) | [3852255551](https://steamcommunity.com/sharedfiles/filedetails/?id=3852255551) | [3856348527](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348527) | [3857120648](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120648) |
+| Nguyên mạt 1360 (元末, 华夏 V2.5) | [3852248656](https://steamcommunity.com/sharedfiles/filedetails/?id=3852248656) | [3856348622](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348622) | [3857120692](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120692) |
+| 190 Expanded | [2875547086](https://steamcommunity.com/sharedfiles/filedetails/?id=2875547086) | [3856348696](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348696) | [3857120730](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120730) |
+| 1004–1449: Song-Yuan-Ming (宋元明风云) | [3848719508](https://steamcommunity.com/sharedfiles/filedetails/?id=3848719508) | [3856578410](https://steamcommunity.com/sharedfiles/filedetails/?id=3856578410) | [3857120780](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120780) |
 
 Every pack bundles Creative Assembly's UI fonts with the missing Vietnamese letters added, so it needs no separate
 font pack. Use it with the game language set to English and with [NQ: Việt Hóa](https://steamcommunity.com/sharedfiles/filedetails/?id=2443361017)
-for the base game. Load order and setup notes are on each Workshop page.
+for the base game. Load order and setup notes are on each Workshop page. Each collection holds the Vietnamese pack
+and every item of the original mod, so subscribing to it is the quickest setup.
 
 ## Layout
 
@@ -33,7 +34,7 @@ for the base game. Load order and setup notes are on each Workshop page.
 | `rtz307-vi/`, `rtz384lm-vi/`, `hx25-vi/`, `190e-vi/`, `sym-vi/` | One work folder per mod: `RULES.md` / `PROMPT.txt` (translator brief), lead fixes and decisions, and `tools/` (extract → chunk → translate → review → build → verify). `hx25-vi/tools/pack.py` is the shared `.pack` / `.loc` reader and writer. |
 | `vi-fonts/` | Builds `vi_fonts_fix.pack`: CA's `.cuf` bitmap fonts with Vietnamese letters added. |
 | `tw3k-launcher-playsets/` | A patch for the official launcher that adds a "Playset" picker (one click per mod setup). |
-| `workshop-tools/` | Upload to Workshop without steamcmd, through the Steamworks API, including the `PACK_NAME` / `game_version` key-value tags the launcher needs. |
+| `workshop-tools/` | Upload to Workshop without steamcmd, through the Steamworks API, including the `PACK_NAME` / `game_version` key-value tags the launcher needs, and create collections. |
 | `export_tables.py`, `sync.sh` | Regenerate this repository from the work folders and the released packs. |
 
 The Ming 1644 tools and the Era 384 3.0 tools were lost with a temporary folder. Their strings were redone later by
