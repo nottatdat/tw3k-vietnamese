@@ -7,6 +7,9 @@ import re, json, os, sys, glob, unicodedata, collections
 from xml.sax.saxutils import escape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pack
+
+# effect wording layer: one form per effect label (../vi-review/effects/efx.py + effect_forms.json)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'vi-review', 'effects')); import efx
 from common import HAN, lua_strings_all, lua_requote
 
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -158,6 +161,8 @@ for i in list(tr):
 print('i/y name runs:', niy)
 res = FZ.residue((texts[i], tr[i]) for i in SRC_OF if i in tr)
 print('terms residue in our output:', sum(res.values()), res.most_common(12))
+# effect lines inside other texts (faction traits, Lua tooltips): one form per effect label (efx inline rules)
+for _i in list(tr): tr[_i] = efx.fix_text(tr[_i], texts[_i])
 TAG = re.compile(r'\[\[[^\]]*\]\]|\{\{[^}]*\}\}|\\n|\n|%[sd1-9%]')
 NUM = re.compile(r'\d+')
 bad = {}
@@ -275,7 +280,7 @@ for f in sorted(glob.glob(root + '/ui/**/*.xml', recursive=True)):
 for f in sorted(glob.glob(root + '/text/**/*.loc', recursive=True)):
     rel = os.path.relpath(f, root).replace('/', '\\')
     rows = pack.read_loc(open(f, 'rb').read())
-    data = pack.write_loc([(k, KEYFIX.get(k) or rename(k, sub(t) if HAN.search(t) else t), tt) for k, t, tt in rows])
+    data = pack.write_loc(efx.fix_rows([(k, KEYFIX.get(k) or rename(k, sub(t) if HAN.search(t) else t), tt) for k, t, tt in rows], rows))
     files.append((rel, data))
     # priority hedge: 20 '!' outranks every other loc (the mod's own up to 8 '!', NQ's text\000_*); relative order kept
     files.append(('text\\' + '!' * 20 + 'vi_' + rel[len('text\\'):].replace('\\', '_'), data))

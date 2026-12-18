@@ -1,0 +1,653 @@
+{
+ "version": "20261219-effects",
+ "rules": [
+  {
+   "id": "replenish",
+   "zh": "补员",
+   "en": "replenish",
+   "sub": [
+    [
+     "(?i)\\bbổ sung quân số\\b",
+     "bổ sung quân"
+    ],
+    [
+     "(?i)\\bhồi quân của đội quân\\b",
+     "bổ sung quân"
+    ],
+    [
+     "(?i)\\bhồi quân\\b",
+     "bổ sung quân"
+    ]
+   ],
+   "scope": "effect",
+   "why": "Replenishment = bổ sung quân. NQ splits hồi quân 64 / bổ sung quân 54 (the UI header REPLENISHMENT is BỔ SUNG QUÂN); \"hồi quân\" also reads as \"march the army back\" (回军). Our packs said bổ sung quân (số).",
+   "inline": false
+  },
+  {
+   "id": "replenish-vanilla-ui",
+   "zh": null,
+   "en": "replenish",
+   "sub": [
+    [
+     "(?i)\\bhồi quân\\b",
+     "bổ sung quân"
+    ]
+   ],
+   "scope": "all",
+   "why": "same term in the rest of the vanilla UI (vi_fonts_fix only), so tooltips and effect lines agree",
+   "inline": false
+  },
+  {
+   "id": "replenish-inline",
+   "zh": "补员",
+   "en": null,
+   "sub": [
+    [
+     "(?i)\\bbổ sung quân số\\b",
+     "bổ sung quân"
+    ],
+    [
+     "(?i)\\bhồi quân\\b",
+     "bổ sung quân"
+    ]
+   ],
+   "scope": "inline",
+   "why": "",
+   "inline": true
+  },
+  {
+   "id": "all-units",
+   "zh": "所有部队|全体部队|全部部队|所有单位|全军部队",
+   "en": "\\ball (?:of your )?units\\b",
+   "sub": [
+    [
+     "(?i)\\bmọi (?:cánh quân|đơn vị)\\b",
+     "mọi đạo quân"
+    ],
+    [
+     "(?i)\\b(?:tất cả|toàn bộ)(?: các)? đạo quân\\b",
+     "mọi đạo quân"
+    ],
+    [
+     "(?i)\\b(cho |của )?toàn quân\\b",
+     "\\1mọi đạo quân"
+    ]
+   ],
+   "scope": "label",
+   "why": "所有部队 / all units = mọi đạo quân (Unit = đạo quân, TERMS; vanilla majority 35)",
+   "inline": false
+  },
+  {
+   "id": "recruit-cost",
+   "zh": "征募|招募",
+   "en": "recruitment(?: and upkeep)? cost",
+   "sub": [
+    [
+     "(?i)\\bchi phí chiêu mộ",
+     "phí chiêu mộ"
+    ],
+    [
+     "(?i)\\bphí chiêu mộ( và duy trì)? (?:cho |của )?các đạo quân ",
+     "phí chiêu mộ\\1 quân "
+    ],
+    [
+     "(?i)\\bphí chiêu mộ( và duy trì)? (?:cho |của )?các đạo ",
+     "phí chiêu mộ\\1 "
+    ],
+    [
+     "(?i)\\bphí chiêu mộ( và duy trì)? (?:cho|của) ",
+     "phí chiêu mộ\\1 "
+    ]
+   ],
+   "scope": "label",
+   "why": "\"phí chiêu mộ <quân>\" like \"phí duy trì\" (TERMS); vanilla phí chiêu mộ 44 / chi phí 10; costs take the plain genitive, no cho/của/các đạo",
+   "inline": false
+  },
+  {
+   "id": "recruit-cost-inline",
+   "zh": "征募费用|招募费用",
+   "en": null,
+   "sub": [
+    [
+     "(?i)\\bchi phí chiêu mộ",
+     "phí chiêu mộ"
+    ]
+   ],
+   "scope": "inline",
+   "why": "",
+   "inline": true
+  },
+  {
+   "id": "upkeep",
+   "zh": "维持费",
+   "en": "upkeep",
+   "sub": [
+    [
+     "(?i)\\bchi phí duy trì",
+     "phí duy trì"
+    ],
+    [
+     "(?i)\\bphí duy trì (?:cho |của )?các đạo quân ",
+     "phí duy trì quân "
+    ],
+    [
+     "(?i)\\bphí duy trì (?:cho |của )?các đạo ",
+     "phí duy trì "
+    ],
+    [
+     "(?i)\\bphí duy trì (?:cho|của) ",
+     "phí duy trì "
+    ]
+   ],
+   "scope": "label",
+   "why": "Upkeep = phí duy trì (TERMS); same plain genitive as phí chiêu mộ: \"phí duy trì kỵ binh\", \"phí duy trì mọi đạo quân\"",
+   "inline": false
+  },
+  {
+   "id": "upkeep-inline",
+   "zh": "维持费",
+   "en": null,
+   "sub": [
+    [
+     "(?i)\\bchi phí duy trì",
+     "phí duy trì"
+    ]
+   ],
+   "scope": "inline",
+   "why": "",
+   "inline": true
+  },
+  {
+   "id": "ranged",
+   "zh": "远程|弓|弩|投|射",
+   "en": "ranged|missile|archer|crossbow|javelin",
+   "sub": [
+    [
+     "(?i)\\bsát thương (?:phá|xuyên) giáp (?:xạ kích|tầm xa)",
+     "sát thương bắn xa xuyên giáp"
+    ],
+    [
+     "(?i)\\b(?:xuyên|phá) giáp (?:tầm xa|xạ kích)\\b",
+     "xuyên giáp bắn xa"
+    ],
+    [
+     "(?i)\\bsát thương (?:xạ kích|tầm xa|tên đạn)",
+     "sát thương bắn xa"
+    ],
+    [
+     "(?i)\\bquân (?:bắn tầm xa|xạ kích|tầm xa)\\b",
+     "quân bắn xa"
+    ],
+    [
+     "(?i)\\b(?:xác suất|tỉ lệ|tỷ lệ) (?:đỡ đòn tầm xa|chặn xạ kích|đỡ tên đạn|đỡ đòn bắn xa)",
+     "tỉ lệ đỡ đòn bắn xa"
+    ],
+    [
+     "(?i)\\bkỵ binh xạ kích\\b",
+     "kỵ binh bắn xa"
+    ],
+    [
+     "(?i)\\btốc độ (?:tấn công|bắn) (?:của|cho) quân bắn xa\\b",
+     "tốc độ bắn cho quân bắn xa"
+    ]
+   ],
+   "scope": "effect",
+   "why": "Ranged/missile = bắn xa (TERMS \"quân bắn xa\"; unit-card stat \"Sát thương bắn xa\"; NQ bắn xa 135 / xạ kích 46 / tầm xa 28)",
+   "inline": true
+  },
+  {
+   "id": "charge-bonus",
+   "zh": "冲锋加成|冲锋",
+   "en": "charge bonus|\\bcharge\\b",
+   "sub": [
+    [
+     "(?i)\\bsức xung phong\\b",
+     "thưởng xung phong"
+    ],
+    [
+     "(?i)(?<![Tt]hưởng )(?<![Tt]ốc độ )(?<![Cc]hống )\\bxung phong (cho|của) ",
+     "thưởng xung phong \\1 "
+    ]
+   ],
+   "scope": "label",
+   "why": "Charge bonus = thưởng xung phong (vanilla stat)",
+   "inline": true
+  },
+  {
+   "id": "charge-speed",
+   "zh": "冲锋速度",
+   "en": "charge speed",
+   "sub": [
+    [
+     "(?i)\\btốc độ xung kích\\b",
+     "tốc độ xung phong"
+    ]
+   ],
+   "scope": "effect",
+   "why": "Charge = xung phong (TERMS)",
+   "inline": true
+  },
+  {
+   "id": "melee-rate",
+   "zh": "近战攻速|近战攻击速率|近战攻击速度",
+   "en": "melee attack rate",
+   "sub": [
+    [
+     "(?i)\\btốc độ tấn công cận chiến\\b",
+     "tốc độ đánh cận chiến"
+    ]
+   ],
+   "scope": "effect",
+   "why": "vanilla tốc độ đánh 9 / tốc độ tấn công 4",
+   "inline": true
+  },
+  {
+   "id": "unit-cho",
+   "zh": "^(?![\\s\\S]*敌)",
+   "en": "^(?![\\s\\S]*enem)",
+   "sub": [
+    [
+     "(?i)(?<!\\w)(sát thương cận chiến|sát thương bắn xa|sát thương xuyên giáp|sát thương vũ khí|sát thương|né tránh cận chiến|thưởng xung phong|tốc độ xung phong|tốc độ bắn|tốc độ đánh cận chiến|tốc độ đánh|tốc độ di chuyển|tốc độ|tầm bắn|đạn dược|hộ giáp|sĩ khí|tỉ lệ đỡ đòn bắn xa|kháng sát thương|kháng mệt mỏi|công kích cận chiến|phòng ngự cận chiến|sinh mệnh) của (?!(?:quân |kẻ )?địch\\b)(?=(?:mọi |các |toàn bộ )?(?:đạo |quân |bộ binh|kỵ binh|cung|lính|nỏ|thú|pháo|dân binh|nhân vật|tướng|cánh quân|voi|tượng))",
+     "\\1 cho "
+    ]
+   ],
+   "scope": "label",
+   "why": "\"<chỉ số> cho <loại quân>\" everywhere (vanilla 58 cho / 9 của)",
+   "inline": false
+  },
+  {
+   "id": "movement",
+   "zh": "移动范围",
+   "en": "campaign movement range",
+   "sub": [
+    [
+     "(?i)\\b(?:tầm|phạm vi) di chuyển (?:trên|trong) bản đồ chiến dịch",
+     "phạm vi di chuyển trên bản đồ chiến dịch"
+    ]
+   ],
+   "scope": "inline",
+   "why": "vanilla phạm vi 4 / tầm 2; \"trên bản đồ\" (NQ also has \"trong\")",
+   "inline": true
+  },
+  {
+   "id": "pop-growth",
+   "zh": "人口增长",
+   "en": "population growth",
+   "sub": [
+    [
+     "(?i)\\btăng dân số\\b",
+     "tăng trưởng dân số"
+    ]
+   ],
+   "scope": "inline",
+   "why": "vanilla tăng trưởng dân số 34 / tăng dân số 8",
+   "inline": true
+  },
+  {
+   "id": "income",
+   "zh": "产值",
+   "en": "\\bincome\\b",
+   "sub": [
+    [
+     "(?i)\\b(?:tổng )?sản lượng ?(\\[\\[b\\]\\][^\\[]*\\[\\[/b\\]\\]) ?\\(từ ([^)]+)\\)",
+     "thu nhập từ \\2 \\1"
+    ],
+    [
+     "(?i)\\b(?:tổng )?sản lượng \\((?:từ )?([^)]+)\\)",
+     "thu nhập từ \\1"
+    ],
+    [
+     "(?i)\\bthu nhập ?(\\[\\[b\\]\\][^\\[]*\\[\\[/b\\]\\]) ?\\((?:từ )?([^)]+)\\)",
+     "thu nhập từ \\2 \\1"
+    ],
+    [
+     "(?i)\\bthu nhập \\((?:từ )?([^)]+)\\)",
+     "thu nhập từ \\1"
+    ]
+   ],
+   "scope": "inline",
+   "why": "产值 / income = thu nhập (vanilla); one pattern \"thu nhập từ <nguồn>\" (NQ had both \"thu nhập (X)\" and \"thu nhập từ X\")",
+   "inline": true
+  },
+  {
+   "id": "commerce",
+   "zh": "商业",
+   "en": "commerce",
+   "sub": [
+    [
+     "(?i)\\bthu nhập từ thương mại\\b",
+     "thu nhập từ thương nghiệp"
+    ]
+   ],
+   "scope": "inline",
+   "why": "Commerce = thương nghiệp (vanilla income rows)",
+   "inline": true
+  },
+  {
+   "id": "food",
+   "zh": "粮食产量",
+   "en": "food production",
+   "sub": [
+    [
+     "(?i)\\bsản lượng lương thực\\b",
+     "sản xuất lương thực"
+    ],
+    [
+     "(?i)\\bsản xuất lương thực \\(trồng trọt\\)",
+     "sản xuất lương thực (nông nghiệp)"
+    ]
+   ],
+   "scope": "effect",
+   "why": "Food production = sản xuất lương thực (vanilla 31 / sản lượng 16); farming = nông nghiệp",
+   "inline": true
+  },
+  {
+   "id": "all-factions",
+   "zh": "所有派系|全部派系|所有势力",
+   "en": "all factions",
+   "sub": [
+    [
+     "(?i)\\bvới (?:toàn bộ thế lực khác|tất cả các thế lực|tất cả thế lực|toàn bộ thế lực)\\b",
+     "với mọi thế lực"
+    ]
+   ],
+   "scope": "inline",
+   "why": "\"mọi thế lực\", parallel with \"mọi đạo quân\"; Butian majority (38); NQ had 3 forms",
+   "inline": true
+  },
+  {
+   "id": "han-factions",
+   "zh": "汉帝国",
+   "en": "han empire",
+   "sub": [
+    [
+     "(?i)\\b(?:các )?thế lực (?:của )?Đế quốc Đại Hán\\b",
+     "các thế lực nhà Hán"
+    ]
+   ],
+   "scope": "inline",
+   "why": "the Han = nhà Hán (TERMS), vanilla form",
+   "inline": true
+  },
+  {
+   "id": "x-factions",
+   "zh": "派系的?外交关系",
+   "en": "diplomatic relations with .*factions",
+   "sub": [
+    [
+     "(?i)\\bvới thế lực (?=[A-ZĐ])",
+     "với các thế lực "
+    ]
+   ],
+   "scope": "inline",
+   "why": "vanilla \"với các thế lực X\"",
+   "inline": true
+  },
+  {
+   "id": "faction-support",
+   "zh": "派系支持",
+   "en": "faction support",
+   "sub": [
+    [
+     "(?i)\\bhỗ trợ thế lực\\b",
+     "ủng hộ thế lực"
+    ]
+   ],
+   "scope": "inline",
+   "why": "",
+   "inline": true
+  },
+  {
+   "id": "threat",
+   "zh": "战略威胁",
+   "en": "strategic threat",
+   "sub": [
+    [
+     "(?i)\\buy hiếp chiến lược\\b",
+     "mối đe dọa chiến lược"
+    ],
+    [
+     "(?i)\\bthái độ ngoại giao (?:với|của) (?:đa số|hầu hết|phần lớn) (?:các )?thế lực\\b",
+     "thái độ ngoại giao của hầu hết thế lực"
+    ]
+   ],
+   "scope": "inline",
+   "why": "vanilla UI \"Mối đe dọa chiến lược\"",
+   "inline": true
+  },
+  {
+   "id": "start-rank",
+   "zh": "新募|初始等级|部队等级",
+   "en": "starting rank",
+   "sub": [
+    [
+     "(?i)\\bcấp (?:bắt đầu|khởi đầu)\\b",
+     "cấp bậc khởi đầu"
+    ],
+    [
+     "(?i)\\bcho tất cả tân binh\\b",
+     "cho mọi tân binh"
+    ]
+   ],
+   "scope": "label",
+   "why": "",
+   "inline": true
+  },
+  {
+   "id": "ammo",
+   "zh": "箭矢",
+   "en": "ammunition|\\bammo\\b",
+   "sub": [
+    [
+     "(?i)\\bsố tên mang theo\\b",
+     "đạn dược"
+    ],
+    [
+     "(?i)\\bsố (?:lượng )?tên (?:cho|của) ",
+     "đạn dược cho "
+    ]
+   ],
+   "scope": "label",
+   "why": "stat label Ammunition = đạn dược (vanilla effect rows; TERMS allows it for the label)",
+   "inline": true
+  },
+  {
+   "id": "capture",
+   "zh": "俘获敌方将领|俘获敌将",
+   "en": "chance of capturing enemy",
+   "sub": [
+    [
+     "(?i)\\b(?:xác suất|tỉ lệ|tỷ lệ) bắt (?:được )?(?:tướng lĩnh quân địch|tướng lĩnh địch|tướng địch) sau (?:trận chiến|trận đấu|trận)",
+     "tỉ lệ bắt tướng địch sau trận"
+    ]
+   ],
+   "scope": "inline",
+   "why": "shorter than NQ \"tỉ lệ bắt được tướng lĩnh quân địch sau trận chiến\", same meaning",
+   "inline": true
+  },
+  {
+   "id": "tribute",
+   "zh": "纳贡",
+   "en": "tributar",
+   "sub": [
+    [
+     "(?i)\\btừ các nước triều cống\\b",
+     "từ cống nạp"
+    ]
+   ],
+   "scope": "inline",
+   "why": "Tribute = cống nạp (NQ 68 / triều cống 14)",
+   "inline": true
+  },
+  {
+   "id": "admin-pos",
+   "zh": "太守位",
+   "en": "administrator positions",
+   "sub": [
+    [
+     "(?i)\\b(?:số chức|vị trí) thái thú khả dụng\\b",
+     "chức thái thú khả dụng"
+    ]
+   ],
+   "scope": "effect",
+   "why": "NQ \"chức thái thú\" 33 / \"vị trí thái thú\" 1",
+   "inline": true
+  },
+  {
+   "id": "positions",
+   "zh": "可用的 ?职位",
+   "en": "^available positions",
+   "sub": [
+    [
+     "(?i)\\bvị trí khả dụng\\b",
+     "chức vụ khả dụng"
+    ]
+   ],
+   "scope": "effect",
+   "why": "",
+   "inline": false
+  },
+  {
+   "id": "enables",
+   "zh": "启用",
+   "en": null,
+   "sub": [
+    [
+     "\\bKích hoạt:",
+     "Khả dụng:"
+    ]
+   ],
+   "scope": "effect",
+   "why": "Enables: X = Khả dụng: X (vanilla)",
+   "inline": false
+  },
+  {
+   "id": "recruitable",
+   "zh": "^(?:[^·]*·)?可招募的",
+   "en": "available for recruitment",
+   "sub": [
+    [
+     "^Có thể chiêu mộ (?!thêm\\b)(.+)$",
+     "\\1 khả dụng để chiêu mộ"
+    ],
+    [
+     "^Số (?:lượng )?(.+?) có thể chiêu mộ",
+     "\\1 khả dụng để chiêu mộ"
+    ],
+    [
+     "^(?!Số )([^\\n]+?) có thể chiêu mộ(?=:|$)",
+     "\\1 khả dụng để chiêu mộ"
+    ]
+   ],
+   "scope": "label",
+   "why": "vanilla pattern \"X khả dụng để chiêu mộ\" (63 rows); 190E had \"Có thể chiêu mộ X\" / \"Số lượng X có thể chiêu mộ\"",
+   "inline": false
+  },
+  {
+   "id": "mil-infra",
+   "zh": "军武设施",
+   "en": "military infrastructure",
+   "sub": [
+    [
+     "(?i)\\bcơ sở hạ tầng quân sự\\b",
+     "hạ tầng quân sự"
+    ]
+   ],
+   "scope": "effect",
+   "why": "",
+   "inline": false
+  },
+  {
+   "id": "estates",
+   "zh": "家族基业",
+   "en": "family estates",
+   "sub": [
+    [
+     "(?i)\\bcơ nghiệp của gia tộc\\b",
+     "cơ nghiệp gia tộc"
+    ]
+   ],
+   "scope": "effect",
+   "why": "",
+   "inline": false
+  },
+  {
+   "id": "pass-store",
+   "zh": "关隘积储",
+   "en": null,
+   "sub": [
+    [
+     "\\bDự trữ ở ải:",
+     "Dự trữ cửa ải:"
+    ]
+   ],
+   "scope": "effect",
+   "why": "",
+   "inline": false
+  }
+ ],
+ "labels": {
+  "zh:部队射程": "tầm bắn",
+  "zh:步兵士气": "sĩ khí cho bộ binh",
+  "zh:骑兵冲锋加成": "thưởng xung phong cho kỵ binh",
+  "en:charge bonus for cavalry": "thưởng xung phong cho kỵ binh",
+  "zh:战役地图移动范围": "phạm vi di chuyển trên bản đồ chiến dịch",
+  "en:campaign movement range": "phạm vi di chuyển trên bản đồ chiến dịch",
+  "zh:新募部队等级": "cấp bậc khởi đầu cho mọi tân binh",
+  "en:starting rank for all recruits": "cấp bậc khởi đầu cho mọi tân binh",
+  "zh:箭矢容量": "đạn dược",
+  "zh:弓箭手箭矢数量": "đạn dược cho cung thủ",
+  "en:ammunition for archers": "đạn dược cho cung thủ",
+  "zh:可招募的东州射声士和东州卫军": "Xạ thủ và vệ binh Đông Châu khả dụng để chiêu mộ",
+  "en:Dongzhoubing Marksmen and Defenders available for recruitment": "Xạ thủ và vệ binh Đông Châu khả dụng để chiêu mộ",
+  "zh:可用太守位": "chức thái thú khả dụng",
+  "zh:远程格挡概率": "tỉ lệ đỡ đòn bắn xa",
+  "en:ranged block chance": "tỉ lệ đỡ đòn bắn xa",
+  "zh:近战攻速": "tốc độ đánh cận chiến",
+  "en:melee attack rate": "tốc độ đánh cận chiến",
+  "en:food production": "sản xuất lương thực",
+  "zh:羽林军守备部曲": "Cánh quân cấm vệ đồn trú",
+  "en:Imperial guard garrison retinue": "Cánh quân cấm vệ đồn trú",
+  "en:This resource automatically decays each turn": "Loại tài nguyên này sẽ tự động giảm dần mỗi lượt",
+  "en:Wealth alignment per turn": "trận doanh Tài phú mỗi lượt",
+  "zh:产值(所有来源)": "thu nhập từ mọi nguồn",
+  "zh:来自纳贡的外交收入": "thu nhập ngoại giao từ cống nạp",
+  "zh:冲击骑兵和近战骑兵冲锋速度": "tốc độ xung phong cho kỵ binh xung kích và kỵ binh cận chiến",
+  "en:charge speed for shock and melee cavalry": "tốc độ xung phong cho kỵ binh xung kích và kỵ binh cận chiến",
+  "zh:弩兵部队远程杀伤": "sát thương bắn xa cho quân nỏ",
+  "en:ranged damage for crossbows": "sát thương bắn xa cho quân nỏ",
+  "zh:远程部队攻击速率": "tốc độ bắn cho quân bắn xa",
+  "en:attack rate for ranged units": "tốc độ bắn cho quân bắn xa",
+  "zh:与多数派系的外交态度(战略威胁)": "thái độ ngoại giao của hầu hết thế lực (mối đe dọa chiến lược)",
+  "zh:启用:游击部署": "Khả dụng: Bố trận du kích",
+  "en:Enables: Guerrilla Deployment": "Khả dụng: Bố trận du kích",
+  "zh:启用:潜行": "Khả dụng: Rình mồi",
+  "en:Enables: Stalk": "Khả dụng: Rình mồi",
+  "zh:部队补员": "bổ sung quân",
+  "en:replenishment": "bổ sung quân",
+  "zh:征募费用": "phí chiêu mộ",
+  "en:recruitment cost": "phí chiêu mộ",
+  "zh:所有部队的维持费用": "phí duy trì mọi đạo quân",
+  "en:upkeep for all units": "phí duy trì mọi đạo quân",
+  "zh:所有部队冲锋加成": "thưởng xung phong cho mọi đạo quân",
+  "zh:骑兵部队征募费用": "phí chiêu mộ kỵ binh",
+  "en:recruitment cost for cavalry units": "phí chiêu mộ kỵ binh",
+  "zh:骑兵部队维持费": "phí duy trì kỵ binh",
+  "en:upkeep for cavalry units": "phí duy trì kỵ binh",
+  "zh:南蛮部队征募费用": "phí chiêu mộ quân Nam Man",
+  "zh:可用的 职位": "chức vụ khả dụng",
+  "zh:军武设施建造成本": "chi phí xây dựng (hạ tầng quân sự)",
+  "zh:家族基业产值": "thu nhập từ cơ nghiệp gia tộc",
+  "en:income from family estates": "thu nhập từ cơ nghiệp gia tộc",
+  "zh:关隘积储:被围断粮时减员": "Dự trữ cửa ải: hao quân khi bị vây và đứt lương",
+  "zh:觅粮所得{{tr:military_supplies}}(位于非友方领土时)": "{{tr:military_supplies}} kiếm được (lãnh thổ không thân thiện)",
+  "zh:派系支持": "ủng hộ thế lực",
+  "zh:人口增长": "tăng trưởng dân số",
+  "en:population growth": "tăng trưởng dân số",
+  "zh:与所有派系的外交关系": "quan hệ ngoại giao với mọi thế lực",
+  "en:diplomatic relations with all factions": "quan hệ ngoại giao với mọi thế lực",
+  "zh:与汉帝国派系的外交关系": "quan hệ ngoại giao với các thế lực nhà Hán",
+  "zh:战后俘获敌方将领几率": "tỉ lệ bắt tướng địch sau trận",
+  "en:chance of capturing enemy officers post-battle": "tỉ lệ bắt tướng địch sau trận"
+ }
+}

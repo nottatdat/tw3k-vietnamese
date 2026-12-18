@@ -22,3 +22,5 @@
   tools/build.py (every row whose Chinese has 名将集结: campaign name, playable areas, end texts, lt_frontend_timeline Lua).
 - Lead rulings 2026-12-18 (rebuild): 越巂 Việt Tây, 浇河 Kiêu Hà (canon_fix place entries; old spellings are stale aliases).
 - 髀肉复生 (Lưu Bị subtitle) = "Chí lớn chưa thành" (owner pick), 髀肉之叹 = "Than thịt đùi" (owner question 2026-12-18; were 3 different forms incl. "Thịt đùi lại nở").
+- 2026-12-19 owner: 冷却 N 回合 = "Hồi trong N lượt" (was "Hồi lại"); 持续 = "Kéo dài N lượt" OK; 何时可下 = "Khả dụng:" on the order cards.
+- 2026-12-19 owner, order cards: 更进一步 = "Bậc tiếp theo:"; 每局一次 = "Mỗi ván một lần"; 永久生效 = "Hiệu lực vĩnh viễn".

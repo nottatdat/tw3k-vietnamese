@@ -6,6 +6,9 @@ import sys, os, json, glob, re, unicodedata, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import pack
+
+# effect wording layer: one form per effect label (../vi-review/effects/efx.py + effect_forms.json)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'vi-review', 'effects')); import efx
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'release/190e_vi.pack'
 u = json.load(open('uniq.json')); info = json.load(open('info.json'))
 tm = json.load(open('tm.json')); van_nq = json.load(open('van_nq.json'))
@@ -79,7 +82,7 @@ def name_row(han, v):   # names_name rows: canon form of the Chinese when vanill
 def text(k, en):
     v = _text(k, en)
     if k.startswith('names_name_') or v == en: return v
-    return names_fix(en, v)
+    return efx.fix(k, names_fix(en, v), en=en)
 def _text(k, en):
     if k.startswith('names_name_') and k in names:
         n = names[k]; h = n[1].replace('\u200c', ''); v = nvi.get(h or n[0], en)

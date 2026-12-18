@@ -4,6 +4,9 @@ usage: python3 -I tools/build.py <out.pack> [--no-fonts]
 import re, json, os, sys, glob, unicodedata, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pack
+
+# effect wording layer: one form per effect label (../vi-review/effects/efx.py + effect_forms.json)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'vi-review', 'effects')); import efx
 from common import HAN, lua_strings
 from extract import skip_lua
 
@@ -38,6 +41,8 @@ for k in list(tr):
     v = unicodedata.normalize('NFC', tr[k]); src = texts[k]
     if '\n' in src and '\\n' not in src: v = v.replace('\\n', '\n')
     tr[k] = v
+# effect lines inside other texts (faction traits, Lua tooltips): one form per effect label (efx inline rules)
+for _i in list(tr): tr[_i] = efx.fix_text(tr[_i], texts[_i])
 TAG = re.compile(r'\[\[[^\]]*\]\]|\{\{[^}]*\}\}|\\n|\n|%[sd1-9]')
 NUM = re.compile(r'\d+')
 bad = {}
@@ -115,7 +120,7 @@ for f in sorted(glob.glob(root + '/script/**/*.lua', recursive=True)):
 for f in sorted(glob.glob(root + '/text/*.loc')):
     rel = os.path.relpath(f, root).replace('/', '\\'); base = os.path.basename(f)
     rows = pack.read_loc(open(f, 'rb').read())
-    data = pack.write_loc([(k, sub(t) if HAN.search(t) else t, tt) for k, t, tt in rows])
+    data = pack.write_loc(efx.fix_rows([(k, sub(t) if HAN.search(t) else t, tt) for k, t, tt in rows], rows))
     files.append((rel, data))
     # priority hedge: loc keys resolve by sorted path, first wins. 20 '!' outranks every mod file and
     # NQ's text\000_*.loc; keeping the original name after the prefix keeps the mod's own fix-file order

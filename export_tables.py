@@ -10,11 +10,11 @@ PG = os.path.dirname(HERE)
 WS = sys.argv[1] if len(sys.argv) > 1 else '/mnt/data/SteamLibrary/steamapps/workshop/content/779340'
 # project -> (our released packs, original mod Workshop ids in priority order)
 PROJECTS = {
-    '307bc': (['rtz307-vi-release/1_main/rtz307bc_vi.pack'], ['3850414119']),
-    '384': (['rtz384-vi-release/1_main/rtz384_vi.pack', 'rtz384-vi-release/2_economy/rtz384_econ_vi.pack'], ['3808594996', '3817729597']),
+    '307bc': (['rtz307-vi-release/upload/content_main/rtz307bc_vi.pack'], ['3850414119']),
+    '384': (['rtz384-vi-release/upload/content_main/rtz384_vi.pack', 'rtz384-vi-release/upload/content_economy/rtz384_econ_vi.pack'], ['3808594996', '3817729597']),
     '384-4.0': (['rtz384lm-vi-release/upload/content_main/rtz384_40_vi.pack'], ['3852748937']),
-    'ming1644': (['ming1644-vi-release/1_main/ming1644_vi.pack', 'ming1644-vi-release/2_taizi/ming1644_taizi_vi.pack',
-                  'ming1644-battle-vi-release/1_main/ming1644_battle_vi.pack'],
+    'ming1644': (['ming1644-vi-release/upload/content_main/ming1644_vi.pack', 'ming1644-vi-release/upload/content_taizi/ming1644_taizi_vi.pack',
+                  'ming1644-battle-vi-release/upload/content_main/ming1644_battle_vi.pack'],
                  ['3817018670', '3824389255', '3829329876', '3832549128', '3832616476', '3829202140']),
     'shaosong1127': (['hx25-vi-release/upload/content_1127/shaosong1127_vi.pack'], ['3852255551', '3852251645', '3852244125']),
     'yuanmo1360': (['hx25-vi-release/upload/content_1360/yuanmo1360_vi.pack'], ['3852248656', '3852245165', '3852244125']),

@@ -10,6 +10,9 @@ import re, json, os, sys, glob, unicodedata, collections
 from xml.sax.saxutils import escape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pack
+
+# effect wording layer: one form per effect label (../vi-review/effects/efx.py + effect_forms.json)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'vi-review', 'effects')); import efx
 from common import HAN, lua_strings_all, lua_requote, loc_rows
 from luascope import decide
 from names_rules import fix_names, CANON
@@ -70,6 +73,7 @@ for k in list(tr):
     if src.startswith('侧重风格：'): v = STYLE_PREFIX + re.sub(r'^[^:：]{1,40}[:：]\s*', '', v, count=1)
     for cond, a_, b_ in TERM_POST:   # align with vi-review/nq/TERMS.md (vanilla UI terms, NQ review lead)
         if cond(src): v = re.sub(r'(?<![\w\u00C0-\u1EF9])(%s)' % a_, lambda m: b_[0].upper() + b_[1:] if m.group(1)[0].isupper() else b_, v, flags=re.I)
+    if re.search(r'[+＋\-－]\s*\d', src): v = efx.fix_text(v, src)   # effect lines in payload / Lua texts: one form per effect label
     if '将军' in src:   # DECISIONS: "Phiêu Kỵ tướng quân" - title words capitalised, "tướng quân" lower case after them
         v = re.sub(r'(?<=[\w\u00C0-\u1EF9]) Tướng Quân\b', ' tướng quân', v); v = v.replace('Tướng Quân', 'Tướng quân')
     if k not in FIXED: v = fix_names(src, v)
@@ -335,6 +339,7 @@ for f in sorted(glob.glob(root + '/text/**/*.loc', recursive=True)):
         if HAN.search(t) and not dormant_key(k): t = sub(t, os.path.basename(f))
         elif HAN.search(t) and (idx.get(t) in tr): t = sub(t)     # dormant-only row whose text is shared with in-scope rows
         out_rows.append((k, t, tt))
+    out_rows = efx.fix_rows(out_rows, rows)
     data = pack.write_loc(out_rows)
     files.append((rel, data))
     # priority hedge: 20 '!' outranks every other loc (the mod's own, NQ's text\000_*); relative order kept

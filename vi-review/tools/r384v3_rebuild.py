@@ -42,3 +42,7 @@ for tag, src in (('main', inm), ('econ', ine)):
     r = subprocess.run([sys.executable, '-I', f'{W}/tools/patch_pack.py', src, dst, mp], capture_output=True, text=True)
     print(tag, 'key rows', len(keys), 'map', len(m) - 1, '|', r.stdout.strip()[-200:], r.stderr.strip()[-300:])
     os.remove(mp)
+    # effect wording layer (vi-review/effects): one form per effect label, by the mod's Chinese source
+    r = subprocess.run([sys.executable, '-I', f'{W}/effects/tools/efx_pack.py', dst, 'zh', MODS[tag]] + ([MODS['main']] if tag == 'econ' else []),
+                       capture_output=True, text=True)
+    print(' ', r.stdout.strip()[-200:], r.stderr.strip()[-300:])

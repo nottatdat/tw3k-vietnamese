@@ -25,6 +25,8 @@ cp_tools vi-review STYLE_PLAIN.md POLISH.md REVIEW_TERMS.md WINDOWS.md GAP_PROMP
   names_fix.json names_lead.json decisions.json ming_handfix.json hv.json
 # NQ review: tools and written decisions only (nq_final/base/canon data hold NQ text or bench-derived names)
 cp_tools vi-review/nq DECISIONS.md TERMS.md PROMPT.md
+# effect wording: one form per effect label, shared by every build (efx.py reads effect_forms.json next to it)
+cp_tools vi-review/effects DECISIONS.md efx.py effect_forms.json effect_labels_auto.json
 mkdir -p vi-review/rebuild
 cp "$SRC"/vi-review/rebuild/*.sh "$SRC"/vi-review/rebuild/*.py vi-review/rebuild/
 mkdir -p vi-fonts tw3k-launcher-playsets workshop-tools

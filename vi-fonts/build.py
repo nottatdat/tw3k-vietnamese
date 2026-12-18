@@ -38,6 +38,26 @@ if xu: rows.append(('unit_description_historical_texts_text_ep_unit_xu_raiders',
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'vi-review', 'nq', 'nq_final.json')
 gk = {r[0] for r in rows}
 rev = [(k, v, False) for k, v in sorted(json.load(open(R)).items()) if k not in gk] if os.path.exists(R) else []
+# effect wording layer (../vi-review/effects, efx.py + effect_forms.json): one Vietnamese form per effect label,
+# applied to the shipped text of every vanilla row (gap row > review row > NQ's own row); rows it changes become review rows.
+# all_rows=True also applies the vanilla-wide term rules (Replenishment = bổ sung quân).
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'vi-review', 'effects')); import efx
+BASE = json.load(open(os.path.join(G, '..', 'nq', 'base.json')))
+cur_gap = {r[0]: i for i, r in enumerate(rows)}; cur_rev = {r[0]: i for i, r in enumerate(rev)}
+n_efx = 0
+for k, (en, zh, nqv) in BASE.items():
+    if not en: continue
+    if k in cur_gap: cur = rows[cur_gap[k]][1]
+    elif k in cur_rev: cur = rev[cur_rev[k]][1]
+    else: cur = nqv
+    new = efx.fix(k, cur, en=en, all_rows=True)
+    if new == cur: continue
+    n_efx += 1
+    if k in cur_gap: rows[cur_gap[k]] = (k, new, False)
+    elif k in cur_rev: rev[cur_rev[k]] = (k, new, False)
+    else: rev.append((k, new, False))
+rev.sort()
+print('effect wording layer: rows changed', n_efx)
 extra = [('text\\' + '!' * 20 + 'vi_zz_nq_review.loc', pack.write_loc(rev))] if rev else []
 pack.write_pack(out, files + [('text\\' + '!' * 20 + 'vi_zz_nq_gaps.loc', pack.write_loc(rows))] + extra)
 print('nq gap rows', len(rows), '| nq review rows', len(rev))

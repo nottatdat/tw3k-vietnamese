@@ -95,3 +95,10 @@ Commandant = đô úy · Collaboration = hợp tác · Bandit Kingdom = Phỉ ba
 Daqin = Đại Tần · Tianzhu = Thiên Trúc (follow the English historical names) · China = Trung Hoa · District = khu · Clerk = thư lại
 Courtier = cận thần · Retainer / household = thuộc hạ · Captain = hiệu úy
 Armour weight labels = Giáp rất nhẹ / Giáp nhẹ / Giáp vừa / Giáp nặng / Giáp rất nặng / Giáp siêu nặng
+
+## Effect labels (2026-12-19, ../effects/DECISIONS.md; enforced by ../effects/efx.py in every build)
+Replenishment = bổ sung quân (not hồi quân) · Ranged / missile = bắn xa (sát thương bắn xa, quân bắn xa, tỉ lệ đỡ đòn bắn xa; not xạ kích / tầm xa) ·
+Campaign movement range = phạm vi di chuyển trên bản đồ chiến dịch · Income (X) / from X = thu nhập từ X · Food production = sản xuất lương thực ·
+Recruitment cost / upkeep = phí chiêu mộ / phí duy trì + plain noun ("phí chiêu mộ kỵ binh", no cho/của/các đạo) ·
+unit-scoped stat = "<chỉ số> cho <quân>" · all units / factions / recruits = mọi đạo quân / mọi thế lực / mọi tân binh ·
+"X available for recruitment" = "X khả dụng để chiêu mộ" · Starting rank = cấp bậc khởi đầu · tỉ lệ (not tỷ lệ) in stat lines

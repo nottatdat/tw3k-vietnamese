@@ -2,7 +2,7 @@
  "诸侯相并（重构中）": "Quân phiệt thôn tính nhau (đang làm lại)",
  "去卑": "Khứ Ti",
  "冷却中": "Đang hồi lại",
- "冷却 ": "Hồi lại ",
+ "冷却 ": "Hồi trong ",
  "改制冷却中": "Cải cách đang hồi lại",
  "假行裨将军": "Tạm giữ chức tì tướng quân",
  "威震华夏": "Uy danh lừng lẫy Hoa Hạ",
@@ -12,5 +12,14 @@
  "重楼阁道": "Lầu gác chồng chất",
  "古之恶来": "Ác Lai thuở xưa",
  "髀肉复生": "Chí lớn chưa thành",
- "髀肉之叹": "Than thịt đùi"
+ "髀肉之叹": "Than thịt đùi",
+ "冷却 8 回合": "Hồi trong 8 lượt",
+ "冷却 6 回合": "Hồi trong 6 lượt",
+ "冷却 10 回合": "Hồi trong 10 lượt",
+ "冷却 12 回合": "Hồi trong 12 lượt",
+ "冷却 9 回合": "Hồi trong 9 lượt",
+ "冷却 5 回合": "Hồi trong 5 lượt",
+ "冷却 4 回合": "Hồi trong 4 lượt",
+ "冷却 7 回合": "Hồi trong 7 lượt",
+ "\\n下令后冷却 ": "\\nSau khi ra lệnh, hồi trong "
 }
