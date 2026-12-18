@@ -5,7 +5,7 @@ syllables are Hán Việt readings of those chars; count the spellings and pick 
 Output names_fix.json {project: {zh: {"to": canonical, "from": {variant: count}}}}.
 apply(p, src, vi) rewrites variants of names present in src (longest names first).
 usage: python3 -I tools/names.py"""
-import json, re, os, collections, unicodedata
+import json, re, os, sys, collections, unicodedata
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HV = None
 NAME = re.compile(r'^[㐀-鿿]{2,4}$')
@@ -67,6 +67,9 @@ def build():
                 return len(fs) == len(bs) and sum(a != b for a, b in zip(fs, bs)) <= max(1, len(bs) // 2)
             var = {f: n for f, n in c.items() if f != best and f.lower() != best.lower() and close(f)}
             if var: fix[zh] = {'to': best, 'from': var}
+        # i/y in name syllables (owner: nq/DECISIONS.md i/y rule): also names that have no other spelling in the project
+        for zh, v in names.items():
+            if zh not in fix and _iy(v) != v: fix[zh] = {'to': _iy(v), 'from': {v: 1}}
         res[p] = fix
         print(p, 'names', len(names), '| with variant spellings', len(fix), '| variant occurrences', sum(sum(x['from'].values()) for x in fix.values()))
     # lead overrides (names_lead.json): force the canonical form; every other close spelling becomes a variant
@@ -77,19 +80,43 @@ def build():
             old = d['to']; d['to'] = to
             if old != to: d['from'][old] = d['from'].get(old, 0) + 1
             d['from'].pop(to, None)
+    # place fixes of the 2026-12-18 geo check (geo/pack_fixes.json): their old spellings stay variants on a rebuild
+    gp = json.load(open(f'{W}/geo/pack_fixes.json')) if os.path.exists(f'{W}/geo/pack_fixes.json') else {}
+    for p, m in gp.items():
+        if p not in res: continue
+        for zh, g in m.items():
+            if zh not in lead.get(p, {}): continue
+            d = res[p].setdefault(zh, {'to': g['to'], 'from': {}})
+            for f in g['from']:
+                if f != d['to']: d['from'].setdefault(f, 1)
+    # surname rules (owner decision 2026-12-18) win over a project's majority spelling: 段干 Đoàn Can, 吕好问 Lã Hiếu Vấn
+    for p, fx in res.items():
+        for zh, d in fx.items():
+            to = d['to']
+            for z, pat, rep in SURNAME.get(p, ()):
+                if re.search(z, zh): to = re.sub(r'(?<![\w])' + pat + r'(?= [A-ZĐÂĂÊÔƠƯ])', rep, to)
+            to = _iy(to)
+            if to != d['to']: d['from'][d['to']] = d['from'].get(d['to'], 0) + 1; d['to'] = to; d['from'].pop(to, None)
     json.dump(res, open(f'{W}/names_fix.json', 'w'), ensure_ascii=False, indent=0)
 
 
+sys.path.insert(0, os.path.join(W, 'nq', 'tools'))
+from build_canon_lib import iy as _iy   # i/y per syllable in capitalised words (NQ majority; canon audit 2026-12-18)
 _FIX = None
 # one reading per surname inside a project (majority of the project; translation_bench rules for 曾/任/段/长孙)
-SURNAME = {'307': [('吕', r'L[ãữ]', 'Lã')], '384': [('吕', r'L[ãữ]', 'Lã'), ('长孙', r'Tr[ưườ]+ng Tôn', 'Trưởng Tôn'), ('段', r'Đo[ạà]n', 'Đoàn')],
-           'hx25': [('吕', r'L[ãữ]', 'Lữ')], 'ming': [('吕', r'L[ãữ]', 'Lã'), ('曾', r'T[ăằ]ng', 'Tăng')]}
+# Owner decision 2026-12-18 (NQ review): 吕 Lã, 长孙 Trưởng Tôn, 段 Đoàn, 任 Nhậm, 曾 Tăng in EVERY project (hx25 was Lữ).
+# The zh entry is a regex: the surname character, not the common words that contain it.
+_ALL = [('吕', r'L[ãữ]', 'Lã'), ('长孙', r'Tr[ưườ]+ng Tôn', 'Trưởng Tôn'),
+        ('(?<![阶片手分地路身])段(?![落])', r'Đo[ạà]n(?! (?:Tuyệt|Trường|Đầu|Cuối))', 'Đoàn'),
+        ('(?<![担责信主就上出兼升继历调放委赴留新前现首胜重大在到连接充专])任(?![务命期职何意用免由凭内上满性])', r'Nhi[ệ]m(?! (?:Vụ|Kỳ|Mệnh|Chức))', 'Nhậm'),
+        ('曾(?![经祖孙])', r'T[ăằ]ng(?! (?:Tổ|Tôn))', 'Tăng')]
+SURNAME = {'307': _ALL, '384': _ALL, 'hx25': _ALL, 'ming': _ALL}
 KEEP_LA = re.compile(r'Lã (Bất Vi|Vọng|thị)')
 def apply(p, src, vi):
     global _FIX
     if _FIX is None: _FIX = json.load(open(f'{W}/names_fix.json'))
     for zh, pat, to in SURNAME.get(p, ()):
-        if zh in src:
+        if re.search(zh, src):
             vi = re.sub(r'(?<![\w])' + pat + r'(?= [A-ZĐÂĂÊÔƠƯ])', lambda m: m.group(0) if KEEP_LA.match(vi, m.start()) else to, vi)
     fx = _FIX.get(p, {})
     if not fx: return vi

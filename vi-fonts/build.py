@@ -33,5 +33,11 @@ rows += [
      'Làng mạc bị Quyết Cơ cướp phá trông như vừa có đàn châu chấu đói đi qua. Người ta ví bọn chúng như nạn châu chấu.', False),
 ]
 if xu: rows.append(('unit_description_historical_texts_text_ep_unit_xu_raiders', xu, False))
-pack.write_pack(out, files + [('text\\' + '!' * 20 + 'vi_zz_nq_gaps.loc', pack.write_loc(rows))])
-print('nq gap rows', len(rows))
+# NQ review (../vi-review/nq): plain-style rewrite + fixes of NQ's own rows, as override rows in a sibling file.
+# 'vi_zz_nq_review' sorts after 'vi_zz_nq_gaps' (gap rows win on the few shared keys) and before NQ's text\\000_*.
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'vi-review', 'nq', 'nq_final.json')
+gk = {r[0] for r in rows}
+rev = [(k, v, False) for k, v in sorted(json.load(open(R)).items()) if k not in gk] if os.path.exists(R) else []
+extra = [('text\\' + '!' * 20 + 'vi_zz_nq_review.loc', pack.write_loc(rev))] if rev else []
+pack.write_pack(out, files + [('text\\' + '!' * 20 + 'vi_zz_nq_gaps.loc', pack.write_loc(rows))] + extra)
+print('nq gap rows', len(rows), '| nq review rows', len(rev))

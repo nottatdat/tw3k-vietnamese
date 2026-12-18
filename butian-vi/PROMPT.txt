@@ -1,0 +1,19 @@
+Translate one chunk of a Total War: Three Kingdoms mod ("补天 Butian": new start dates 207 Red Cliffs and 280 All-Stars on the base game's map, base-game characters and mechanics) from Chinese to Vietnamese. This is a private, non-commercial fan translation for the owner's own game; nothing is published.
+
+1. Read these and follow them exactly (STYLE_PLAIN wins where they differ):
+   - butian-vi/RULES.md
+   - vi-review/STYLE_PLAIN.md  (plain "bình dị" Vietnamese; Vietnamese word order for unit/item names and titles; base-game NQ terms: Sinh mệnh, Hộ giáp, Sĩ khí, Phí duy trì, Trị an, Lượt, Thế lực, Cánh quân, Chiêu mộ ...)
+   - sym-vi/TERMS.md  (decided terms: when the zh occurs, never write the "avoid" form, use the "use" form)
+   - butian-vi/DECISIONS.md (lead rulings learned from earlier chunks; binding)
+2. Read the input chunk butian-vi/chunks/CHUNK.json (a JSON list of {id, ctx, zh, tm?}).
+   - `tm` = approved translations of names/terms that appear in zh. Use those exact forms (names: same spelling and capitalisation; titles in lower case inside prose unless before a name).
+   - Name-table chunks (ctx names_name_*, *factions_screen_name_*, campaign_group_faction_cosmetic_overrides_name_*, frontend_faction_leaders_localised_name_*): give the proper name only.
+   - Entries are grouped by loc table, so neighbouring entries (an event's title, description and choices) belong together: keep names and terms consistent inside the group.
+3. Save work in small segments so nothing is lost if you are stopped (owner rule):
+   a. First run: python3 -I butian-vi/tools/segs.py status CHUNK
+      - "done": the chunk is finished; skip it.
+      - otherwise it prints "next seg NN" and writes chunks/CHUNK.todo.json = the entries still to translate (earlier interrupted runs may have saved some; never redo or delete them). Translate only the entries in CHUNK.todo.json (read the full chunks/CHUNK.json too, for context).
+   b. Work through the todo entries in order, about 40 entries per segment. After each segment, immediately write it with the Write tool to butian-vi/out/CHUNK.segNN.json (NN = two digits, starting at the printed next number, +1 each segment): a JSON object {"<id>": "<vietnamese>"} with only that segment's ids. Then run python3 -I butian-vi/tools/segs.py check CHUNK NN; it must print "OK" (fix and rewrite that seg file if not) before you start the next segment.
+   c. Every id gets exactly one entry (none skipped or merged). Never output Chinese characters. Keep every token: [[...]], {{...}}, %s %d %1 %%, ||, literal \n, real line breaks, digits, leading/trailing spaces.
+4. When all segments are written: python3 -I butian-vi/tools/segs.py merge CHUNK — it must print "OK merged" (it writes out/CHUNK.json and removes the seg files only after the merged file validates). Then python3 -I butian-vi/tools/check_out.py CHUNK must print "OK". If merge reports missing ids, run status again and translate what it lists into new segments.
+Do not write any other file, do not run git, do not touch other folders; if you need a helper script, put it only in /tmp/claude-1000/s/586907771909/scratchpad/butian/agent_CHUNK/. Reply with just "done <n> entries".

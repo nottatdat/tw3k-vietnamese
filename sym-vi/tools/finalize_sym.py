@@ -48,8 +48,8 @@ def valid(old, new):
 
 def fin(src, v0):
     v = rx.sub(lambda m: m.group(0) if _keep(m) or not _zh_ok(m.group(0), src) else case(m.group(0), dl[norm(m.group(0))]), v0)
-    for key, old, to in RENAMES:
-        if key.lower() in src.lower():
+    for key, old, to, *_tag in RENAMES:   # key 're:<regex>' = regex on the source (vi-review renames.json)
+        if (re.search(key[3:], src, re.S) if key.startswith('re:') else key.lower() in src.lower()):
             v = re.sub(r'(?<![\w])(' + old + r')(?![\w])', lambda m: case(m.group(0), to), v, flags=re.I)
     v = DUP.sub(lambda m: m.group(1) if m.group(0).lower() not in v0.lower() else m.group(0), v)
     return v if v != v0 and valid(v0, v) else v0

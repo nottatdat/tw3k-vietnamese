@@ -60,6 +60,8 @@ for k, v in tr.items():
     if '派系声望' in src: v = re.sub(r'(?i)\b(u)y vọng thế lực|\b(d)anh vọng thế lực', lambda m: ('U' if (m.group(1) or m.group(2)).isupper() else 'u') + 'y vũ thế lực', v)
     if '部曲' in src and re.search(r'[+\-]\d', src):
         v = re.sub(r'\b(B|b)ộ khúc', lambda m: ('C' if m.group(1) == 'B' else 'c') + 'ánh quân', v)
+    for _z, _lab in (('侧重风格：', 'Lối chơi tập trung: '), ('初始难度：', 'Khởi đầu: ')):   # hx25 build (NQ review labels)
+        if src.startswith(_z): v = _lab + re.sub(r'^[^:：\[]{1,40}[:：]\s*', '', v, count=1)
     if ok(src, v): hx[src] = v
 
 tm = {}

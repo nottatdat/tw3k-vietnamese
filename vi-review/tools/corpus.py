@@ -38,7 +38,9 @@ def proj(d, tms=(), outs=('out/c*.json',), name=None):
 rows = []
 rows += proj('rtz307-vi', name='307')
 rows += proj('rtz384lm-vi', tms=('tm384.json',), name='384')
-rows += proj('hx25-vi', tms=('tm_base.json', '../rtz384lm-vi/tm384.json', 'tm_ming.json'),
+# hx25: the raw NQ layer (tm_base_nq.json), not the reviewed tm_base.json, so finalize.py's NQ route sees NQ-derived rows
+_hxb = 'tm_base_nq.json' if os.path.exists(f'{P}/hx25-vi/tm_base_nq.json') else 'tm_base.json'
+rows += proj('hx25-vi', tms=(_hxb, '../rtz384lm-vi/tm384.json', 'tm_ming.json'),
              outs=('out/n*.json', 'out/c*.json', 'out/r*.json'), name='hx25')
 rows += proj('190e-vi', name='190e')
 # Ming 1644 (main + taizi): only its TM survives (tooling died with an old session)

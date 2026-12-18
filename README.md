@@ -19,9 +19,12 @@ A Vietnamese speaker has not fully proofread them yet. Feedback and corrections 
 | Nguyên mạt 1360 (元末, 华夏 V2.5) | [3852248656](https://steamcommunity.com/sharedfiles/filedetails/?id=3852248656) | [3856348622](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348622) | [3857120692](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120692) |
 | 190 Expanded | [2875547086](https://steamcommunity.com/sharedfiles/filedetails/?id=2875547086) | [3856348696](https://steamcommunity.com/sharedfiles/filedetails/?id=3856348696) | [3857120730](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120730) |
 | 1004–1449: Song-Yuan-Ming (宋元明风云) | [3848719508](https://steamcommunity.com/sharedfiles/filedetails/?id=3848719508) | [3856578410](https://steamcommunity.com/sharedfiles/filedetails/?id=3856578410) | [3857120780](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120780) |
+| Huyết chiến Xích Bích (207) & Quần anh hội tụ (280) (补天 Butian) | [3824875707](https://steamcommunity.com/sharedfiles/filedetails/?id=3824875707) + voice [3824875585](https://steamcommunity.com/sharedfiles/filedetails/?id=3824875585) | [3858273204](https://steamcommunity.com/sharedfiles/filedetails/?id=3858273204) | [3858273393](https://steamcommunity.com/sharedfiles/filedetails/?id=3858273393) |
+| Base game (no era mod): fonts + reviewed NQ text | [NQ: Việt Hóa 2443361017](https://steamcommunity.com/sharedfiles/filedetails/?id=2443361017) | [3858287453](https://steamcommunity.com/sharedfiles/filedetails/?id=3858287453) | [3858287638](https://steamcommunity.com/sharedfiles/filedetails/?id=3858287638) |
 
 Every pack bundles Creative Assembly's UI fonts with the missing Vietnamese letters added, so it needs no separate
-font pack. Use it with the game language set to English and with [NQ: Việt Hóa](https://steamcommunity.com/sharedfiles/filedetails/?id=2443361017)
+font pack. For the base game without an era mod, the font-fix item above adds those fonts on top of NQ, plus a
+reviewed version of NQ's text (plainer wording, fixed tone marks, one spelling per character and place name). Use it with the game language set to English and with [NQ: Việt Hóa](https://steamcommunity.com/sharedfiles/filedetails/?id=2443361017)
 for the base game. Load order and setup notes are on each Workshop page. Each collection holds the Vietnamese pack
 and every item of the original mod, so subscribing to it is the quickest setup.
 
@@ -31,8 +34,10 @@ and every item of the original mod, so subscribing to it is the quickest setup.
 |---|---|
 | `translations/` | The shipped text as TSV: `file`, `key`, `original`, `vietnamese`, one file per mod. Each row is a loc row that the pack overrides. Lua script strings are not included. `\n`, `\t` and `\\` are escaped. |
 | `vi-review/` | The cross-mod "plain Vietnamese" pass: `STYLE_PLAIN.md` (house style), `terms.json` (656 decided terms: Hán Việt calque → plain form), name decisions, review prompts and tools (`corpus`, `candidates`, `finalize`, `patch_pack` …). |
-| `rtz307-vi/`, `rtz384lm-vi/`, `hx25-vi/`, `190e-vi/`, `sym-vi/` | One work folder per mod: `RULES.md` / `PROMPT.txt` (translator brief), lead fixes and decisions, and `tools/` (extract → chunk → translate → review → build → verify). `hx25-vi/tools/pack.py` is the shared `.pack` / `.loc` reader and writer. |
-| `vi-fonts/` | Builds `vi_fonts_fix.pack`: CA's `.cuf` bitmap fonts with Vietnamese letters added. |
+| `rtz307-vi/`, `rtz384lm-vi/`, `hx25-vi/`, `190e-vi/`, `sym-vi/`, `butian-vi/` | One work folder per mod: `RULES.md` / `PROMPT.txt` (translator brief), lead fixes and decisions, and `tools/` (extract → chunk → translate → review → build → verify). `hx25-vi/tools/pack.py` is the shared `.pack` / `.loc` reader and writer. |
+| `vi-review/nq/` | The NQ base-game review: brief (`PROMPT.md`), term and name decisions (`TERMS.md`, `DECISIONS.md`) and tools. One spelling per character and place across NQ and all mod packs. The reviewed text itself is not here because it is derived from NQ's translation; it ships only inside the Workshop pack. |
+| `vi-review/rebuild/` | Rebuild, verify and install every pack after a name or term change. |
+| `vi-fonts/` | Builds `vi_fonts_fix.pack`: CA's `.cuf` bitmap fonts with Vietnamese letters added, plus the reviewed NQ rows. |
 | `tw3k-launcher-playsets/` | Playsets for the official launcher, Paradox-style: switch, edit and share mod lists. Works with any mods; see its README. |
 | `workshop-tools/` | Upload to Workshop without steamcmd, through the Steamworks API, including the `PACK_NAME` / `game_version` key-value tags the launcher needs, and create collections. |
 | `export_tables.py`, `sync.sh` | Regenerate this repository from the work folders and the released packs. |

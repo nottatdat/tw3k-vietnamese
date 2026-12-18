@@ -7,7 +7,7 @@ Translate one chunk of a Total War: Three Kingdoms mod ("宋元明风云 Song-Yu
    Lead rulings learned from earlier chunks (binding):
    - X王 as a title after a place or with a name: lower-case "vương" (Thục vương Chu Xuân, Yên vương Chu Đệ, Tấn vương), not "Thục Vương".
    - Names: one spelling per person/place; the `tm` hints already carry the decided form (lead glossary > 1127/1360 translation > bench glossaries). 中原 in prose = Trung Nguyên. Japanese people/clans/places in Hepburn romaji (Taira no Kiyomori, Minamoto no Yoritomo, Hōjō, Ashikaga, Kamakura, Kyōto) as in the 1127/1360 translation.
-   - Surnames: 吕 Lữ, 曾 Tăng, 任 Nhậm, 蔡 Thái (蔡州 Sái Châu), 折 Triết, 翟 Trạch, 万俟 Mặc Kỳ. Khitan/Jurchen/Mongol names: Hán Việt of what is printed (Hốt Tất Liệt, Bá Nhan, Gia Luật Đại Thạch, Hoàn Nhan A Cốt Đả).
+   - Surnames: 吕 Lã, 段 Đoàn, 长孙 Trưởng Tôn, 曾 Tăng, 任 Nhậm, 蔡 Thái (蔡州 Sái Châu), 折 Triết, 翟 Trạch, 万俟 Mặc Kỳ. Khitan/Jurchen/Mongol names: Hán Việt of what is printed (Hốt Tất Liệt, Bá Nhan, Gia Luật Đại Thạch, Hoàn Nhan A Cốt Đả).
    - Mod help text addresses the player as "bạn"; a woman's "X氏" stays "X thị" (never "Họ X"); rank titles stay Hán Việt; no English calques.
    - 直辖 X (mission/victory objectives) = "trực tiếp nắm giữ X" / "tự cai quản X" (direct control), never "trực thuộc X" (that means "belongs to X"). 直辖地区 = vùng tự cai quản.
    - If the source spells a number in Chinese (一千六百), Arabic digits in Vietnamese are fine.

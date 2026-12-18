@@ -273,10 +273,10 @@ def build(cid, out_dir):
         loc += [('frontend_faction_leaders_localised_name_' + p, t['name']),
                 ('frontend_faction_leaders_localised_subtitle_' + p, t['subtitle']),
                 ('frontend_faction_leaders_localised_difficulty_' + p,
-                 'Độ khó ban đầu: [[col:fe_difficulty_%s]]%s[[/col]]' % (t['diff'], DIFF[t['diff']])),
+                 'Khởi đầu: [[col:fe_difficulty_%s]]%s[[/col]]' % (t['diff'], DIFF[t['diff']])),
                 ('frontend_faction_leaders_localised_description_' + p, t['desc']),
                 ('political_parties_name_localised_' + p, t['name']),
-                ('frontend_faction_leader_playstyles_localised_title_' + f, 'Phong cách trọng tâm: ' + t['style'])]
+                ('frontend_faction_leader_playstyles_localised_title_' + f, 'Lối chơi tập trung: ' + t['style'])]
         assert not all_rows(T, 'faction_to_faction_groups_junctions_tables', 1, f), f + ' already grouped'
         rows['faction_to_faction_groups_junctions_tables'].append([G['key'], f, '3k_main_campaign_map'])
         log.append('%s: frontend map (%d, %d), party %s, group %s' % (f, x, y, p, G['key']))

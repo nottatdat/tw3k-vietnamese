@@ -62,21 +62,51 @@ def dedup(v0, v):  # "kỵ binh kỵ binh ngựa giáp": collapse repeats that o
 def valid(old, new):
     return collections.Counter(TOK.findall(old)) == collections.Counter(TOK.findall(new)) and \
         (bool(HAN.search(new)) <= bool(HAN.search(old))) and new.strip() != ''
+_U = 'A-ZĐÂĂÊÔƠƯÁÀẢÃẠẤẦẨẪẬẮẰẲẴẶÉÈẺẼẸẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌỐỒỔỖỘỚỜỞỠỢÚÙỦŨỤỨỪỬỮỰÝỲỶỸỴ'
+NAMERUN = re.compile(r'(?<![\w])[%s][^\W\d_]*(?:[ -][%s][^\W\d_]*)+(?![\w])' % (_U, _U))
+def _iyrun(m):   # Tý / Tỵ stay: the earthly branches are spelt that way (Giáp Tý, Quý Tỵ), also 神臂 Thần Tý
+    return ' '.join(w if w in ('Tý', 'Tỵ', 'TÝ', 'TỴ') else N._iy(w) for w in m.group(0).split(' '))
 LABEL = re.compile(r'(onscreen_name|localised_name|_title_|localised_title|_name_)')
 RENAMES = json.load(open(f'{W}/renames.json')) if os.path.exists(f'{W}/renames.json') else {}
 os.makedirs(f'{W}/final', exist_ok=True)
 stats = {}; BAD = []
 NQVI = {unicodedata.normalize('NFC', v) for v in json.load(open(f'{W}/nq_rows.json')).values() if len(v) > 3}
+# NQ review (2026-12-18, nq/): text we copied from NQ Việt hóa now follows the reviewed base-game text.
+# Key level first: the source (vanilla zh or en) + the old NQ text identify the vanilla rows; their reviewed text
+# (nq_final.json, else NQ unchanged) wins by majority. Else nq_map.json {old NQ vi: new vi} (unambiguous strings only).
+_NQ = os.path.join(W, 'nq')
+NQMAP = json.load(open(f'{_NQ}/nq_map.json')); NQFIN = json.load(open(f'{_NQ}/nq_final.json'))
+REV = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
+for _k, (_en, _zh, _v) in json.load(open(f'{_NQ}/base.json')).items():
+    if not _v: continue
+    _v = nfc(_v); _n = nfc(NQFIN.get(_k, _v))
+    if _zh: REV[nfc(_zh)][_v][_n] += 1
+    if _en: REV[nfc(_en)][_v][_n] += 1
+REVSET = {nfc(v) for v in NQFIN.values()}
+def nq_review(src, vi):
+    d = REV.get(src)
+    if d and vi in d: return d[vi].most_common(1)[0][0]
+    if vi in NQMAP: return nfc(NQMAP[vi])
+    if vi in REVSET: return vi
+    return None
 for p in ('307', '384', 'hx25', '190e', 'ming'):
     rs = [r for r in rows if r['p'] == p]
     new = {}; why = collections.Counter(); bad = 0
     for r in rs:
+        nv = nq_review(r['src'], r['vi'])
+        if nv is not None:   # base-game (NQ) wording: the reviewed base-game text, our name rules on top
+            v = N.apply(p, r['src'], nv) if p != '190e' else nv
+            if v != r['vi']:
+                if valid(r['vi'], v) or (v != nv and valid(r['vi'], nv)): new[r['src']] = v if valid(r['vi'], v) else nv; why['nq'] += 1
+                else: bad += 1; BAD.append((p, r['vi'], v))
+            continue
         if r['vi'] in NQVI: continue  # exact base-game (NQ) wording reused via TM: keep it identical to the base game
         v0 = r['vi']; v = pol.get(v0)
         SRC[0] = r['src']
         if v is None: v = long_fix(v0) if len(v0) > 100 else v0
         if p != '190e': v = N.apply(p, r['src'], v)
         v = dedup(v0, v)
+        if '\\n' in v0 and '\n' not in v0: v = v.replace('\n', '\\n')   # polish output used real line breaks
         if v != v0:
             if valid(v0, v): new[r['src']] = v; why['pol' if v0 in pol else 'long']+= 1
             else: bad += 1; BAD.append((p, v0, v))
@@ -97,12 +127,24 @@ for p in ('307', '384', 'hx25', '190e', 'ming'):
             if v1 != v and valid(r['vi'], v1): new[s] = v1; prop += 1
         why['propagated'] = prop
     # 5. lead renames (renames.json), project-wide, last word
-    for key, old, to in RENAMES.get(p, ()):
+    for key, old, to, *_tag in RENAMES.get(p, ()):   # key 're:<regex>' = regex on the source (DOTALL)
         orx = re.compile(r'(?<![\w])(' + old + r')(?![\w])', re.I)
+        krx = re.compile(key[3:], re.S) if key.startswith('re:') else None
         for r in rs:
-            if key.lower() not in r['src'].lower(): continue
+            if (not krx.search(r['src'])) if krx else key.lower() not in r['src'].lower(): continue
             v = new.get(r['src'], r['vi']); v1 = orx.sub(lambda m: case(m.group(0), to), v)
             if v1 != v and valid(r['vi'], v1): new[r['src']] = v1; why['renamed'] += 1
+    # 6. frontend labels as in the reviewed base game (nq/, 2026-12-18): 侧重风格： Lối chơi tập trung, 初始难度： Khởi đầu
+    for r in rs:
+        for z, lab in (('侧重风格：', 'Lối chơi tập trung: '), ('初始难度：', 'Khởi đầu: ')):
+            if r['src'].startswith(z):
+                v = new.get(r['src'], r['vi']); v1 = lab + re.sub(r'^[^:：\[]{1,40}[:：]\s*', '', v, count=1)
+                if v1 != v and valid(r['vi'], v1): new[r['src']] = v1; why['label'] += 1
+    # 7. i/y in names (owner rule, nq/DECISIONS.md): every run of 2+ capitalised syllables (Chu Tế Hi -> Chu Tế Hy)
+    if p != '190e':
+        for r in rs:
+            v = new.get(r['src'], r['vi']); v1 = NAMERUN.sub(_iyrun, v)
+            if v1 != v and valid(r['vi'], v1): new[r['src']] = v1; why['iy'] += 1
     vi0 = {r['src']: r['vi'] for r in rs}
     for k in list(new):
         d = dedup(vi0[k], new[k])

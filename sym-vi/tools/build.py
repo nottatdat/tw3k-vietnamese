@@ -1,5 +1,5 @@
 """Build the Vietnamese pack for 宋元明风云 Song-Yuan-Ming (Workshop 3848719508, !yuanmo_sym_core.pack).
-usage: python3 -I tools/build.py <out_dir> [--no-fonts]
+usage: python3 -I tools/build.py <out_dir> [--no-fonts] [--workshop]  (--workshop: no vanilla main/hud_frontend menu files)
 writes <out_dir>/songyuanming_vi.pack
 translations: tm.json (base/NQ < 384 < Ming < hx25 final; tools/tm_build.py) < out/n*.json (names) < out/c*.json < out/r*.json
               < glossary.json exact rows (lead decisions) < fixes.json {zh: vi}; then post-processing below"""
@@ -60,7 +60,9 @@ for k in list(tr):
     if '京营' in src: v = re.sub(r'\b(K|k)inh doanh\b', lambda m: m.group(1) + 'inh quân', v)
     if src.startswith('【至正十一年（1351）开局】'):
         v = BIO_OPEN + re.sub(r'^\s*\[[^\]]*\]\s*', '', v, count=1)
-    if src.startswith('侧重风格：'): v = 'Phong cách: ' + re.sub(r'^[^:：]{1,40}[:：]\s*', '', v, count=1)
+    # frontend labels as in the reviewed base game (vi-review/nq, 2026-12-18): Lối chơi tập trung / Khởi đầu
+    for _z, _lab in (('侧重风格：', 'Lối chơi tập trung: '), ('初始难度：', 'Khởi đầu: ')):
+        if src.startswith(_z): v = _lab + re.sub(r'^[^:：\[]{1,40}[:：]\s*', '', v, count=1)
     tr[k] = v
 # finalize-style pass (vi-review restyle: terms.json drop-ins, hx25 renames, dedup) on our own agent output only;
 # TM strings from hx25 already went through vi-review/finalize.py
@@ -107,6 +109,7 @@ print('bench name rows applied:', nb)
 # longer strings are rewritten to them (vi-review/tools/names.py spans(), read-only import)
 sys.path.insert(0, os.path.join(W, '..', 'vi-review', 'tools'))
 import names as NM
+GEO = json.load(open(os.path.join(W, '..', 'vi-review', 'geo', 'pack_fixes.json'))).get('sym', {})
 canon = {}
 for i, v in tr.items():
     z = texts[i]; v = v.strip()
@@ -115,12 +118,18 @@ for z, v in BENCH.items():
     if z not in canon and re.fullmatch('[一-鿿]{2,4}', z) and len(v.split()) == len(z) and all(x[:1].isupper() for x in v.split()): canon[z] = v
 for z, v in GL.items():
     if re.fullmatch('[一-鿿]{2,5}', z) and len(v.split()) == len(z) and all(x[:1].isupper() for x in v.split()): canon[z] = v
+# i/y in name syllables (owner rule, vi-review/nq/DECISIONS.md): Hy, Lý, Kỳ, Mỹ, Tỷ ... but Vi, Sĩ, Mi, Ti
+_SUR = re.compile('[吕长段任曾]')
+canon = {z: NM._iy(NM.apply('hx25', z, v) if _SUR.search(z) else v) for z, v in canon.items()}
 byfirst = collections.defaultdict(list)
 for z in sorted(canon, key=len, reverse=True): byfirst[z[0]].append(z)
 nfix = 0
 for i in list(tr):
     s0 = texts[i]
-    if s0 in canon: continue
+    if s0 in canon:
+        _t = tr[i].strip()
+        if _t != canon[s0] and NM._iy(NM.apply('hx25', s0, _t) if _SUR.search(s0) else _t) == canon[s0]: tr[i] = canon[s0]; nfix += 1
+        continue
     v = tr[i]
     found = {z for j, ch in enumerate(s0) for z in byfirst.get(ch, ()) if s0.startswith(z, j)}
     for z in sorted(found, key=len, reverse=True):
@@ -129,9 +138,24 @@ for i in list(tr):
             fs = f.lower().split()
             if f != to and len(fs) == len(ts) and 0 < sum(x != y for x, y in zip(fs, ts)) <= max(1, len(ts) // 2):
                 v = v[:a_] + to + v[b_:]; nfix += 1
-    v = NM.apply('hx25', s0, v) if '吕' in s0 else v
+    # surname rules (owner 2026-12-18: 吕 Lã, 长孙 Trưởng Tôn, 段 Đoàn, 任 Nhậm, 曾 Tăng; vi-review names.py SURNAME)
+    v = NM.apply('hx25', s0, v) if re.search('[吕长段任曾]', s0) else v
+    # place spellings of the geo check (vi-review/geo/pack_fixes.json, 'sym' set): old forms where the source has the place
+    for _z, _g in GEO.items():
+        if _z in s0:
+            for _f in _g['from']: v = re.sub(r'(?<![\w])' + re.escape(_f) + r'(?![\w])', _g['to'], v)
     tr[i] = v
 print('name spellings unified:', nfix)
+# i/y in every run of 2+ capitalised syllables (owner rule; Tý/Tỵ of the earthly branches stay): Chu Tế Hi -> Chu Tế Hy
+_U = 'A-ZĐÂĂÊÔƠƯÁÀẢÃẠẤẦẨẪẬẮẰẲẴẶÉÈẺẼẸẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌỐỒỔỖỘỚỜỞỠỢÚÙỦŨỤỨỪỬỮỰÝỲỶỸỴ'
+_RUN = re.compile(r'(?<![\w])[%s][^\W\d_]*(?:[ -][%s][^\W\d_]*)+(?![\w])' % (_U, _U))
+_iyr = lambda m: ' '.join(w if w in ('Tý', 'Tỵ', 'TÝ', 'TỴ') else NM._iy(w) for w in m.group(0).split(' '))
+niy = 0
+for i in list(tr):
+    if i in FIXED: continue
+    v = _RUN.sub(_iyr, tr[i])
+    if v != tr[i]: tr[i] = v; niy += 1
+print('i/y name runs:', niy)
 res = FZ.residue((texts[i], tr[i]) for i in SRC_OF if i in tr)
 print('terms residue in our output:', sum(res.values()), res.most_common(12))
 TAG = re.compile(r'\[\[[^\]]*\]\]|\{\{[^}]*\}\}|\\n|\n|%[sd1-9%]')
@@ -268,7 +292,8 @@ VANILLA_DATA = '/mnt/data/SteamLibrary/steamapps/common/Total War THREE KINGDOMS
 # the game's 3D menu scene; vanilla's copy restores the original background.
 VANILLA_UI = ['ui\\frontend ui\\main.twui.xml', 'ui\\frontend ui\\hud_frontend.twui.xml']
 _ve = {e[0].lower(): e for e in pack.read_pack(VANILLA_DATA)[1]}
-for MAIN in VANILLA_UI:
+# LOCAL-ONLY preference: the Workshop release is built with --workshop and keeps the mod's own (translated) menu files
+for MAIN in ([] if '--workshop' in sys.argv else VANILLA_UI):
     assert MAIN in _ve, 'vanilla file not found: ' + MAIN
     files = [x for x in files if x[0].lower() != MAIN] + [(MAIN, pack.get(VANILLA_DATA, _ve[MAIN]))]
 pack.write_pack(out, files + cuf)

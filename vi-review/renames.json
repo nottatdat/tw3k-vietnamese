@@ -1,89 +1,775 @@
 {
- "_doc": "lead's project-wide renames, applied last: [source must contain (case-insensitive), vi old (regex, case-insensitive), vi new]",
- "190e": [
-  [
-   "Preparation",
-   "Cảnh bị",
-   "chuẩn bị"
-  ],
-  [
-   "Enforcement",
-   "Thi hành",
-   "cưỡng chế"
-  ],
-  [
-   "Harmony",
-   "Ninh hòa",
-   "hòa thuận"
-  ],
-  [
-   "Insurgency",
-   "Quỷ trá",
-   "phiến loạn"
-  ],
-  [
-   "Jurisdiction",
-   "Quyền hạt",
-   "quyền cai quản"
-  ],
-  [
-   "Subservience",
-   "Cung thuận|Khuất phục",
-   "phục tùng"
-  ],
-  [
-   "Inner Circle",
-   "Vòng tròn thân cận",
-   "thân tín"
-  ],
-  [
-   "Method and Flow",
-   "Bút pháp và Khí vận",
-   "pháp và Thế"
-  ]
- ],
- "hx25": [
-  [
-   "重甲",
-   "Trọng giáp",
-   "giáp nặng"
-  ],
-  [
-   "守将",
-   "Thủ tướng",
-   "tướng giữ"
-  ],
-  [
-   "省库",
-   "tỉnh khố",
-   "ngân khố tỉnh"
-  ],
-  [
-   "专属",
-   "Chuyên thuộc",
-   "riêng"
-  ],
-  [
-   "宗藩",
-   "tông chủ - chư hầu|tông phiên",
-   "thượng quốc - chư hầu"
-  ],
-  [
-   "兵线",
-   "các đơn vị|tuyến binh",
-   "dòng binh"
-  ]
- ],
- "ming": [
-  [
-   "国本",
-   "gốc rễ của nước",
-   "ngôi thái tử"
-  ],
-  [
-   "宗藩",
-   "tông chủ - chư hầu",
-   "thượng quốc - chư hầu"
-  ]
- ]
+"_doc": "lead's project-wide renames, applied last: [source must contain (case-insensitive), vi old (regex, case-insensitive), vi new] | optional 4th item = tag (nq-terms 2026-12-18: nq/TERMS.md term alignment)",
+"190e": [
+[
+"Preparation",
+"Cảnh bị",
+"chuẩn bị"
+],
+[
+"Enforcement",
+"Thi hành",
+"cưỡng chế"
+],
+[
+"Harmony",
+"Ninh hòa",
+"hòa thuận"
+],
+[
+"Insurgency",
+"Quỷ trá",
+"phiến loạn"
+],
+[
+"Jurisdiction",
+"Quyền hạt",
+"quyền cai quản"
+],
+[
+"Subservience",
+"Cung thuận|Khuất phục",
+"phục tùng"
+],
+[
+"Inner Circle",
+"Vòng tròn thân cận",
+"thân tín"
+],
+[
+"Method and Flow",
+"Bút pháp và Khí vận",
+"pháp và Thế"
+],
+[
+"Xiapi",
+"Hạ Bi",
+"Hạ Bì"
+],
+[
+"Sheyan",
+"Xá Diên",
+"Xa Duyên"
+],
+[
+"Hanchang",
+"Hàn Xương",
+"Hán Xương"
+],
+[
+"Jianwei",
+"Kiện Vi",
+"Kiền Vi"
+],
+[
+"Yulin",
+"Úc Lâm",
+"Uất Lâm"
+],
+[
+"Yangle",
+"Dương Nhạc",
+"Dương Lạc"
+],
+[
+"charge",
+"(?<!binh )xung kích",
+"xung phong",
+"nq-terms 2026-12-18"
+],
+[
+"upkeep",
+"chi phí duy trì",
+"phí duy trì",
+"nq-terms 2026-12-18"
+],
+[
+"undercover network",
+"mạng lưới (?:ngầm|gián điệp)",
+"mạng lưới tình báo",
+"nq-terms 2026-12-18"
+],
+[
+"spy",
+"gián điệp",
+"mật thám",
+"nq-terms 2026-12-18"
+],
+[
+"spies",
+"gián điệp",
+"mật thám",
+"nq-terms 2026-12-18"
+],
+[
+"espionage",
+"gián điệp",
+"mật thám",
+"nq-terms 2026-12-18"
+],
+[
+"trade",
+"thương mại|mậu dịch",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"unit",
+"đơn vị",
+"đạo quân",
+"nq-terms 2026-12-18"
+],
+[
+"recruit",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"satisfaction",
+"mức hài lòng",
+"độ hài lòng",
+"nq-terms 2026-12-18"
+],
+[
+"building",
+"(?<!lịch sử )(?<!bản vẽ )(?<!công trình )(?<!nghệ thuật )kiến trúc(?! sư)",
+"công trình",
+"nq-terms 2026-12-18"
+]
+],
+"hx25": [
+[
+"重甲",
+"Trọng giáp",
+"giáp nặng"
+],
+[
+"守将",
+"Thủ tướng",
+"tướng giữ"
+],
+[
+"省库",
+"tỉnh khố",
+"ngân khố tỉnh"
+],
+[
+"专属",
+"Chuyên thuộc",
+"riêng"
+],
+[
+"宗藩",
+"tông chủ - chư hầu|tông phiên",
+"thượng quốc - chư hầu"
+],
+[
+"兵线",
+"các đơn vị|tuyến binh",
+"dòng binh"
+],
+[
+"于都斤",
+"Vu Đô Cận",
+"Vu Đô Cân"
+],
+[
+"井陉",
+"Tỉnh Kính",
+"Tỉnh Hình"
+],
+[
+"漳浦",
+"Chương Phổ",
+"Chương Phố"
+],
+[
+"般阳",
+"Ban Dương",
+"Bàn Dương"
+],
+[
+"鄢陵",
+"Yển Lăng",
+"Yên Lăng"
+],
+[
+"建筑",
+"(?<!lịch sử )(?<!bản vẽ )(?<!công trình )(?<!nghệ thuật )kiến trúc(?! sư)",
+"công trình",
+"nq-terms 2026-12-18"
+],
+[
+"冲锋",
+"(?<!binh )xung kích",
+"xung phong",
+"nq-terms 2026-12-18"
+],
+[
+"招募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"满意",
+"mức hài lòng",
+"độ hài lòng",
+"nq-terms 2026-12-18"
+],
+[
+"维护",
+"chi phí duy trì",
+"phí duy trì",
+"nq-terms 2026-12-18"
+],
+[
+"贸易",
+"mậu dịch",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"mạng lưới gián điệp",
+"mạng lưới tình báo",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"gián điệp",
+"mật thám",
+"nq-terms 2026-12-18"
+],
+[
+"人口增长",
+"tăng trưởng nhân khẩu",
+"tăng trưởng dân số",
+"nq-terms 2026-12-18"
+],
+[
+"腐败",
+"tham ô",
+"tham nhũng",
+"nq-terms 2026-12-18"
+],
+[
+"血",
+"(?<=mỗi lính )máu|máu(?= mỗi lính)",
+"sinh mệnh",
+"nq-terms 2026-12-18"
+],
+[
+"部队",
+"đơn vị",
+"đạo quân",
+"nq-terms 2026-12-18"
+],
+[
+"治安",
+"trật tự công cộng",
+"trị an",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾战士",
+"Hoàng Cân Chiến Sĩ",
+"Chiến binh Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾",
+"Hoàng Cân(?! Cố)",
+"Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"re:^(?!.*商).*贸易",
+"thương mại",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"派系",
+"phe phái",
+"thế lực",
+"nq-terms 2026-12-18"
+],
+[
+"冲击",
+"xung kích kỵ binh",
+"xung phong kỵ binh",
+"nq-terms 2026-12-18"
+]
+],
+"ming": [
+[
+"国本",
+"gốc rễ của nước",
+"ngôi thái tử"
+],
+[
+"宗藩",
+"tông chủ - chư hầu",
+"thượng quốc - chư hầu"
+],
+[
+"兖州",
+"Yến Châu",
+"Duyện Châu"
+],
+[
+"孟养",
+"Mãnh Dưỡng",
+"Mạnh Dưỡng"
+],
+[
+"浦城",
+"Phổ Thành",
+"Phố Thành"
+],
+[
+"渑池",
+"Miến Trì",
+"Mẫn Trì"
+],
+[
+"渑池",
+"Dân Trì",
+"Mẫn Trì"
+],
+[
+"漳浦",
+"Chương Phổ",
+"Chương Phố"
+],
+[
+"郴州",
+"Sầm Châu",
+"Sâm Châu"
+],
+[
+"长子",
+"Trương Tử",
+"Trường Tử"
+],
+[
+"建筑",
+"(?<!lịch sử )(?<!bản vẽ )(?<!công trình )(?<!nghệ thuật )kiến trúc(?! sư)",
+"công trình",
+"nq-terms 2026-12-18"
+],
+[
+"冲锋",
+"(?<!binh )xung kích",
+"xung phong",
+"nq-terms 2026-12-18"
+],
+[
+"招募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"满意",
+"mức hài lòng",
+"độ hài lòng",
+"nq-terms 2026-12-18"
+],
+[
+"维护",
+"chi phí duy trì",
+"phí duy trì",
+"nq-terms 2026-12-18"
+],
+[
+"贸易",
+"mậu dịch",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"mạng lưới gián điệp",
+"mạng lưới tình báo",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"gián điệp",
+"mật thám",
+"nq-terms 2026-12-18"
+],
+[
+"人口增长",
+"tăng trưởng nhân khẩu",
+"tăng trưởng dân số",
+"nq-terms 2026-12-18"
+],
+[
+"腐败",
+"tham ô",
+"tham nhũng",
+"nq-terms 2026-12-18"
+],
+[
+"血",
+"(?<=mỗi lính )máu|máu(?= mỗi lính)",
+"sinh mệnh",
+"nq-terms 2026-12-18"
+],
+[
+"部队",
+"đơn vị",
+"đạo quân",
+"nq-terms 2026-12-18"
+],
+[
+"治安",
+"trật tự công cộng",
+"trị an",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾战士",
+"Hoàng Cân Chiến Sĩ",
+"Chiến binh Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾",
+"Hoàng Cân(?! Cố)",
+"Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"re:^(?!.*商).*贸易",
+"thương mại",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"派系",
+"phe phái",
+"thế lực",
+"nq-terms 2026-12-18"
+],
+[
+"冲击",
+"xung kích kỵ binh",
+"xung phong kỵ binh",
+"nq-terms 2026-12-18"
+]
+],
+"307": [
+[
+"下邳",
+"Hạ Bi",
+"Hạ Bì"
+],
+[
+"朝歌",
+"Triêu Ca",
+"Triều Ca"
+],
+[
+"渑池",
+"Miễn Trì",
+"Mẫn Trì"
+],
+[
+"渑池",
+"Mãn Trì",
+"Mẫn Trì"
+],
+[
+"渑池",
+"Dân Trì",
+"Mẫn Trì"
+],
+[
+"建筑",
+"(?<!lịch sử )(?<!bản vẽ )(?<!công trình )(?<!nghệ thuật )kiến trúc(?! sư)",
+"công trình",
+"nq-terms 2026-12-18"
+],
+[
+"冲锋",
+"(?<!binh )xung kích",
+"xung phong",
+"nq-terms 2026-12-18"
+],
+[
+"招募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"满意",
+"mức hài lòng",
+"độ hài lòng",
+"nq-terms 2026-12-18"
+],
+[
+"维护",
+"chi phí duy trì",
+"phí duy trì",
+"nq-terms 2026-12-18"
+],
+[
+"贸易",
+"mậu dịch",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"mạng lưới gián điệp",
+"mạng lưới tình báo",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"gián điệp",
+"mật thám",
+"nq-terms 2026-12-18"
+],
+[
+"人口增长",
+"tăng trưởng nhân khẩu",
+"tăng trưởng dân số",
+"nq-terms 2026-12-18"
+],
+[
+"腐败",
+"tham ô",
+"tham nhũng",
+"nq-terms 2026-12-18"
+],
+[
+"血",
+"(?<=mỗi lính )máu|máu(?= mỗi lính)",
+"sinh mệnh",
+"nq-terms 2026-12-18"
+],
+[
+"部队",
+"đơn vị",
+"đạo quân",
+"nq-terms 2026-12-18"
+],
+[
+"治安",
+"trật tự công cộng",
+"trị an",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾战士",
+"Hoàng Cân Chiến Sĩ",
+"Chiến binh Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾",
+"Hoàng Cân(?! Cố)",
+"Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"re:^(?!.*商).*贸易",
+"thương mại",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"派系",
+"phe phái",
+"thế lực",
+"nq-terms 2026-12-18"
+],
+[
+"冲击",
+"xung kích kỵ binh",
+"xung phong kỵ binh",
+"nq-terms 2026-12-18"
+]
+],
+"384": [
+[
+"下邳",
+"Hạ Bi",
+"Hạ Bì"
+],
+[
+"井陉",
+"Tĩnh Hình",
+"Tỉnh Hình"
+],
+[
+"枹罕",
+"Bão Hãn",
+"Phù Hãn"
+],
+[
+"武当山",
+"Vũ Đang Sơn",
+"Võ Đang Sơn"
+],
+[
+"渑池",
+"Miễn Trì",
+"Mẫn Trì"
+],
+[
+"渑池",
+"Miến Trì",
+"Mẫn Trì"
+],
+[
+"苏毗",
+"Tô Tỉ",
+"Tô Tỳ"
+],
+[
+"皖",
+"Hoán",
+"Hoàn"
+],
+[
+"建筑",
+"(?<!lịch sử )(?<!bản vẽ )(?<!công trình )(?<!nghệ thuật )kiến trúc(?! sư)",
+"công trình",
+"nq-terms 2026-12-18"
+],
+[
+"冲锋",
+"(?<!binh )xung kích",
+"xung phong",
+"nq-terms 2026-12-18"
+],
+[
+"招募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"募",
+"tuyển mộ",
+"chiêu mộ",
+"nq-terms 2026-12-18"
+],
+[
+"满意",
+"mức hài lòng",
+"độ hài lòng",
+"nq-terms 2026-12-18"
+],
+[
+"维护",
+"chi phí duy trì",
+"phí duy trì",
+"nq-terms 2026-12-18"
+],
+[
+"贸易",
+"mậu dịch",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"mạng lưới gián điệp",
+"mạng lưới tình báo",
+"nq-terms 2026-12-18"
+],
+[
+"间谍",
+"gián điệp",
+"mật thám",
+"nq-terms 2026-12-18"
+],
+[
+"人口增长",
+"tăng trưởng nhân khẩu",
+"tăng trưởng dân số",
+"nq-terms 2026-12-18"
+],
+[
+"腐败",
+"tham ô",
+"tham nhũng",
+"nq-terms 2026-12-18"
+],
+[
+"血",
+"(?<=mỗi lính )máu|máu(?= mỗi lính)",
+"sinh mệnh",
+"nq-terms 2026-12-18"
+],
+[
+"部队",
+"đơn vị",
+"đạo quân",
+"nq-terms 2026-12-18"
+],
+[
+"治安",
+"trật tự công cộng",
+"trị an",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾战士",
+"Hoàng Cân Chiến Sĩ",
+"Chiến binh Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"黄巾",
+"Hoàng Cân(?! Cố)",
+"Khăn Vàng",
+"nq-terms 2026-12-18"
+],
+[
+"re:^(?!.*商).*贸易",
+"thương mại",
+"giao thương",
+"nq-terms 2026-12-18"
+],
+[
+"派系",
+"phe phái",
+"thế lực",
+"nq-terms 2026-12-18"
+],
+[
+"冲击",
+"xung kích kỵ binh",
+"xung phong kỵ binh",
+"nq-terms 2026-12-18"
+]
+]
 }

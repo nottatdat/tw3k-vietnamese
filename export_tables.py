@@ -19,9 +19,10 @@ PROJECTS = {
     'shaosong1127': (['hx25-vi-release/upload/content_1127/shaosong1127_vi.pack'], ['3852255551', '3852251645', '3852244125']),
     'yuanmo1360': (['hx25-vi-release/upload/content_1360/yuanmo1360_vi.pack'], ['3852248656', '3852245165', '3852244125']),
     '190e': (['190e-vi-release/upload/content_main/190e_vi.pack'], ['2875547086']),
+    'butian207-280': (['butian-vi-release/upload/content_main/butian_vi.pack'], ['3824875707', '3824875585']),
 }
 OURS = {'3833295543', '3833295601', '3838475242', '3834136669', '3834136758', '3853956389', '3856348462', '3856348527',
-        '3856348622', '3856348696', '3856578410', '2443361017', '3832174137'}   # + NQ Việt Hóa and the Ming English patch
+        '3856348622', '3856348696', '3856578410', '3858273204', '3858287453', '2443361017', '3832174137'}   # + NQ Việt Hóa and the Ming English patch
 def esc(s): return s.replace('\\', '\\\\').replace('\t', '\\t').replace('\n', '\\n').replace('\r', '')
 _idx = {}
 def index(pk):

@@ -55,9 +55,9 @@
 }
 },
 "段干": {
-"to": "Đoạn Can",
+"to": "Đoàn Can",
 "from": {
-"Đoàn Can": 2
+"Đoạn Can": 1
 }
 },
 "行子": {
@@ -67,9 +67,9 @@
 }
 },
 "安釐王": {
-"to": "An Hi Vương",
+"to": "An Hy Vương",
 "from": {
-"An Hy Vương": 2
+"An Hi Vương": 1
 }
 },
 "丑夫": {
@@ -263,6 +263,110 @@
 "from": {
 "Mạnh Thuyết": 2
 }
+},
+"韩釐王": {
+"to": "Hàn Hy Vương",
+"from": {
+"Hàn Hi Vương": 1
+}
+},
+"楼鼻": {
+"to": "Lâu Tị",
+"from": {
+"Lâu Tỵ": 1
+}
+},
+"管鼻": {
+"to": "Quản Tị",
+"from": {
+"Quản Tỵ": 1
+}
+},
+"姬喜": {
+"to": "Cơ Hỷ",
+"from": {
+"Cơ Hỉ": 1
+}
+},
+"魏安釐王": {
+"to": "Ngụy An Hy Vương",
+"from": {
+"Ngụy An Hi Vương": 1
+}
+},
+"下邳": {
+"to": "Hạ Bì",
+"from": {
+"Hạ Bi": 1
+}
+},
+"且兰": {
+"to": "Thư Lan",
+"from": {
+"Thả Lan": 1
+}
+},
+"将乐": {
+"to": "Tương Lạc",
+"from": {
+"Tương Nhạc": 1
+}
+},
+"广郁": {
+"to": "Quảng Uất",
+"from": {
+"Quảng Úc": 1
+}
+},
+"无棣": {
+"to": "Vô Đệ",
+"from": {
+"Vô Lệ": 1
+}
+},
+"月氏": {
+"to": "Nguyệt Chi",
+"from": {
+"Nguyệt Thị": 1
+}
+},
+"朝歌": {
+"to": "Triều Ca",
+"from": {
+"Triêu Ca": 1
+}
+},
+"泾阳": {
+"to": "Kinh Dương",
+"from": {
+"Kính Dương": 1
+}
+},
+"渑池": {
+"to": "Mẫn Trì",
+"from": {
+"Miễn Trì": 1,
+"Dân Trì": 1,
+"Mãn Trì": 1
+}
+},
+"蒲坂": {
+"to": "Bồ Bản",
+"from": {
+"Bồ Phản": 1
+}
+},
+"郁林": {
+"to": "Uất Lâm",
+"from": {
+"Úc Lâm": 1
+}
+},
+"越巂": {
+"to": "Việt Tây",
+"from": {
+"Việt Tuy": 1
+}
 }
 },
 "384": {
@@ -292,9 +396,9 @@
 }
 },
 "梁熙": {
-"to": "Lương Hi",
+"to": "Lương Hy",
 "from": {
-"Lương Hy": 19
+"Lương Hi": 1
 }
 },
 "张蚝": {
@@ -358,9 +462,9 @@
 }
 },
 "公孙希": {
-"to": "Công Tôn Hi",
+"to": "Công Tôn Hy",
 "from": {
-"Công Tôn Hy": 2
+"Công Tôn Hi": 1
 }
 },
 "封孚": {
@@ -423,6 +527,12 @@
 "Dương Hàn": 4
 }
 },
+"苏毗": {
+"to": "Tô Tỳ",
+"from": {
+"Tô Tỉ": 2
+}
+},
 "奢延": {
 "to": "Xa Duyên",
 "from": {
@@ -430,21 +540,24 @@
 }
 },
 "枹罕": {
-"to": "Bào Hãn",
+"to": "Phù Hãn",
 "from": {
-"Phu Hãn": 9
+"Phu Hãn": 9,
+"Bào Hãn": 1,
+"Bão Hãn": 1
 }
 },
 "下邳": {
-"to": "Hạ Bi",
+"to": "Hạ Bì",
 "from": {
-"Hạ Phi": 1
+"Hạ Phi": 1,
+"Hạ Bi": 1
 }
 },
 "王羲之": {
-"to": "Vương Hi Chi",
+"to": "Vương Hy Chi",
 "from": {
-"Vương Hy Chi": 7
+"Vương Hi Chi": 1
 }
 },
 "叱卢": {
@@ -484,9 +597,9 @@
 }
 },
 "庾羲": {
-"to": "Dữu Hi",
+"to": "Dữu Hy",
 "from": {
-"Dữu Hy": 3
+"Dữu Hi": 1
 }
 },
 "藏驎": {
@@ -590,13 +703,166 @@
 "from": {
 "Trường Tôn Đạo Sinh": 1
 }
+},
+"长乐": {
+"to": "Trường Lạc",
+"from": {
+"Trường Nhạc": 5
+}
+},
+"郁林": {
+"to": "Uất Lâm",
+"from": {
+"Úc Lâm": 5
+}
+},
+"筑城闻喜": {
+"to": "Xây Thành Văn Hỷ",
+"from": {
+"Xây Thành Văn Hỉ": 1
+}
+},
+"希乐": {
+"to": "Hy Lạc",
+"from": {
+"Hi Lạc": 1
+}
+},
+"俊靡": {
+"to": "Tuấn Mỹ",
+"from": {
+"Tuấn Mĩ": 1
+}
+},
+"比延": {
+"to": "Tỷ Diên",
+"from": {
+"Tỉ Diên": 1
+}
+},
+"熹之": {
+"to": "Hy Chi",
+"from": {
+"Hi Chi": 1
+}
+},
+"且兰": {
+"to": "Thư Lan",
+"from": {
+"Thả Lan": 1
+}
+},
+"临泾": {
+"to": "Lâm Kinh",
+"from": {
+"Lâm Kính": 1
+}
+},
+"于都斤": {
+"to": "Vu Đô Cân",
+"from": {
+"Ư Đô Cân": 1
+}
+},
+"井陉": {
+"to": "Tỉnh Hình",
+"from": {
+"Tĩnh Hình": 1
+}
+},
+"任城": {
+"to": "Nhậm Thành",
+"from": {
+"Nhiệm Thành": 1
+}
+},
+"卢奴": {
+"to": "Lư Nô",
+"from": {
+"Lô Nô": 1
+}
+},
+"将乐": {
+"to": "Tương Lạc",
+"from": {
+"Tương Nhạc": 1
+}
+},
+"并州": {
+"to": "Tịnh Châu",
+"from": {
+"Tinh Châu": 1
+}
+},
+"广郁": {
+"to": "Quảng Uất",
+"from": {
+"Quảng Úc": 1
+}
+},
+"月氏": {
+"to": "Nguyệt Chi",
+"from": {
+"Nguyệt Thị": 1
+}
+},
+"泾阳": {
+"to": "Kinh Dương",
+"from": {
+"Kính Dương": 1
+}
+},
+"渑池": {
+"to": "Mẫn Trì",
+"from": {
+"Miễn Trì": 1,
+"Miến Trì": 1
+}
+},
+"玄菟": {
+"to": "Huyền Thố",
+"from": {
+"Huyền Đồ": 1
+}
+},
+"盱眙": {
+"to": "Hu Dị",
+"from": {
+"Hu Di": 1
+}
+},
+"蒲坂": {
+"to": "Bồ Bản",
+"from": {
+"Bồ Phản": 1
+}
+},
+"龟兹": {
+"to": "Quy Từ",
+"from": {
+"Quy Tư": 1
+}
+},
+"越巂": {
+"to": "Việt Tây",
+"from": {
+"Việt Tuy": 1,
+"Việt Tuê": 1
+}
+},
+"浇河": {
+"to": "Kiêu Hà",
+"from": {
+"Nhiêu Hà": 1,
+"Nghiêu Hà": 1
+}
 }
 },
 "hx25": {
 "阿里喜": {
-"to": "A Lý Hỉ",
+"to": "A Lý Hỷ",
 "from": {
-"A Lý Hỷ": 3
+"A Lý Hỉ": 1
 }
 },
 "铁鹞子": {
@@ -654,9 +920,9 @@
 }
 },
 "于都斤": {
-"to": "Vu Đô Cận",
+"to": "Vu Đô Cân",
 "from": {
-"Vu Đô Cân": 1
+"Vu Đô Cận": 1
 }
 },
 "杨沂中": {
@@ -672,15 +938,15 @@
 }
 },
 "吕好问": {
-"to": "Lữ Hiếu Vấn",
+"to": "Lã Hiếu Vấn",
 "from": {
-"Lã Hiếu Vấn": 1
+"Lữ Hiếu Vấn": 1
 }
 },
 "吕颐浩": {
-"to": "Lữ Di Hạo",
+"to": "Lã Di Hạo",
 "from": {
-"Lã Di Hạo": 1
+"Lữ Di Hạo": 4
 }
 },
 "唐重": {
@@ -708,9 +974,9 @@
 }
 },
 "吕珍": {
-"to": "Lữ Trân",
+"to": "Lã Trân",
 "from": {
-"Lã Trân": 1
+"Lữ Trân": 1
 }
 },
 "朱暹": {
@@ -736,6 +1002,138 @@
 "from": {
 "Thôi Doanh": 1
 }
+},
+"汜水关": {
+"to": "Tị Thủy Quan",
+"from": {
+"Tỵ Thủy Quan": 1
+}
+},
+"熙河": {
+"to": "Hy Hà",
+"from": {
+"Hi Hà": 1
+}
+},
+"濝关": {
+"to": "Kỳ Quan",
+"from": {
+"Kì Quan": 1
+}
+},
+"擒生泼喜": {
+"to": "Cầm Sinh Bát Hỷ",
+"from": {
+"Cầm Sinh Bát Hỉ": 1
+}
+},
+"豁鼻马": {
+"to": "Khoát Tị Mã",
+"from": {
+"Khoát Tỵ Mã": 1
+}
+},
+"三峡": {
+"to": "Tam Hiệp",
+"from": {
+"Tam Hạp": 1
+}
+},
+"乐清": {
+"to": "Nhạc Thanh",
+"from": {
+"Lạc Thanh": 1
+}
+},
+"井陉": {
+"to": "Tỉnh Hình",
+"from": {
+"Tỉnh Kính": 1
+}
+},
+"侯官": {
+"to": "Hầu Quan",
+"from": {
+"Hậu Quan": 1
+}
+},
+"兖州": {
+"to": "Duyện Châu",
+"from": {
+"Yên Châu": 1
+}
+},
+"太行山": {
+"to": "Thái Hành Sơn",
+"from": {
+"Thái Hàng Sơn": 1
+}
+},
+"将乐": {
+"to": "Tương Lạc",
+"from": {
+"Tương Nhạc": 1
+}
+},
+"峡州": {
+"to": "Hiệp Châu",
+"from": {
+"Hạp Châu": 1
+}
+},
+"巫峡": {
+"to": "Vu Hiệp",
+"from": {
+"Vu Giáp": 1
+}
+},
+"枹罕": {
+"to": "Phù Hãn",
+"from": {
+"Bào Hãn": 1
+}
+},
+"漳浦": {
+"to": "Chương Phố",
+"from": {
+"Chương Phổ": 1
+}
+},
+"般阳": {
+"to": "Bàn Dương",
+"from": {
+"Ban Dương": 1
+}
+},
+"蒲坂": {
+"to": "Bồ Bản",
+"from": {
+"Bồ Phản": 1
+}
+},
+"郁林": {
+"to": "Uất Lâm",
+"from": {
+"Úc Lâm": 1
+}
+},
+"鄢陵": {
+"to": "Yên Lăng",
+"from": {
+"Yển Lăng": 1
+}
+},
+"黄陂": {
+"to": "Hoàng Bi",
+"from": {
+"Hoàng Pha": 1
+}
+},
+"龟兹": {
+"to": "Quy Từ",
+"from": {
+"Quy Tư": 1
+}
 }
 },
 "ming": {
@@ -752,9 +1150,9 @@
 }
 },
 "重熙": {
-"to": "Trọng Hi",
+"to": "Trọng Hy",
 "from": {
-"Trọng Hy": 4
+"Trọng Hi": 1
 }
 },
 "世㴶": {
@@ -807,9 +1205,9 @@
 }
 },
 "希福": {
-"to": "Hi Phúc",
+"to": "Hy Phúc",
 "from": {
-"Hy Phúc": 1
+"Hi Phúc": 1
 }
 },
 "国翰": {
@@ -921,15 +1319,15 @@
 }
 },
 "将乐": {
-"to": "Tương Nhạc",
+"to": "Tương Lạc",
 "from": {
-"Tương Lạc": 1
+"Tương Nhạc": 1
 }
 },
 "台州": {
-"to": "Đài Châu",
+"to": "Thai Châu",
 "from": {
-"Thai Châu": 4
+"Đài Châu": 1
 }
 },
 "沂州": {
@@ -963,9 +1361,10 @@
 }
 },
 "瞿式耜": {
-"to": "Cù Thức Tỉ",
+"to": "Cù Thức Tỷ",
 "from": {
-"Cù Thức Tự": 10
+"Cù Thức Tự": 10,
+"Cù Thức Tỉ": 1
 }
 },
 "尚可喜": {
@@ -1011,9 +1410,9 @@
 }
 },
 "揭重熙": {
-"to": "Yết Trọng Hi",
+"to": "Yết Trọng Hy",
 "from": {
-"Yết Trọng Hy": 1
+"Yết Trọng Hi": 1
 }
 },
 "曾英": {
@@ -1080,6 +1479,134 @@
 "to": "Vương Tỷ",
 "from": {
 "Vương Tỉ": 1
+}
+},
+"汜水关": {
+"to": "Tị Thủy Quan",
+"from": {
+"Tỵ Thủy Quan": 1
+}
+},
+"三峡": {
+"to": "Tam Hiệp",
+"from": {
+"Tam Hạp": 1
+}
+},
+"乐安": {
+"to": "Lạc An",
+"from": {
+"Nhạc An": 1
+}
+},
+"乐清": {
+"to": "Nhạc Thanh",
+"from": {
+"Lạc Thanh": 1
+}
+},
+"会稽": {
+"to": "Cối Kê",
+"from": {
+"Hội Kê": 1
+}
+},
+"兖州": {
+"to": "Duyện Châu",
+"from": {
+"Yên Châu": 1,
+"Yến Châu": 1
+}
+},
+"卢氏": {
+"to": "Lư Thị",
+"from": {
+"Lô Thị": 1
+}
+},
+"孟养": {
+"to": "Mạnh Dưỡng",
+"from": {
+"Mãnh Dưỡng": 1
+}
+},
+"安塞": {
+"to": "An Tái",
+"from": {
+"An Tắc": 1
+}
+},
+"峡江": {
+"to": "Hiệp Giang",
+"from": {
+"Giáp Giang": 1
+}
+},
+"泾阳": {
+"to": "Kinh Dương",
+"from": {
+"Kính Dương": 1
+}
+},
+"浦城": {
+"to": "Phố Thành",
+"from": {
+"Phổ Thành": 1
+}
+},
+"渑池": {
+"to": "Mẫn Trì",
+"from": {
+"Dân Trì": 1,
+"Miến Trì": 1
+}
+},
+"漳浦": {
+"to": "Chương Phố",
+"from": {
+"Chương Phổ": 1
+}
+},
+"盱眙": {
+"to": "Hu Dị",
+"from": {
+"Hu Di": 1
+}
+},
+"碣石": {
+"to": "Kiệt Thạch",
+"from": {
+"Yết Thạch": 1
+}
+},
+"辰州": {
+"to": "Thần Châu",
+"from": {
+"Thìn Châu": 1
+}
+},
+"郴州": {
+"to": "Sâm Châu",
+"from": {
+"Sầm Châu": 1
+}
+},
+"长子": {
+"to": "Trường Tử",
+"from": {
+"Trương Tử": 1
+}
+},
+"鱼腹": {
+"to": "Ngư Phục",
+"from": {
+"Ngư Phúc": 1
+}
+},
+"黄陂": {
+"to": "Hoàng Bi",
+"from": {
+"Hoàng Pha": 1
 }
 }
 }
