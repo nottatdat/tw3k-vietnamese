@@ -21,6 +21,11 @@ A Vietnamese speaker has not fully proofread them yet. Feedback and corrections 
 | 1004–1449: Song-Yuan-Ming (宋元明风云) | [3848719508](https://steamcommunity.com/sharedfiles/filedetails/?id=3848719508) | [3856578410](https://steamcommunity.com/sharedfiles/filedetails/?id=3856578410) | [3857120780](https://steamcommunity.com/sharedfiles/filedetails/?id=3857120780) |
 | Huyết chiến Xích Bích (207) & Quần anh hội tụ (280) (补天 Butian) | [3824875707](https://steamcommunity.com/sharedfiles/filedetails/?id=3824875707) + voice [3824875585](https://steamcommunity.com/sharedfiles/filedetails/?id=3824875585) | [3858273204](https://steamcommunity.com/sharedfiles/filedetails/?id=3858273204) | [3858273393](https://steamcommunity.com/sharedfiles/filedetails/?id=3858273393) |
 | Base game (no era mod): fonts + reviewed NQ text | [NQ: Việt Hóa 2443361017](https://steamcommunity.com/sharedfiles/filedetails/?id=2443361017) | [3858287453](https://steamcommunity.com/sharedfiles/filedetails/?id=3858287453) | [3858287638](https://steamcommunity.com/sharedfiles/filedetails/?id=3858287638) |
+| Tây Sơn 1771 (our own campaign mod, Vietnam 1771–1789; not a translation) | – | [3861614994](https://steamcommunity.com/sharedfiles/filedetails/?id=3861614994) | [3861616055](https://steamcommunity.com/sharedfiles/filedetails/?id=3861616055) |
+
+Tây Sơn 1771 is an original grand campaign (new map, factions, characters and events of Đại Việt and its
+neighbours, 1771–1789), written in Vietnamese from the start; it needs NQ: Việt Hóa and is set up through its collection.
+Its source is not in this repository.
 
 Every pack bundles Creative Assembly's UI fonts with the missing Vietnamese letters added, so it needs no separate
 font pack. For the base game without an era mod, the font-fix item above adds those fonts on top of NQ, plus a
